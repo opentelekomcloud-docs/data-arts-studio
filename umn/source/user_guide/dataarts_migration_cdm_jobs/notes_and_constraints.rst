@@ -8,6 +8,8 @@ Notes and Constraints
 **CDM System Notes and Constraints**
 ------------------------------------
 
+#. It is recommended that a maximum of 1,000 jobs be configured for a single CDM cluster. If the number of jobs exceeds this limit, the performance and reliability of jobs may be affected.
+
 #. You cannot modify the flavor of an existing cluster. If you require a higher flavor, create a cluster with your desired flavor.
 
 #. The CDM cluster version (Arm or x86) is determined by the architecture of underlying resources.
@@ -65,6 +67,8 @@ Notes and Constraints
 
 #. jdbc2hive and hive2jdbc entire DB migration is implemented by field name mapping, and is unavailable if the source and destination field names are inconsistent.
 
+#. When CDM migrates an entire database, it automatically creates destination tables with the same names as the source tables. If the source table names do not comply with the destination table naming rules, the migration fails. In this case, you need to rename the tables and migrate them again using single-table migration jobs. The names of tables of common big data components including Hive, Hudi, ClickHouse, and Doris must start with a letter or underscore (_) and can contain letters (case-insensitive), digits (0 to 9), hyphens (-), and underscores (_). Special characters are not allowed: !" ``#$%&()*+,./:;<=>?@[\]^{|}~'.``
+
 **Permissions Configuration for Relational Database Migration**
 ---------------------------------------------------------------
 
@@ -77,10 +81,12 @@ Common minimum permissions required by relational database migration:
 -  SQL Server: You need to have the **sysadmin** permission.
 -  PostgreSQL: You need to have the **select** permission on schema tables in the database.
 
-**Constraints on FusionInsight HD and Apache Hadoop**
------------------------------------------------------
+**Constraints on MRS(FusionInsight HD) and Apache Hadoop**
+----------------------------------------------------------
 
-If the FusionInsight HD and Apache Hadoop data sources are deployed in the on-premises data center, CDM must access all nodes in the cluster for reading and writing the Hadoop files. Therefore, the network access must be enabled for each node.
+If the MRS(FusionInsight HD) and Apache Hadoop data sources are deployed in the on-premises data center, CDM must access all nodes in the cluster for reading and writing the Hadoop files. Therefore, the network access must be enabled for each node.
+
+For example, you can use Direct Connect to connect the VPC where a CDM instance is located to the on-premises data center where MRS(FusionInsight HD) is deployed. The firewall policy must allow the CDM instance to access the IP address and port of the MRS(FusionInsight HD) service plane network node.
 
 **Constraints on GaussDB(DWS)**
 -------------------------------
@@ -177,7 +183,7 @@ When you migrate MongoDB or DDS data, CDM reads the first row of the collection 
       float_value float,
       double_value double,
       decimal_value decimal(9, 7),
-      timestmamp_value timestamp,
+      timestamp_value timestamp,
       date_value date,
       varchar_value varchar(100),
       string_value string,

@@ -27,7 +27,11 @@ Configuring CDM Source Job Parameters
 -  :ref:`From MRS ClickHouse <dataartsstudio_01_0286>`
 -  :ref:`From LogHub (SLS) <dataartsstudio_01_0289>`
 -  :ref:`From a ShenTong Database <dataartsstudio_01_0291>`
+-  :ref:`From Doris <dataartsstudio_01_0136>`
+-  :ref:`From RestApi <dataartsstudio_01_1632>`
 -  :ref:`From YASHAN <dataartsstudio_01_1629>`
+-  :ref:`From REDSHIFT <dataartsstudio_01_1644>`
+-  :ref:`From IBM Db2 <dataartsstudio_01_1645>`
 
 .. toctree::
    :maxdepth: 1
@@ -55,4 +59,8 @@ Configuring CDM Source Job Parameters
    from_mrs_clickhouse
    from_loghub_sls
    from_a_shentong_database
+   from_doris
+   from_restapi
    from_yashan
+   from_redshift
+   from_ibm_db2

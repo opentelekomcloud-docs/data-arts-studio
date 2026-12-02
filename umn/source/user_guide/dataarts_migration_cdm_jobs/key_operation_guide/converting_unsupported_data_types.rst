@@ -29,6 +29,6 @@ Procedure
 
    |image3|
 
-.. |image1| image:: /_static/images/en-us_image_0000002269194845.png
-.. |image2| image:: /_static/images/en-us_image_0000002269114769.png
-.. |image3| image:: /_static/images/en-us_image_0000002234235396.png
+.. |image1| image:: /_static/images/en-us_image_0000002586394909.png
+.. |image2| image:: /_static/images/en-us_image_0000002555715308.png
+.. |image3| image:: /_static/images/en-us_image_0000002586554861.png

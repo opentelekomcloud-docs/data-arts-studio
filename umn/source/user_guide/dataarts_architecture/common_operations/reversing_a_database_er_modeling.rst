@@ -20,7 +20,7 @@ Importing a Table to a Model by Reversing the Database
 #. In the middle of the page, select a physical model from the drop-down list box on the top. Alternatively, click a physical model on the **Data Warehouse Layer** page to go to the physical table list page. Click **Reverse Database**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202025.png
+   .. figure:: /_static/images/en-us_image_0000002555877762.png
       :alt: **Figure 1** Reverse Database dialog box
 
       **Figure 1** Reverse Database dialog box
@@ -28,7 +28,7 @@ Importing a Table to a Model by Reversing the Database
 #. In the **Reverse Database** dialog box, set the parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121977.png
+   .. figure:: /_static/images/en-us_image_0000002586397739.png
       :alt: **Figure 2** Setting parameters for reversing the database
 
       **Figure 2** Setting parameters for reversing the database

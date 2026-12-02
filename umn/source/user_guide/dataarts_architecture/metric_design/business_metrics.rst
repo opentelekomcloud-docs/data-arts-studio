@@ -30,7 +30,7 @@ Creating and Publishing a Business Metric
    a. Configure basic settings.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269122629.png
+      .. figure:: /_static/images/en-us_image_0000002555878082.png
          :alt: **Figure 1** Basic Settings area
 
          **Figure 1** Basic Settings area
@@ -60,7 +60,7 @@ Creating and Publishing a Business Metric
    b. Configure the metric information.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234083428.png
+      .. figure:: /_static/images/en-us_image_0000002586558009.png
          :alt: **Figure 2** Metric Information area
 
          **Figure 2** Metric Information area
@@ -94,7 +94,7 @@ Creating and Publishing a Business Metric
    c. Configure the management information.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269122649.png
+      .. figure:: /_static/images/en-us_image_0000002586398055.png
          :alt: **Figure 3** Management Information area
 
          **Figure 3** Management Information area
@@ -139,7 +139,7 @@ Editing a Business Metric
 #. On the DataArts Architecture page, choose **Metrics** > **Business Metrics** in the left navigation pane.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269122665.png
+   .. figure:: /_static/images/en-us_image_0000002586398057.png
       :alt: **Figure 4** Managing business metrics
 
       **Figure 4** Managing business metrics
@@ -162,7 +162,7 @@ If a business metric is created but not published, perform the following steps t
 #. In the dialog box displayed, select a reviewer and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202693.png
+   .. figure:: /_static/images/en-us_image_0000002586558007.png
       :alt: **Figure 5** Submit for Publication dialog box
 
       **Figure 5** Submit for Publication dialog box
@@ -179,7 +179,7 @@ You can perform the following steps to suspend a published business metric:
 #. In the dialog box displayed, select a reviewer and click **OK**. The business metric is suspended after the reviewer approves it.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234083404.png
+   .. figure:: /_static/images/en-us_image_0000002555718454.png
       :alt: **Figure 6** Apply for Suspension dialog box
 
       **Figure 6** Apply for Suspension dialog box
@@ -194,7 +194,7 @@ If a business metric is no longer needed, you can delete it. A business metric i
 #. In the business metric list, select the target business metric and choose **More** > **Delete** above the list.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202749.png
+   .. figure:: /_static/images/en-us_image_0000002586558013.png
       :alt: **Figure 7** Deleting a business metric
 
       **Figure 7** Deleting a business metric
@@ -211,7 +211,7 @@ Importing/Exporting Business Metrics
 #. Above the business metric list, click **More** and select **Import**. In the displayed **Import Business Metric** dialog box, click **Business Metric Template**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234243288.png
+   .. figure:: /_static/images/en-us_image_0000002555718460.png
       :alt: **Figure 8** Importing business metrics
 
       **Figure 8** Importing business metrics
@@ -286,7 +286,7 @@ Importing/Exporting Business Metrics
 #. View the result on the **Last Import** tab page. If the import is successful, click **Close**. If the import fails, you can view the failure cause, correct the template file, and upload it again.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269122645.png
+   .. figure:: /_static/images/en-us_image_0000002555718456.png
       :alt: **Figure 9** Last Import tab page
 
       **Figure 9** Last Import tab page
@@ -298,7 +298,7 @@ Importing/Exporting Business Metrics
 #. On the **Business Metrics** page, select a business metric, click **More**, and select **Export**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269122681.png
+   .. figure:: /_static/images/en-us_image_0000002555878088.png
       :alt: **Figure 10** Exporting a business metric
 
       **Figure 10** Exporting a business metric

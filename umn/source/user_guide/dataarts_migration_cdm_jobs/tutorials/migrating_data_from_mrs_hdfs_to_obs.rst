@@ -48,7 +48,7 @@ Creating an MRS HDFS Link
 #. On the **Cluster Management** page, locate a cluster and click **Job Management** in the **Operation** column. On the displayed page, click the **Links** tab and then **Create Link**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235252.png
+   .. figure:: /_static/images/en-us_image_0000002586554817.png
       :alt: **Figure 1** Selecting a connector type
 
       **Figure 1** Selecting a connector type
@@ -77,7 +77,7 @@ Creating an OBS Link
 #. Click **Job Management** in the **Operation** column of the CDM cluster. On the displayed page, click the **Links** tab and then **Create Link**. The **Select Connector** page is displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235252.png
+   .. figure:: /_static/images/en-us_image_0000002586554817.png
       :alt: **Figure 2** Selecting a connector type
 
       **Figure 2** Selecting a connector type
@@ -98,7 +98,7 @@ Creating an OBS Link
 
          .. _dataartsstudio_01_0103__en-us_topic_0284710797_en-us_topic_0123434187_en-us_topic_0108275445_en-us_topic_0000001129241845_en-us_topic_0183643042_fig1552229194615:
 
-         .. figure:: /_static/images/en-us_image_0000002269194761.png
+         .. figure:: /_static/images/en-us_image_0000002586394921.png
             :alt: **Figure 3** Clicking Create Access Key
 
             **Figure 3** Clicking Create Access Key
@@ -120,7 +120,7 @@ Creating a Migration Job
 #. Choose **Table/File Migration** > **Create Job** to create a job for exporting data from the MRS HDFS database to OBS.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200297.jpg
+   .. figure:: /_static/images/en-us_image_0000002555717552.jpg
       :alt: **Figure 4** Creating a job for migrating data from MRS HDFS to OBS
 
       **Figure 4** Creating a job for migrating data from MRS HDFS to OBS
@@ -128,7 +128,7 @@ Creating a Migration Job
    -  **Job Name**: Enter a unique name.
    -  **Source Job Configuration**
 
-      -  **Source Link Name**: Select the **hdfs_llink** created in :ref:`Creating an MRS HDFS Link <dataartsstudio_01_0103__en-us_topic_0284710797_section136013511582>`.
+      -  **Source Link Name**: Select the **hdfs_link** created in :ref:`Creating an MRS HDFS Link <dataartsstudio_01_0103__en-us_topic_0284710797_section136013511582>`.
       -  **Source Directory/File**: Enter the directory or file path of the data to be migrated.
       -  **File Format**: Select the file format used for data transmission. Select **Binary**. If files are transferred without being parsed, the file format does not have to be **Binary**. This applies to file copy.
       -  Retain the default values of other optional parameters.

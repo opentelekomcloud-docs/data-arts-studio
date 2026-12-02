@@ -21,7 +21,7 @@ Viewing Logical Assets and Technical Assets
 #. Click the **Technical Assets** tab, select a value for **Data Connections**, and select **Table** for **Types**. The metadata that meets the filter criteria is displayed on the right.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232312.png
+   .. figure:: /_static/images/en-us_image_0000002586393767.png
       :alt: **Figure 1** Technical assets
 
       **Figure 1** Technical assets
@@ -31,7 +31,7 @@ Viewing Logical Assets and Technical Assets
    For example, click the name of the fact table **fact_stroke_order** in the asset list to view its details. On the details page, click the **Lineage** tab to view upstream and downstream information of the fact table.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232320.png
+   .. figure:: /_static/images/en-us_image_0000002555873804.png
       :alt: **Figure 2** Lineage
 
       **Figure 2** Lineage
@@ -39,7 +39,7 @@ Viewing Logical Assets and Technical Assets
    In the asset list, click the name of the summary table **dws_payment_type** to view its details. On the details page, click the **Data Preview** tab to preview the data in the summary table.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232324.png
+   .. figure:: /_static/images/en-us_image_0000002555873808.png
       :alt: **Figure 3** Data Preview
 
       **Figure 3** Data Preview

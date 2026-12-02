@@ -19,7 +19,8 @@ CDM supports entire DB migration between homogeneous and heterogeneous data sour
 Constraints
 -----------
 
-Field names of the source and destination parameters cannot contain ampersands (&) or number signs (%).
+-  Field names of the source and destination parameters cannot contain ampersands (&) or number signs (%).
+-  Views cannot be migrated during entire DB migration.
 
 Prerequisites
 -------------
@@ -109,7 +110,7 @@ Procedure
 #. If you are migrating an entire relational database, click **Next** after configuring job parameters to select source and destination tables. Ensure that the destination table names are the same as the source table names. For example, if the source table name is **test**, the destination table name must also be **test**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082252.png
+   .. figure:: /_static/images/en-us_image_0000002555718070.png
       :alt: **Figure 1** Field mapping
 
       **Figure 1** Field mapping
@@ -117,7 +118,7 @@ Procedure
 #. Click **Next** and set job parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121457.png
+   .. figure:: /_static/images/en-us_image_0000002586397669.png
       :alt: **Figure 2** Task parameters
 
       **Figure 2** Task parameters
@@ -140,6 +141,14 @@ Procedure
       |                                      |    The number of concurrent threads may be less than or equal to the value of this parameter for some data sources that do not support concurrent extraction, for example, CSS and ClickHouse.                                                                                                                       |                       |
       +--------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------+
       | Write Dirty Data                     | Whether to record dirty data. By default, this parameter is set to **No**.                                                                                                                                                                                                                                           | Yes                   |
+      |                                      |                                                                                                                                                                                                                                                                                                                      |                       |
+      |                                      | Dirty data in CDM refers to the data in invalid format. If the source data contains dirty data, you are advised to enable this function. Otherwise, the migration job may fail.                                                                                                                                      |                       |
+      |                                      |                                                                                                                                                                                                                                                                                                                      |                       |
+      |                                      | .. note::                                                                                                                                                                                                                                                                                                            |                       |
+      |                                      |                                                                                                                                                                                                                                                                                                                      |                       |
+      |                                      |    The dirty data function is used only for task fault tolerance.                                                                                                                                                                                                                                                    |                       |
+      |                                      |                                                                                                                                                                                                                                                                                                                      |                       |
+      |                                      |    If there is a large amount of dirty data, job execution performance will be affected. To prevent this, set an appropriate threshold for the volume of dirty data.                                                                                                                                                 |                       |
       +--------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------+
       | Write Dirty Data Link                | This parameter is only displayed when **Write Dirty Data** is set to **Yes**.                                                                                                                                                                                                                                        | obs_link              |
       |                                      |                                                                                                                                                                                                                                                                                                                      |                       |

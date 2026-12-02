@@ -5,10 +5,10 @@
 Adding Workspace Members and Assigning Roles
 ============================================
 
-For IAM users with **DARTS User** account permissions, their permissions in a DataArts Studio workspace are determined by workspace roles. If you want to share a DataArts Studio instance with an IAM user with the **DARTS User** account permissions, prepare an IAM user by referring to :ref:`Creating an IAM User and Assigning DataArts Studio Permissions <dataartsstudio_01_0004>`, add the user as a workspace member, and assign a role to the member.
+For IAM users with non-**DARTS** **Administrator** or **Tenant Administrator** account permissions, their permissions in a DataArts Studio workspace are determined by workspace roles. If you want to share a DataArts Studio instance with another IAM user, prepare an IAM user by referring to :ref:`Creating an IAM User and Assigning DataArts Studio Permissions <dataartsstudio_01_7588>`, add the user as a workspace member, and assign a role to the member.
 
 
-.. figure:: /_static/images/en-us_image_0000002424508617.png
+.. figure:: /_static/images/en-us_image_0000002555717420.png
    :alt: **Figure 1** Permission system
 
    **Figure 1** Permission system
@@ -25,12 +25,12 @@ A workspace role determines the permissions of a user in a workspace. Preset rol
 Context
 -------
 
-If an IAM user is granted the **DARTS User** permissions, you also need to add the user as a workspace member and assign a role to the user. Otherwise, the IAM user cannot view existing DataArts Studio workspaces.
+If an IAM user is granted the non-**DARTS** **Administrator** or **Tenant Administrator** permissions, you also need to add the user as a workspace member and assign a role to the user. Otherwise, the IAM user cannot view existing DataArts Studio workspaces.
 
 Notes and Constraints
 ---------------------
 
-Due to the limitations of the authentication cache mechanism, a change to the role of a workspace member does not take effect immediately. The change takes effect six minutes after the workspace member stops accessing the DataArts Studio console.
+Due to the limitations of the authentication cache mechanism, a change to the role of a workspace member does not take effect immediately. The change takes effect 10 minutes after the workspace member stops accessing the DataArts Studio console.
 
 Prerequisites
 -------------
@@ -45,10 +45,10 @@ Adding a Member and Assigning a Role
 
 #. Log in to the DataArts Studio console by following the instructions in :ref:`Accessing the DataArts Studio Instance Console <dataartsstudio_01_0001>`.
 
-#. On the **Workspaces** page, locate the target workspace and click **Edit** in the **Operation** column.
+#. On the **Workspaces** page, locate a workspace and click **Edit** in the **Operation** column.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235668.png
+   .. figure:: /_static/images/en-us_image_0000002586395155.png
       :alt: **Figure 2** Workspace Information dialog box
 
       **Figure 2** Workspace Information dialog box
@@ -56,7 +56,7 @@ Adding a Member and Assigning a Role
 #. Click **Add** next to **Workspace Members**. In the displayed **Add Member** dialog box, select **User** or **Group** for **Account Type**, select a user or group from the **Member Account** drop-down list, and select a role.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269198449.png
+   .. figure:: /_static/images/en-us_image_0000002586557077.png
       :alt: **Figure 3** Adding a member
 
       **Figure 3** Adding a member
@@ -73,7 +73,7 @@ Related Operations
       The creator of a workspace cannot be removed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234239000.png
+   .. figure:: /_static/images/en-us_image_0000002586397117.png
       :alt: **Figure 4** Removing a member
 
       **Figure 4** Removing a member

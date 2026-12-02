@@ -19,7 +19,7 @@ The method of finding out the 10 top-rated movies is as follows: Calculate the t
 #. Create a DWS SQL script used to create data tables by entering DWS SQL statements in the editor.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269130013.png
+   .. figure:: /_static/images/en-us_image_0000002555873564.png
       :alt: **Figure 1** Creating a script
 
       **Figure 1** Creating a script
@@ -57,7 +57,7 @@ The method of finding out the 10 top-rated movies is as follows: Calculate the t
           10
 
 
-   .. figure:: /_static/images/en-us_image_0000002234250832.png
+   .. figure:: /_static/images/en-us_image_0000002555873626.png
       :alt: **Figure 2** Script (top_rating_movie)
 
       **Figure 2** Script (top_rating_movie)
@@ -78,7 +78,7 @@ The method of finding out the 10 top-rated movies is as follows: Calculate the t
 
    .. _dataartsstudio_04_0034__fig1475143652816:
 
-   .. figure:: /_static/images/en-us_image_0000002234090996.png
+   .. figure:: /_static/images/en-us_image_0000002586393591.png
       :alt: **Figure 3** Viewing the data in the top_rating_movie table
 
       **Figure 3** Viewing the data in the top_rating_movie table
@@ -95,7 +95,7 @@ The method of finding out the 10 most frequently scored movies is as follows: Ca
 #. Create a DWS SQL script used to create data tables by entering DWS SQL statements in the editor.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269130013.png
+   .. figure:: /_static/images/en-us_image_0000002555873564.png
       :alt: **Figure 4** Creating a script
 
       **Figure 4** Creating a script
@@ -139,7 +139,7 @@ The method of finding out the 10 most frequently scored movies is as follows: Ca
           10
 
 
-   .. figure:: /_static/images/en-us_image_0000002234250840.png
+   .. figure:: /_static/images/en-us_image_0000002555713990.png
       :alt: **Figure 5** Script (top_active_movie)
 
       **Figure 5** Script (top_active_movie)
@@ -160,7 +160,7 @@ The method of finding out the 10 most frequently scored movies is as follows: Ca
 
    .. _dataartsstudio_04_0034__fig1614814155463:
 
-   .. figure:: /_static/images/en-us_image_0000002234090992.png
+   .. figure:: /_static/images/en-us_image_0000002586553541.png
       :alt: **Figure 6** Viewing the data in the top_active_movie table
 
       **Figure 6** Viewing the data in the top_active_movie table
@@ -174,16 +174,16 @@ Assume that the **movie** and **rating** tables in the OBS bucket are changing i
 
 #. On the DataArts Studio console, locate a workspace and click **DataArts Factory**.
 
-#. Create a batch job named **topmovie**.
+#. Create a batch processing job named **topmovie**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269129969.png
+   .. figure:: /_static/images/en-us_image_0000002555873512.png
       :alt: **Figure 7** Creating a job
 
       **Figure 7** Creating a job
 
 
-   .. figure:: /_static/images/en-us_image_0000002269130197.png
+   .. figure:: /_static/images/en-us_image_0000002555713998.png
       :alt: **Figure 8** Configuring the job
 
       **Figure 8** Configuring the job
@@ -192,7 +192,7 @@ Assume that the **movie** and **rating** tables in the OBS bucket are changing i
 
    .. _dataartsstudio_04_0034__fig196701229164812:
 
-   .. figure:: /_static/images/en-us_image_0000002269210277.png
+   .. figure:: /_static/images/en-us_image_0000002586393589.png
       :alt: **Figure 9** Connecting nodes and configuring node properties
 
       **Figure 9** Connecting nodes and configuring node properties
@@ -212,7 +212,7 @@ Assume that the **movie** and **rating** tables in the OBS bucket are changing i
 #. If the job runs properly, click **Scheduling Setup** in the right pane and configure the scheduling policy for the job.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234091004.png
+   .. figure:: /_static/images/en-us_image_0000002555713992.png
       :alt: **Figure 10** Configuring scheduling
 
       **Figure 10** Configuring scheduling
@@ -228,7 +228,7 @@ Assume that the **movie** and **rating** tables in the OBS bucket are changing i
 #. If you want to check the job execution result, choose **Monitoring** > **Monitor Instance** in the left navigation pane.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269130173.png
+   .. figure:: /_static/images/en-us_image_0000002555713986.png
       :alt: **Figure 11** Viewing the job execution status
 
       **Figure 11** Viewing the job execution status
@@ -237,7 +237,7 @@ You can also configure notifications to be sent through SMS messages, emails, or
 
 Now you have learned the data integration and development process based on movie scores. In addition, you can analyze the ratings and browsing of different types of movies to provide valuable information for marketing decision-making, advertising, and user behavior prediction.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234250848.png
-.. |image2| image:: /_static/images/en-us_image_0000002269210297.png
-.. |image3| image:: /_static/images/en-us_image_0000002234091012.png
-.. |image4| image:: /_static/images/en-us_image_0000002234250844.png
+.. |image1| image:: /_static/images/en-us_image_0000002586553551.png
+.. |image2| image:: /_static/images/en-us_image_0000002586553555.png
+.. |image3| image:: /_static/images/en-us_image_0000002586393599.png
+.. |image4| image:: /_static/images/en-us_image_0000002586393593.png

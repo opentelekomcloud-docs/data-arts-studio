@@ -21,7 +21,7 @@ During this process, a relationship is formed between the data, and these relati
 
 .. _dataartsstudio_01_0832__en-us_topic_0000001119943056_fig1261773062414:
 
-.. figure:: /_static/images/en-us_image_0000002269114837.png
+.. figure:: /_static/images/en-us_image_0000002555715360.png
    :alt: **Figure 1** Data lineage example
 
    **Figure 1** Data lineage example
@@ -40,5 +40,5 @@ How DataArts Studio Data Lineage Is Implemented
 
    You need to create a metadata collection task in DataArts Catalog first. When a data development job meets the :ref:`automatic lineage parsing requirements <dataartsstudio_01_0833__en-us_topic_0000001166742863_section12458162215283>` or :ref:`lineages have been manually configured <dataartsstudio_01_0833__en-us_topic_0000001166742863_section123831529241>`, and when the job is successfully scheduled, you can view the data lineages in DataArts Catalog.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234075636.png
-.. |image2| image:: /_static/images/en-us_image_0000002234075628.png
+.. |image1| image:: /_static/images/en-us_image_0000002586554913.png
+.. |image2| image:: /_static/images/en-us_image_0000002586554911.png

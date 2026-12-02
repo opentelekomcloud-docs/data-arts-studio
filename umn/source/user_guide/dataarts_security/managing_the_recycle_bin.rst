@@ -15,7 +15,7 @@ Permission set-related resources (workspace permission sets, permission sets, an
 Notes and Constraints
 ---------------------
 
--  Only the DARTS Administrator, Tenant Administrator, and data security administrator can restore data.
+-  Only the DARTS Administrator, Tenant Administrator, and the data security administrator can restore data.
 -  Managed MRS roles are existing roles in MRS data and are not defined in DataArts Security, so they will not be moved to the recycle bin when deleted.
 -  After permission set-related resources and dynamic masking policies are deleted and moved to the recycle bin, their synchronization statuses will become unsynchronized. After they are restored from the recycle bin, they must be synchronized so that they can take effect.
 -  Data in the recycle bin can be retained for a maximum of 30 days. Deleted data will be permanently cleared after a 30-day retention period.
@@ -32,7 +32,7 @@ Restoring Data in the Recycle Bin
 #. In the left navigation pane, choose **Recycle Bin**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195621.png
+   .. figure:: /_static/images/en-us_image_0000002586395161.png
       :alt: **Figure 1** Recycle Bin page
 
       **Figure 1** Recycle Bin page
@@ -44,7 +44,7 @@ Restoring Data in the Recycle Bin
 #. On the **Permission Sets** page, locate the permission set you want to restore and click **Restore** in the **Operation** column. Alternatively, select the permission sets you want to restore and click **Restore** above the list to restore the permission sets.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236188.png
+   .. figure:: /_static/images/en-us_image_0000002586555117.png
       :alt: **Figure 2** Restoring data
 
       **Figure 2** Restoring data
@@ -56,7 +56,7 @@ Restoring Data in the Recycle Bin
    -  **Add a timestamp to each name**: If the name of the data to be restored already exists, a timestamp will be added to the name. That is, the name of the data to be restored is in **Original name**\ \_\ **13-digit timestamp** format. If the name of the data to be restored with the timestamp contains more than 64 characters, the original name will be truncated to ensure that the name of the data to be restored contains no more than 64 characters.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269195609.png
+      .. figure:: /_static/images/en-us_image_0000002555875190.png
          :alt: **Figure 3** Setting Name Conflict Strategy
 
          **Figure 3** Setting Name Conflict Strategy

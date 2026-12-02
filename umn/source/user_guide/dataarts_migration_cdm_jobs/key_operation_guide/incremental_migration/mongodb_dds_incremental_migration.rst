@@ -14,7 +14,7 @@ By using CDM, you can export MongoDB or DDS data within a specified period. With
 When creating a table/file migration job and selecting the link to MongoDB or DDS as the source link, you can set the query filters in advanced attributes.
 
 
-.. figure:: /_static/images/en-us_image_0000002269197449.png
+.. figure:: /_static/images/en-us_image_0000002586395785.png
    :alt: **Figure 1** Setting query filters
 
    **Figure 1** Setting query filters

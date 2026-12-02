@@ -16,7 +16,7 @@ Solution
 The subsequent jobs may be suspended, continued, or canceled, depending on the configuration.
 
 
-.. figure:: /_static/images/en-us_image_0000002269195897.png
+.. figure:: /_static/images/en-us_image_0000002555872580.png
    :alt: **Figure 1** Job dependencies
 
    **Figure 1** Job dependencies

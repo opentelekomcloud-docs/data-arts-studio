@@ -48,8 +48,6 @@ Parameters
    +-----------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | MRS Resource Queue          | No                    | Select a created MRS resource queue.                                                                                                                                                            |
    |                             |                       |                                                                                                                                                                                                 |
-   |                             |                       | This parameter is mandatory if :ref:`Whether MRS Resource Queue Is Mandatory <dataartsstudio_01_04501__section146531751579>` is set to **Yes**.                                                 |
-   |                             |                       |                                                                                                                                                                                                 |
    |                             |                       | .. note::                                                                                                                                                                                       |
    |                             |                       |                                                                                                                                                                                                 |
    |                             |                       |    Select a queue you configured in the queue permissions of DataArts Security. If you set multiple resource queues for this node, the resource queue you select here has the highest priority. |
@@ -57,10 +55,6 @@ Parameters
    | SQL Script                  | Yes                   | This parameter is available only when **Script Type** is set to **Online**.                                                                                                                     |
    |                             |                       |                                                                                                                                                                                                 |
    |                             |                       | Select a Spark Python script.                                                                                                                                                                   |
-   +-----------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | Script Parameter            | No                    | This parameter is available only when **Script Type** is set to **Online**.                                                                                                                     |
-   |                             |                       |                                                                                                                                                                                                 |
-   |                             |                       | If the associated Spark Python script uses a parameter, the parameter name is displayed. Set the parameter value in the text box next to the parameter name.                                    |
    +-----------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Program Parameter           | No                    | This parameter is available only when **Script Type** is set to **Online**.                                                                                                                     |
    |                             |                       |                                                                                                                                                                                                 |
@@ -76,9 +70,15 @@ Parameters
    |                             |                       |                                                                                                                                                                                                 |
    |                             |                       | Enter parameters. Press **Enter** between parameters.                                                                                                                                           |
    +-----------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | Execution Program Parameter | No                    | Enter parameters of the MRS execution program.                                                                                                                                                  |
+   | Execution Program Parameter | No                    | This parameter is available only when **Script Type** is set to **Online**.                                                                                                                     |
+   |                             |                       |                                                                                                                                                                                                 |
+   |                             |                       | Enter parameters of the MRS execution program.                                                                                                                                                  |
    |                             |                       |                                                                                                                                                                                                 |
    |                             |                       | Use spaces to separate parameters. To prevent parameters from being saved as plaintext, add an at sign (@) before parameters.                                                                   |
+   |                             |                       |                                                                                                                                                                                                 |
+   |                             |                       | .. note::                                                                                                                                                                                       |
+   |                             |                       |                                                                                                                                                                                                 |
+   |                             |                       |    Do not enter sensitive information, such as the AK, SK, password, and authorization information.                                                                                             |
    +-----------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Attribute                   | No                    | Enter parameters in the key=value format. Use **Enter** to separate multiple parameters.                                                                                                        |
    +-----------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -158,16 +158,16 @@ Parameters
    | View Details | Click |image13| to view details about the table created based on the output lineage.                                                                        |
    +--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-.. |image1| image:: /_static/images/en-us_image_0000002234245684.png
-.. |image2| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image3| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image4| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image5| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image6| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image7| image:: /_static/images/en-us_image_0000002269118733.png
-.. |image8| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image9| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image10| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image11| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image12| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image13| image:: /_static/images/en-us_image_0000002269118733.png
+.. |image1| image:: /_static/images/en-us_image_0000002586558261.png
+.. |image2| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image3| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image4| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image5| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image6| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image7| image:: /_static/images/en-us_image_0000002555877222.png
+.. |image8| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image9| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image10| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image11| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image12| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image13| image:: /_static/images/en-us_image_0000002555877222.png

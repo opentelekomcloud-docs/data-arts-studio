@@ -19,7 +19,7 @@ After a job is executed during data development, you can view the running result
 #. On the **Develop Job** page under **DataArts Factory**, open the job created in :ref:`Step 6: Develop Data <dataartsstudio_04_0008>`, and click the data quality monitor node in the job. In **Node Properties**, click |image1| next to **Quality Rule Name** to display the **Quality Jobs** page under **DataArts Quality**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232108.png
+   .. figure:: /_static/images/en-us_image_0000002586553639.png
       :alt: **Figure 1** Quality job node
 
       **Figure 1** Quality job node
@@ -27,7 +27,7 @@ After a job is executed during data development, you can view the running result
 #. Click the name of a quality job to view its basic configuration.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072260.png
+   .. figure:: /_static/images/en-us_image_0000002586393689.png
       :alt: **Figure 2** Quality job list
 
       **Figure 2** Quality job list
@@ -35,9 +35,9 @@ After a job is executed during data development, you can view the running result
 #. In the left navigation pane, choose **O&M**. In the right pane, click **Details** in the **Operation** column to view the running result of the quality job.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072264.png
+   .. figure:: /_static/images/en-us_image_0000002586393695.png
       :alt: **Figure 3** Running result of the quality job
 
       **Figure 3** Running result of the quality job
 
-.. |image1| image:: /_static/images/en-us_image_0000002269191513.png
+.. |image1| image:: /_static/images/en-us_image_0000002586393665.png

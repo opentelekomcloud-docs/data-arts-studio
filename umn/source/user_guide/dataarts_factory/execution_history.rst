@@ -42,5 +42,5 @@ Job Execution History
 
       If only some nodes of the job were tested, the execution history only displays information and logs for these nodes.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269202721.png
-.. |image2| image:: /_static/images/en-us_image_0000002269202729.png
+.. |image1| image:: /_static/images/en-us_image_0000002586397799.png
+.. |image2| image:: /_static/images/en-us_image_0000002555718200.png

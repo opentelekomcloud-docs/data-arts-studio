@@ -27,7 +27,7 @@ To configure the security administrator, log in to the DataArts Security console
    -  The permissions of a security administrator take effect only for the DataArts Security component and are invalid for other components and services.
 
 
-.. figure:: /_static/images/en-us_image_0000002269114945.png
+.. figure:: /_static/images/en-us_image_0000002586554927.png
    :alt: **Figure 1** Configuring the security administrator
 
    **Figure 1** Configuring the security administrator
@@ -35,10 +35,10 @@ To configure the security administrator, log in to the DataArts Security console
 Viewing Sensitive Data
 ----------------------
 
-On the **Dashboard** page, you can filter data by data source and time. For example, you can view the sensitive data in the databases of GaussDB(DWS), DLI, and MRS Hive, including the number of sensitive tables, sensitive fields, masked tables, tables with watermarks, and watermarks traced.
+On the **Dashboard** page, you can filter data by data source and time. For example, you can view the sensitive data in the databases of DWS, DLI, and MRS Hive, including the number of sensitive tables, sensitive fields, masked tables, tables with watermarks, and watermarks traced.
 
 
-.. figure:: /_static/images/en-us_image_0000002234075704.png
+.. figure:: /_static/images/en-us_image_0000002586394963.png
    :alt: **Figure 2** Data overview
 
    **Figure 2** Data overview
@@ -53,7 +53,7 @@ Data Analysis Reports
    For details on how to create and run a sensitive data discovery task, see :ref:`Creating a Sensitive Data Discovery Task <dataartsstudio_01_1013__en-us_topic_0000001676159741_section191138181>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235568.png
+   .. figure:: /_static/images/en-us_image_0000002555715370.png
       :alt: **Figure 3** Security level pie chart
 
       **Figure 3** Security level pie chart
@@ -65,7 +65,7 @@ Data Analysis Reports
    For details on how to create and run a sensitive data discovery task, see :ref:`Creating a Sensitive Data Discovery Task <dataartsstudio_01_1013__en-us_topic_0000001676159741_section191138181>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234075732.png
+   .. figure:: /_static/images/en-us_image_0000002555875006.png
       :alt: **Figure 4** Security level pie chart
 
       **Figure 4** Security level pie chart
@@ -75,7 +75,7 @@ Data Analysis Reports
    The number of masking tasks on each day in the last seven days is displayed. For details on how to create and run a data masking task, see :ref:`Create a Static Masking Task <dataartsstudio_01_1020__en-us_topic_0000001627560186_section191138181>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235596.png
+   .. figure:: /_static/images/en-us_image_0000002555715380.png
       :alt: **Figure 5** Changes of masking task quantity
 
       **Figure 5** Changes of masking task quantity
@@ -87,7 +87,7 @@ Data Analysis Reports
    For details on how to create and run a watermark embedding task, see :ref:`Creating a Data Watermark Embedding Task <dataartsstudio_01_1021__en-us_topic_0000001676159785_section191138181>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195013.png
+   .. figure:: /_static/images/en-us_image_0000002555715366.png
       :alt: **Figure 6** Changes of watermark embedding task quantity
 
       **Figure 6** Changes of watermark embedding task quantity

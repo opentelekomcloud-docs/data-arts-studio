@@ -8,6 +8,7 @@ FAQs
 -  :ref:`Consultation and Billing <dataartsstudio_03_0001>`
 -  :ref:`Management Center <dataartsstudio_03_0022>`
 -  :ref:`DataArts Migration (CDM Jobs) <dataartsstudio_03_0027>`
+-  :ref:`DataArts Migration (Offline Jobs) <dataartsstudio_03_0037>`
 -  :ref:`DataArts Architecture <dataartsstudio_03_0023>`
 -  :ref:`DataArts Factory <dataartsstudio_03_0035>`
 -  :ref:`DataArts Quality <dataartsstudio_03_0081>`
@@ -22,6 +23,7 @@ FAQs
    consultation_and_billing/index
    management_center/index
    dataarts_migration_cdm_jobs/index
+   dataarts_migration_offline_jobs/index
    dataarts_architecture/index
    dataarts_factory/index
    dataarts_quality/index

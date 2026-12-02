@@ -1,6 +1,6 @@
-:original_name: dataartsstudio_01_0004.html
+:original_name: dataartsstudio_01_7588.html
 
-.. _dataartsstudio_01_0004:
+.. _dataartsstudio_01_7588:
 
 Creating an IAM User and Assigning DataArts Studio Permissions
 ==============================================================
@@ -13,15 +13,15 @@ Identity and Access Management (IAM) can be used for fine-grained permissions ma
 
 If you do not require individual IAM users for permissions management, skip this topic.
 
-This section describes the procedure for granting permissions. See :ref:`Procedure <dataartsstudio_01_0004__en-us_topic_0223009156_section9135134520119>` for details.
+This section describes the procedure for granting permissions. See :ref:`Procedure <dataartsstudio_01_7588__en-us_topic_0223009156_section9135134520119>` for details.
 
 Context
 -------
 
--  Before assigning permissions to a user group, you need to understand the permission system of so that you can select the permissions that meet your needs.
+-  Before assigning permissions to a user group, you need to understand the permission system of DataArts Studio so that you can select the permissions that meet your needs.
 
 
-   .. figure:: /_static/images/en-us_image_0000002391028724.png
+   .. figure:: /_static/images/en-us_image_0000002555717420.png
       :alt: **Figure 1** Permission system
 
       **Figure 1** Permission system
@@ -36,12 +36,18 @@ Notes and Constraints
    -  **IAM Roles**: IAM initially provides a coarse-grained authorization mechanism to define permissions based on users' job responsibilities. Only a limited number of service-level roles are available. However, traditional IAM roles are not an ideal choice for fine-grained authorization and secure access control.
    -  **IAM Policies**: A type of fine-grained authorization mechanism that defines permissions required to perform operations on specific cloud resources under certain conditions. This type of authorization is more flexible and is ideal for least privilege access.
 
-.. _dataartsstudio_01_0004__en-us_topic_0223009156_section9135134520119:
+.. _dataartsstudio_01_7588__en-us_topic_0223009156_section9135134520119:
 
 Procedure
 ---------
 
-#. .. _dataartsstudio_01_0004__li39771248101915:
+
+.. figure:: /_static/images/en-us_image_0000002586556975.png
+   :alt: **Figure 2** Authorization process
+
+   **Figure 2** Authorization process
+
+#. .. _dataartsstudio_01_7588__li39771248101915:
 
    Create a user group and assign a system role to the group.
 
@@ -56,7 +62,7 @@ Procedure
 
 #. Create a user and add the user to the user group.
 
-   Create users on the IAM console and add them to the group created in :ref:`Step 1 <dataartsstudio_01_0004__li39771248101915>`.
+   Create users on the IAM console and add them to the group created in :ref:`Step 1 <dataartsstudio_01_7588__li39771248101915>`.
 
    For details, see "IAM Users" > "Creating an IAM User" in *Identity and Access Management User Guide*.
 

@@ -20,7 +20,7 @@ Notes and Constraints
 Authorizing an API to Apps
 --------------------------
 
-An API that uses app or IAM authentication can be called only after it is authorized. Authorization can be performed by an API developer or an API caller. This section uses the latter as an example.
+If an API is accessed using APP or IAM authentication, the API can be called only after being authorized. Authorization can be performed by an API developer or an API caller. This section uses the latter as an example.
 
 #. On the DataArts Studio console, locate a workspace and click **DataArts DataService**.
 
@@ -39,17 +39,17 @@ An API that uses app or IAM authentication can be called only after it is author
       If **Parameter Location** was set to **Static** for an input parameter during API creation, you must also set a static parameter value. If no value is set for the static parameter, the default value of the API input parameter will be used when the API is called using an SDK, and an error will be reported indicating that the static parameter value is missing when the API is called using a tool.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234083148.png
+   .. figure:: /_static/images/en-us_image_0000002586397755.png
       :alt: **Figure 1** Applying for permissions
 
       **Figure 1** Applying for permissions
 
-7. The authorization takes effect after the submitted request is approved in the review center.
+7. After the application is approved by the review center, the authorization is successful.
 
 8. After the authorization is complete, view the bound APIs on the app details page.
 
    .. note::
 
-      -  In the API list, if you no longer access an API through the app, click **Unbind** in the **Operation** column.
+      -  If the list of bound APIs contains APIs that do not need to be bound, click Unbind in the Operation column of the API to delete the APIs that do not need to be bound. After the application is approved, the APIs are unbound successfully.
       -  To test an API to which the app is bound, choose **More** > **Debug** in the **Operation** column.
-      -  To extend the authorization period for the bound API, click **Renew**.
+      -  If you want to extend the authorization period of the bound API, click Renew. After the application is approved by the review center, the renewal is successful.

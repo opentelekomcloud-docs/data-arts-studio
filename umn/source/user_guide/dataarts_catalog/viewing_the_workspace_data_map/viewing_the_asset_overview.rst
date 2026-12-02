@@ -15,7 +15,7 @@ The **Dashboard** page contains two tabs, **Assets** and **Asset Reports**.
 
    -  Metric assets come from business metrics defined and released in DataArts Architecture. The number and details of business metrics and their details are displayed on the **Assets** page.
 
--  The **Asset Reports** tab page displays logical entities, data tables, asset associations, asset capacities, tags, security levels, top 100 tables by capacity and number of rows, and top 100 buckets by capacity.
+-  The **Asset Reports** tab page displays logical entities, data tables, asset associations, asset capacities, tags, security levels, top 100 buckets by capacity, and top 100 tables by capacity and number of rows.
 
 Constraints
 -----------
@@ -40,7 +40,7 @@ Assets
 3. Choose **Data Map** > **Dashboard**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196033.png
+   .. figure:: /_static/images/en-us_image_0000002586555377.png
       :alt: **Figure 1** Assets
 
       **Figure 1** Assets
@@ -69,17 +69,17 @@ Asset Reports
    Set **Date**, **Cycle**, and **Started**. The system will run asset report tasks based on the configuration and update the asset reports.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196045.png
+   .. figure:: /_static/images/en-us_image_0000002555875470.png
       :alt: **Figure 2** Configuring asset report tasks
 
       **Figure 2** Configuring asset report tasks
 
-#. After the system schedules and runs asset report tasks, you can go to the **Asset Reports** page again to view the logical entities, data tables, asset associations, asset capacities, tags, security levels, top 100 tables by capacity and number of rows, and top 100 buckets by capacity.
+#. After the system schedules and runs asset report tasks, you can go to the **Asset Reports** page again to view the logical entities, data tables, asset associations, asset capacities, tags, security levels, top 100 buckets by capacity, and top 100 tables by capacity and number of rows.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269115953.png
+   .. figure:: /_static/images/en-us_image_0000002555875466.png
       :alt: **Figure 3** Asset Reports
 
       **Figure 3** Asset Reports
 
-.. |image1| image:: /_static/images/en-us_image_0000002234236604.png
+.. |image1| image:: /_static/images/en-us_image_0000002586395441.png

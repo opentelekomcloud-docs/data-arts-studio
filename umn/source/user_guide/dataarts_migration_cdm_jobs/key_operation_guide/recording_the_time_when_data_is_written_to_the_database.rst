@@ -21,7 +21,7 @@ Creating a Table/File Migration Job
 #. Click **Next** to go to the **Map Field** page and click |image1|.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234078916.png
+   .. figure:: /_static/images/en-us_image_0000002555716882.png
       :alt: **Figure 1** Configuring field mapping
 
       **Figure 1** Configuring field mapping
@@ -33,7 +33,7 @@ Creating a Table/File Migration Job
    **Value**: Enter **${timestamp()}**. For more time macro variables, see :ref:`Table 1 <dataartsstudio_01_0109__en-us_topic_0000001197579315_en-us_topic_0000001151779054_en-us_topic_0000001195742479_table362794973216>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269118121.png
+   .. figure:: /_static/images/en-us_image_0000002586396485.png
       :alt: **Figure 2** Add Field
 
       **Figure 2** Add Field
@@ -92,4 +92,4 @@ Creating a Table/File Migration Job
 
 #. Go to the destination data source to check the time when the data is imported to the database.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269198197.png
+.. |image1| image:: /_static/images/en-us_image_0000002586396481.png

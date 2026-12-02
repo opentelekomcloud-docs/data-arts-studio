@@ -306,15 +306,15 @@ Parameter Description
    |                       |                       | To delete a column, click |image12|.                                                                                                                 |
    +-----------------------+-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-.. |image1| image:: /_static/images/en-us_image_0000002234080764.png
-.. |image2| image:: /_static/images/en-us_image_0000002234240616.png
-.. |image3| image:: /_static/images/en-us_image_0000002269119985.png
-.. |image4| image:: /_static/images/en-us_image_0000002269200033.png
-.. |image5| image:: /_static/images/en-us_image_0000002269119953.png
-.. |image6| image:: /_static/images/en-us_image_0000002234080788.png
-.. |image7| image:: /_static/images/en-us_image_0000002234240612.png
-.. |image8| image:: /_static/images/en-us_image_0000002234240632.png
-.. |image9| image:: /_static/images/en-us_image_0000002234240612.png
-.. |image10| image:: /_static/images/en-us_image_0000002234080752.png
-.. |image11| image:: /_static/images/en-us_image_0000002234240612.png
-.. |image12| image:: /_static/images/en-us_image_0000002269119961.png
+.. |image1| image:: /_static/images/en-us_image_0000002586557117.png
+.. |image2| image:: /_static/images/en-us_image_0000002586557119.png
+.. |image3| image:: /_static/images/en-us_image_0000002555877186.png
+.. |image4| image:: /_static/images/en-us_image_0000002555877184.png
+.. |image5| image:: /_static/images/en-us_image_0000002555877182.png
+.. |image6| image:: /_static/images/en-us_image_0000002555717560.png
+.. |image7| image:: /_static/images/en-us_image_0000002586397159.png
+.. |image8| image:: /_static/images/en-us_image_0000002586557121.png
+.. |image9| image:: /_static/images/en-us_image_0000002586397159.png
+.. |image10| image:: /_static/images/en-us_image_0000002586397157.png
+.. |image11| image:: /_static/images/en-us_image_0000002586397159.png
+.. |image12| image:: /_static/images/en-us_image_0000002555717556.png

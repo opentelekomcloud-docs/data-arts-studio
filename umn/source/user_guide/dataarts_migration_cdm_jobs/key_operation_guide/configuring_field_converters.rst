@@ -14,7 +14,7 @@ Scenario
 You can create a field converter on the **Map Field** page when creating a table/file migration job.
 
 
-.. figure:: /_static/images/en-us_image_0000002269205189.png
+.. figure:: /_static/images/en-us_image_0000002555718726.png
    :alt: **Figure 1** Creating a field converter
 
    **Figure 1** Creating a field converter
@@ -49,7 +49,7 @@ Constraints
       For example, if expression **${dateformat(yyyy-MM-dd)}** is not enclosed in quotation marks, the hyphen (-) in the value **2017-10-16** parsed from the expression will be recognized as a minus sign, and further calculation will be performed to generate result **1991**, which is incorrect. If you enclose the expression in quotation marks, that is, **'${dateformat(yyyy-MM-dd)}'**, you will obtain **'2017-10-16'**, which is correct.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234085932.png
+      .. figure:: /_static/images/en-us_image_0000002555878364.png
          :alt: **Figure 2** Using two single quotation marks ('') to enclose an expression
 
          **Figure 2** Using two single quotation marks ('') to enclose an expression
@@ -57,7 +57,7 @@ Constraints
    -  Method 2: Add a custom source field, enter a macro variable of date and time for **Example Value**, and map the field to a destination field again.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234245752.png
+      .. figure:: /_static/images/en-us_image_0000002586558281.png
          :alt: **Figure 3** Adding a custom source field
 
          **Figure 3** Adding a custom source field
@@ -135,9 +135,17 @@ During data conversion, if the content to be replaced contains a special charact
 
       Expression: DateUtils.format(DateUtils.parseDate(row[0],"yyyy-MM-dd HH:mm:ss"),"yyyyMMdd")
 
-   #. Convert a timestamp to a date string in *yyyy-MM-dd hh:mm:ss* format, for example, convert **1701312046588** to **2023-11-30 10:40:46**.
+   #. Convert a timestamp **in milliseconds** to a date string in *yyyy-MM-dd hh:mm:ss* format, for example, convert **1701312046588** to **2023-11-30 10:40:46**.
 
-      Expression: DateUtils.format(NumberUtils.toLong(value),"yyyy-MM-dd HH:mm:ss")
+      If the current field is a string, use the following expression: DateUtils.format(NumberUtils.toLong(value),"yyyy-MM-dd HH:mm:ss").
+
+      If the current field is a numeric, use the following expression: DateUtils.format(value,"yyyy-MM-dd HH:mm:ss").
+
+   #. Convert a timestamp **in seconds** to a date string in *yyyy-MM-dd hh:mm:ss* format, for example, convert **1701312046** to **2023-11-30 10:40:46**.
+
+      If the current field is a string, use the following expression: DateUtils.format(NumberUtils.toLong(value+"000"),"yyyy-MM-dd HH:mm:ss").
+
+      If the current field is a numeric, use the following expression: DateUtils.format(value*1000,"yyyy-MM-dd HH:mm:ss").
 
    #. Convert a date string in the yyyy-MM-dd hh:mm:ss format to a timestamp.
 
@@ -421,6 +429,6 @@ During data conversion, if the content to be replaced contains a special charact
 
       Expression: StringUtils.defaultIfEmpty(value,\ *"aaa"*)
 
-.. |image1| image:: /_static/images/en-us_image_0000002269205185.png
-.. |image2| image:: /_static/images/en-us_image_0000002234085928.png
-.. |image3| image:: /_static/images/en-us_image_0000002269125109.png
+.. |image1| image:: /_static/images/en-us_image_0000002555718718.png
+.. |image2| image:: /_static/images/en-us_image_0000002555878356.png
+.. |image3| image:: /_static/images/en-us_image_0000002586558289.png

@@ -22,7 +22,7 @@ The procedure is as follows:
 #. Log in to the MRS console, view the existing clusters, and click a cluster name to access the cluster overview page.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077036.png
+   .. figure:: /_static/images/en-us_image_0000002586392745.png
       :alt: **Figure 1** MRS cluster instance
 
       **Figure 1** MRS cluster instance
@@ -30,7 +30,7 @@ The procedure is as follows:
 #. In the **IAM User Sync** area, click **Click to synchronize**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196305.png
+   .. figure:: /_static/images/en-us_image_0000002586552685.png
       :alt: **Figure 2** Click to synchronize
 
       **Figure 2** Click to synchronize
@@ -38,7 +38,7 @@ The procedure is as follows:
 #. View the operation result in the **Operation Logs** area.
 
 
-   .. figure:: /_static/images/en-us_image_0000002548272643.png
+   .. figure:: /_static/images/en-us_image_0000002586552675.png
       :alt: **Figure 3** Operation log
 
       **Figure 3** Operation log

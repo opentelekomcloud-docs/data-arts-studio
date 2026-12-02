@@ -27,7 +27,7 @@ On the **Review Center** page, you can view the application status, applications
 
    .. _dataartsstudio_01_0820__fig2620030459:
 
-   .. figure:: /_static/images/en-us_image_0000002234243000.png
+   .. figure:: /_static/images/en-us_image_0000002555718426.png
       :alt: **Figure 1** Managing reviewers
 
       **Figure 1** Managing reviewers

@@ -28,7 +28,7 @@ Creating a Data Classification Rule
    On the page displayed, set the parameters to create a data classification rule. You can either create a rule by using a system template or custom template.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242860.jpg
+   .. figure:: /_static/images/en-us_image_0000002586398005.jpg
       :alt: **Figure 1** Creating a data classification rule
 
       **Figure 1** Creating a data classification rule

@@ -17,21 +17,22 @@ The script development function provides the following capabilities:
 
       If you save a script multiple times within a minute, only one version is recorded. If the intermediate data is important, you can click **Save new version** to save and add a version.
 
--  Allows you to right-click a script to quickly copy the script name and to quickly close an opened script tab page.
+-  Allows you to right-click a script tab above the canvas to quickly copy the script name and to quickly close an opened script tab page.
 -  Provides a link in the execution results of MRS Spark SQL and MRS Hive SQL scripts that use a connection of the MRS API type. Through this link, you can switch to MRS Yarn to view execution logs.
 -  Allows you to filter submitted and unsubmitted scripts. Unsubmitted scripts are marked in red.
 -  Displays script parameters in a dialog box. Parameter values can be changed, but parameter names cannot. You can click **Test Parameters** to view (but not modify) the parameters referenced by the script and the environment variables configured in the environment. Parameters in the SQL statement can be sorted by name.
--  Supports configuration of the SQL editor style. Move the cursor to |image1| and click **Style Configuration** to configure the editor, icon display, annotation templates, and shortcut keys that can be used in the SQL script editor.
+-  Supports configuration of the SQL editor style. Click **Style Configuration** to configure the editor, icon display, annotation templates, and shortcut keys that can be used in the SQL script editor.
 -  Allows you to view SQL query results in a table or list. You can click **Style Configuration** and set **SQL Query Result Display Mode** on the **Configure Editor** tab page.
--  Allows you to go to the release page from the script development page in enterprise mode. Click **Release** to go to the task release page.
+-  Allows you to go to the task release page from the script development page in enterprise mode. You can switch to the task release page by clicking **Release** when developing a script.
 -  Allows you to view tables of Hive SQL, DLI SQL, RDS SQL, Impala SQL, and DWS SQL scripts. You can expand a table name to view the column names, field types, and descriptions in the table.
--  You can filter out the latest scripts by owner or update time.
+-  You can click |image1| and filter scripts by submission status, script type, owner, or update time.
 -  Fine-grained permission control is available for script development. You can configure permission control policies for the script directories in DataArts Factory.
+-  You can clear the filter criteria for the script execution results displayed in a list with one click.
 
 The following figure shows the process of script development.
 
 
-.. figure:: /_static/images/en-us_image_0000002269118145.png
+.. figure:: /_static/images/en-us_image_0000002555716450.png
    :alt: **Figure 1** Script development process
 
    **Figure 1** Script development process
@@ -42,4 +43,4 @@ The following figure shows the process of script development.
 #. (Optional) Manage the script: After the script development is complete, you can manage the script as required. For details, see :ref:`(Optional) Managing Scripts <dataartsstudio_01_0407>`.
 #. Release the script. This step is required in enterprise mode. For details, see :ref:`Releasing a Script Task <dataartsstudio_01_1902>`.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234078960.png
+.. |image1| image:: /_static/images/en-us_image_0000002555876080.png

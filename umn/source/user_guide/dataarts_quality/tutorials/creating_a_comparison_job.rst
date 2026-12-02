@@ -35,7 +35,7 @@ Procedure
    b. Click **Create**. On the **Create Comparison Job** page, set basic information about the comparison job.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269116437.png
+      .. figure:: /_static/images/en-us_image_0000002555715966.png
          :alt: **Figure 1** Configuring basic information
 
          **Figure 1** Configuring basic information
@@ -86,12 +86,12 @@ The error rate indicates the difference between the number of rows of the source
 
 |image9|
 
-.. |image1| image:: /_static/images/en-us_image_0000002234077224.png
-.. |image2| image:: /_static/images/en-us_image_0000002269196517.png
-.. |image3| image:: /_static/images/en-us_image_0000002234237088.png
-.. |image4| image:: /_static/images/en-us_image_0000002234237080.png
-.. |image5| image:: /_static/images/en-us_image_0000002234237064.png
-.. |image6| image:: /_static/images/en-us_image_0000002269196497.png
-.. |image7| image:: /_static/images/en-us_image_0000002269116425.png
-.. |image8| image:: /_static/images/en-us_image_0000002234077228.png
-.. |image9| image:: /_static/images/en-us_image_0000002269116445.png
+.. |image1| image:: /_static/images/en-us_image_0000002586555513.png
+.. |image2| image:: /_static/images/en-us_image_0000002586395567.png
+.. |image3| image:: /_static/images/en-us_image_0000002555875602.png
+.. |image4| image:: /_static/images/en-us_image_0000002586555515.png
+.. |image5| image:: /_static/images/en-us_image_0000002586395545.png
+.. |image6| image:: /_static/images/en-us_image_0000002555715956.png
+.. |image7| image:: /_static/images/en-us_image_0000002586555505.png
+.. |image8| image:: /_static/images/en-us_image_0000002555875596.png
+.. |image9| image:: /_static/images/en-us_image_0000002555715974.png

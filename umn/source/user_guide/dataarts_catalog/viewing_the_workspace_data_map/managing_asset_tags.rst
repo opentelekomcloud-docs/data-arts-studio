@@ -44,7 +44,7 @@ Managing a Tag
 2. Choose **Data Map** > **Tag Management** from the left navigation bar.
 3. Click **Create** to create a tag.
 
-   -  **Tag Name**: Tag names can include only letters, numbers, and underscores (_). They cannot start with underscores (_) or exceed 100 characters.
+   -  **Tag Name**: Tag names can include only letters, numbers, underscores (_), and hyphens (-). They cannot start with underscores (_) or contain more than 100 characters.
    -  **Description**: Up to 255 characters are allowed.
 
 4. Select a tag and click **Delete** to delete the tag.
@@ -61,7 +61,7 @@ Identifying Technical Assets: Adding Tags
 4. Select the technical asset that you want to add a tag to and click **Add Identifier** in the upper right corner. In the **Add Identifier** dialog box, select **Tags** for **Type**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269116409.png
+   .. figure:: /_static/images/en-us_image_0000002586555323.png
       :alt: **Figure 1** Adding an identifier
 
       **Figure 1** Adding an identifier

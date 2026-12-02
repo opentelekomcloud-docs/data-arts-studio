@@ -9,17 +9,17 @@ DataArts Factory allows you to develop, debug, and run SQL scripts online. You c
 
 DataArts Factory supports the following types of SQL scripts. The SQL syntax varies depending on the data source. Before developing an SQL statement, learn about the syntax of the corresponding data source.
 
--  DLI SQL scripts: For details, see "Spark SQL Syntax" in *Spark SQL Syntax Reference* of the DLI service.
--  Hive SQL scripts: For details, see "Hive SQL" in *MapReduce Service (MRS) Usage Guide*.
--  DWS SQL scripts: For details, see the syntax descriptions in *Data Warehouse Service (DWS) Usage Guide*.
--  Spark SQL scripts: For details, see "Spark2x Basic Principles" in *MapReduce Service (MRS) Usage Guide*.
--  ClickHouse SQL scripts: For details, see "Common ClickHouse SQL Syntax" in *MapReduce Service (MRS) Usage Guide*.
--  Impala SQL scripts: For details, see "Impala" in *MapReduce Service (MRS) Usage Guide*.
--  Flink SQL scripts: For details, see "Stream SQL Join" in *MapReduce Service (MRS) Usage Guide*.
--  RDS SQL scripts: For details, see "Syntax" in *Relational Database Service User Guide*.
--  Presto SQL scripts: For details, see "Presto" in *MapReduce Service Overview*.
--  Spark Python scripts: For details, see "Configuring the Spark Python3 Sample Project" in *Developer Guide* in *MapReduce Service (MRS) Usage Guide*.
--  Doris SQL scripts: For details, see "Doris Basic Principles" in *MapReduce Service (MRS) Usage Guide*.
+-  DLI SQL scripts: See "Spark SQL Syntax" in *Spark SQL Syntax Reference* of the DLI service.
+-  Hive SQL scripts: See "Hive SQL" in *MapReduce Service (MRS) User Guide*.
+-  DWS SQL scripts: See *Data Warehouse Service (DWS) Usage Guide*.
+-  Spark SQL scripts: See "Spark2\ *x* Basics" in *MapReduce Service (MRS) User Guide*.
+-  ClickHouse SQL scripts: See "Common ClickHouse SQL Syntax" in *MapReduce Service (MRS) Usage Guide*.
+-  Impala SQL scripts: See "Impala" in *MapReduce Service (MRS) Usage Guide*.
+-  Flink SQL scripts: See "Flink Basic Principles" in *MapReduce Service (MRS) Usage Guide*.
+-  RDS SQL scripts: See "Syntax" in *Relational Database Service User Guide*.
+-  Presto SQL scripts: See "Presto" in *MapReduce Service Overview*.
+-  Spark Python scripts: See "Configuring the Spark Python3 Sample Project" in the *Developer Guide* in *MapReduce Service (MRS) Usage Guide*.
+-  Doris SQL scripts: See "Doris Principles" in *MapReduce Service (MRS) Usage Guide*.
 
 Prerequisites
 -------------
@@ -61,9 +61,9 @@ Procedure
       |                                   |                                                                                                                                                                                                                                                                                                                                                                    |
       |                                   | If you select a metadata catalog that has been created in LakeFormation associated with DLI, select a LakeFormation database and tables.                                                                                                                                                                                                                           |
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Resource Queue                    | Enter a resource queue for executing a job.                                                                                                                                                                                                                                                                                                                        |
+      | Resource Queue                    | Resource queue for executing a job.                                                                                                                                                                                                                                                                                                                                |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                    |
-      |                                   | You can only enter rather than select a queue for Impala SQL and Hive SQL scripts.                                                                                                                                                                                                                                                                                 |
+      |                                   | You can only enter rather than select a queue for Impala SQL scripts.                                                                                                                                                                                                                                                                                              |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                    |
       |                                   | Selects a resource queue for executing a DLI job. Set this parameter when a DLI or SQL script is created. After you select a queue, you can click |image1| to view the queue performance, including the number of running jobs and CU usage, in the last 24 hours.                                                                                                 |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                    |
@@ -115,17 +115,17 @@ Procedure
 
    The SQL syntax varies depending on the data source. Before developing an SQL statement, learn about the syntax of the corresponding data source.
 
-   -  DLI SQL scripts: For details, see "Spark SQL Syntax" in *Spark SQL Syntax Reference* of the DLI service.
-   -  Hive SQL scripts: For details, see "Hive SQL" in *MapReduce Service (MRS) Usage Guide*.
-   -  DWS SQL scripts: For details, see the syntax descriptions in *Data Warehouse Service (DWS) Usage Guide*.
-   -  Spark SQL scripts: For details, see "Spark2x Basic Principles" in *MapReduce Service (MRS) Usage Guide*.
-   -  ClickHouse SQL scripts: For details, see "Common ClickHouse SQL Syntax" in *MapReduce Service (MRS) Usage Guide*.
-   -  Impala SQL scripts: For details, see "Impala" in *MapReduce Service (MRS) Usage Guide*.
-   -  Flink SQL scripts: For details, see "Stream SQL Join" in *MapReduce Service (MRS) Usage Guide*.
-   -  RDS SQL scripts: For details, see "Syntax" in *Relational Database Service User Guide*.
-   -  Presto SQL scripts: For details, see "Presto" in *MapReduce Service Overview*.
-   -  Spark Python scripts: For details, see "Configuring the Spark Python3 Sample Project" in *Developer Guide* in *MapReduce Service (MRS) Usage Guide*.
-   -  Doris SQL scripts: For details, see "Doris Basic Principles" in *MapReduce Service (MRS) Usage Guide*.
+   -  DLI SQL scripts: See "Spark SQL Syntax" in *Spark SQL Syntax Reference* of the DLI service.
+   -  Hive SQL scripts: See "Hive SQL" in *MapReduce Service (MRS) User Guide*.
+   -  DWS SQL scripts: See *Data Warehouse Service (DWS) Usage Guide*.
+   -  Spark SQL scripts: See "Spark2\ *x* Basics" in *MapReduce Service (MRS) User Guide*.
+   -  ClickHouse SQL scripts: See "Common ClickHouse SQL Syntax" in *MapReduce Service (MRS) Usage Guide*.
+   -  Impala SQL scripts: See "Impala" in *MapReduce Service (MRS) Usage Guide*.
+   -  Flink SQL scripts: See "Flink Basic Principles" in *MapReduce Service (MRS) Usage Guide*.
+   -  RDS SQL scripts: See "Syntax" in *Relational Database Service User Guide*.
+   -  Presto SQL scripts: See "Presto" in *MapReduce Service Overview*.
+   -  Spark Python scripts: See "Configuring the Spark Python3 Sample Project" in the *Developer Guide* in *MapReduce Service (MRS) Usage Guide*.
+   -  Doris SQL scripts: See "Doris Principles" in *MapReduce Service (MRS) Usage Guide*.
 
    .. note::
 
@@ -138,13 +138,15 @@ Procedure
 
       -  RDS SQL does not support the begin ... commit transaction syntax. If necessary, use the start transaction ... commit transaction syntax.
 
-      -  The script cannot be larger than 16 MB.
+      -  The script cannot be larger than 1 MB.
 
       -  The system date obtained by using an SQL statement is different from that obtained by using the database tool. The query result is stored in the database in the YYYY-MM-DD format, but the query result displayed on the page is in the converted format.
 
       -  When a user submits a Spark SQL script to MRS, the script is submitted to the tenant queue bound to the user by default. The bound queue is the queue corresponding to tenant role of the user. If there are multiple queues, the system preferentially selects a queue based on the queue priorities. To set a fixed queue for the user to submit scripts, log in to FusionInsight Manager, choose **Tenant Resources** > **Dynamic Resource Plan**, and click the **Global User Policy** tab. For details, see "Managing Global User Policies" in *MapReduce Service (MRS) Usage Guide*.
 
-      -  Flink SQL, Hive SQL, and Spark SQL scripts support syntax check. After the check is complete, you can view the check result in the lower part of the page.
+      -  Flink SQL, Hive SQL, and Spark SQL scripts support syntax check. Click **Check Syntax**. After the SQL statement is checked, you can view the syntax check details.
+
+      -  Do not enter sensitive information, such as the AK, SK, password, and authorization information.
 
    To facilitate script development, DataArts Factory provides the following capabilities:
 
@@ -186,7 +188,7 @@ Procedure
 
    -  Data tables can be read to generate SQL statements. This function is unavailable for Flink SQL, Spark Python, Presto SQL, and ClickHouse SQL.
 
-      Click **Data Tables** on the right of the editor to display all the tables in the current database or schema. You can select tables and columns and click **Generate SQL Statement** in the lower right corner to generate an SQL statement, which you need to manually format.
+      Click **Data Tables** on the right of the editor to display all the tables in the current database or schema. You can select tables and columns and click **Generate SQL Statement** on the **Field Information** page to generate an SQL statement, which you need to manually format.
 
    -  Script parameters (Currently, only Flink SQL does not support script parameters.)
 
@@ -205,22 +207,22 @@ Procedure
       For MRS Spark SQL and MRS Hive SQL scripts, you set a program parameter by referring to **set hive.exec.parallel=true;** in the SQL statements or configure this parameter by setting **Program Parameter** on **Node Properties** of the job.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234238764.png
+      .. figure:: /_static/images/en-us_image_0000002555876040.png
          :alt: **Figure 1** Program Parameter
 
          **Figure 1** Program Parameter
 
    -  Owner
 
-      Click **Basic Info** to set the script owner and description.
+      Click **Basic Info** to set the script owner.
 
-   -  Allows you to go to the release page from the script development page in enterprise mode. Place the cursor over |image4| and click **Release**.
+   -  Allows you to go to the release page from the script development page in enterprise mode. You can switch to the task release page by clicking **Release**.
 
    -  For MRS API connections, parameters and values can be configured for Spark SQL and Hive SQL scripts. For proxy connections, this function is not supported.
 
       .. note::
 
-         Click |image5| in the upper right corner to set environment variables for scripts. The following are some examples:
+         Click |image4| in the upper right corner to set environment variables for scripts. The following are some examples:
 
          Set environment variables for a Hive SQL script:
 
@@ -246,7 +248,7 @@ Procedure
 
    .. note::
 
-      -  A maximum of 1,000 SQL statement execution results can be displayed. A maximum of 10,000 DLI SQL statement execution results can be displayed. To view more execution results, download or dump them by following the instructions in :ref:`Downloading or Dumping a Script Execution Result <dataartsstudio_01_0424__section2558253151213>`.
+      -  A maximum of 1,000 SQL statement execution results can be displayed. A maximum of 10,000 DLI SQL statement execution results can be displayed. To view more data execution results, download or dump them by following the instructions in :ref:`Downloading or Dumping a Script Execution Result <dataartsstudio_01_0424__section2558253151213>`.
       -  You can perform the following operations on execution results:
 
          -  Double-click or right-click the name of an execution result tab to rename it. The name can contain a maximum of 16 characters.
@@ -306,7 +308,7 @@ After a script is executed successfully, you can download or dump the execution 
       +-----------------------+-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Parameter             | Mandatory             | Description                                                                                                                                                                                                |
       +=======================+=======================+============================================================================================================================================================================================================+
-      | Data Format           | Yes                   | Format of the data to be exported. CSV and JSON formats are supported.                                                                                                                                     |
+      | Data Format           | Yes                   | Format of the data to be exported, which can be CSV or JSON                                                                                                                                                |
       +-----------------------+-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Resource Queue        | No                    | DLI queue where the export operation is to be performed. Set this parameter when a DLI or SQL script is created.                                                                                           |
       +-----------------------+-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -358,35 +360,35 @@ After a script is executed successfully, you can download or dump the execution 
       |                       |                       | For details about the examples of using quotation characters and escape characters, see :ref:`Example of Using Quotation Characters and Escape Characters <dataartsstudio_01_0424__section1729219531331>`. |
       +-----------------------+-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-Download or dump allows you to view more SQL script execution results. :ref:`Table 4 <dataartsstudio_01_0424__table19855813154916>` lists the maximum number of results that can be viewed, dumped, and downloaded for different types of SQL scripts.
+Download or dump allows you to view more data execution results. :ref:`Table 4 <dataartsstudio_01_0424__table19855813154916>` lists the maximum number of results that can be viewed, dumped, and downloaded for different types of SQL scripts.
 
 .. _dataartsstudio_01_0424__table19855813154916:
 
 .. table:: **Table 4** Maximum number of results that can be viewed, dumped, and downloaded
 
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | SQL Type     | Maximum Number of Results That Can Be Viewed Online | Maximum Number/Size of Results That Can Be Downloaded                                  | Maximum Number/Size of Results That Can Be Dumped |
-   +==============+=====================================================+========================================================================================+===================================================+
-   | DLI          | 10,000                                              | 1,000 records, less than 3MB                                                           | Unlimited                                         |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | Hive         | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | GaussDB(DWS) | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | Spark        | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | RDS          | 1,000                                               | 1,000 records, less than 3MB                                                           | Not supported                                     |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | Presto       | 1,000                                               | The downloaded results are directly dumped to OBS. The number of results is unlimited. | Unlimited                                         |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | ClickHouse   | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | HetuEngine   | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | Impala       | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
-   | Doris        | 1,000                                               | 1,000 records, less than 3MB                                                           | 1,000 records or 3 MB                             |
-   +--------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | SQL Type   | Maximum Number of Results That Can Be Viewed Online | Maximum Number/Size of Results That Can Be Downloaded                                  | Maximum Number/Size of Results That Can Be Dumped |
+   +============+=====================================================+========================================================================================+===================================================+
+   | DLI        | 10,000                                              | 1,000 records, less than 3MB                                                           | Unlimited                                         |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | Hive       | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | DWS        | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | Spark      | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | RDS        | 1,000                                               | 1,000 records, less than 3MB                                                           | Not supported                                     |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | Presto     | 1,000                                               | The downloaded results are directly dumped to OBS. The number of results is unlimited. | Unlimited                                         |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | ClickHouse | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | HetuEngine | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | Impala     | 1,000                                               | 1,000 records, less than 3MB                                                           | 10,000 records or 3 MB                            |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
+   | Doris      | 1,000                                               | 1,000 records, less than 3MB                                                           | 1,000 records or 3 MB                             |
+   +------------+-----------------------------------------------------+----------------------------------------------------------------------------------------+---------------------------------------------------+
 
 .. _dataartsstudio_01_0424__section1729219531331:
 
@@ -403,26 +405,25 @@ Example of Using Quotation Characters and Escape Characters
 
 -  Example:
 
-   |image6|
+   |image5|
 
    You can leave **Quotation Character** and **Escape Character** empty.
 
-   |image7|
+   |image6|
 
    If you leave them empty, the downloaded .csv file contains two rows in Excel.
 
-   |image8|
+   |image7|
 
    If you specify both of them, for example, enter double quotation marks ("), the downloaded file is as follows.
 
-   |image9|
+   |image8|
 
-.. |image1| image:: /_static/images/en-us_image_0000002269118113.png
-.. |image2| image:: /_static/images/en-us_image_0000002269198213.png
-.. |image3| image:: /_static/images/en-us_image_0000002269118105.png
-.. |image4| image:: /_static/images/en-us_image_0000002269116013.png
-.. |image5| image:: /_static/images/en-us_image_0000002234238748.png
-.. |image6| image:: /_static/images/en-us_image_0000002269198189.png
-.. |image7| image:: /_static/images/en-us_image_0000002234078892.png
-.. |image8| image:: /_static/images/en-us_image_0000002234078900.png
-.. |image9| image:: /_static/images/en-us_image_0000002234238756.png
+.. |image1| image:: /_static/images/en-us_image_0000002586396025.png
+.. |image2| image:: /_static/images/en-us_image_0000002586555987.png
+.. |image3| image:: /_static/images/en-us_image_0000002555716422.png
+.. |image4| image:: /_static/images/en-us_image_0000002586396021.png
+.. |image5| image:: /_static/images/en-us_image_0000002586555971.png
+.. |image6| image:: /_static/images/en-us_image_0000002555876038.png
+.. |image7| image:: /_static/images/en-us_image_0000002586555969.png
+.. |image8| image:: /_static/images/en-us_image_0000002586396027.png

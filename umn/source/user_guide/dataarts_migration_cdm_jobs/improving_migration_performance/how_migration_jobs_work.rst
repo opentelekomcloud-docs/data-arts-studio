@@ -12,7 +12,7 @@ Data Migration Model
 
 .. _dataartsstudio_01_0025__en-us_topic_0000001340006573_fig165851910185417:
 
-.. figure:: /_static/images/en-us_image_0000002269117481.png
+.. figure:: /_static/images/en-us_image_0000002586556693.png
    :alt: **Figure 1** Migration model used by CDM
 
    **Figure 1** Migration model used by CDM

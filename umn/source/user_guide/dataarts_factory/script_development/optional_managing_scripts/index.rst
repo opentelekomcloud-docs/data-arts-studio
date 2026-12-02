@@ -14,6 +14,8 @@
 -  :ref:`Unlocking a Script <dataartsstudio_01_0912>`
 -  :ref:`Changing the Script Owner <dataartsstudio_01_1102>`
 -  :ref:`Unlocking Scripts <dataartsstudio_01_1107>`
+-  :ref:`Copying a Script Link <dataartsstudio_01_1294>`
+-  :ref:`Copying a Script ID <dataartsstudio_01_1293>`
 
 .. toctree::
    :maxdepth: 1
@@ -28,3 +30,5 @@
    unlocking_a_script
    changing_the_script_owner
    unlocking_scripts
+   copying_a_script_link
+   copying_a_script_id

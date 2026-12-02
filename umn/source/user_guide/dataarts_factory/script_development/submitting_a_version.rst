@@ -30,10 +30,10 @@ If you submit a version, the latest script in the development state will be save
 
 #. In the script directory, double-click the developed script to access the script development page.
 
-#. Above the script editor, click **Submit** to submit a version. In the displayed dialog box, select the reviewer, enter the change description (a maximum of 128 characters allowed), and select the check box below. If you do not select this option, you cannot click **OK**. When submitting a version, you can click **Compare Version** to view the differences between the current version and the last version.
+#. Above the script editor, click **Submit** to submit a version. Select a reviewer, enter a description of a maximum of 128 characters, and select the message. If you do not select the message, you cannot click **OK**. When submitting a version, you can click **Compare Version** to view the differences between the current version and the last version.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076428.png
+   .. figure:: /_static/images/en-us_image_0000002586555541.png
       :alt: **Figure 1** Submitting a version
 
       **Figure 1** Submitting a version
@@ -78,7 +78,7 @@ The procedure is as follows:
    If the content in the development state is not submitted, the content will be overwritten after the rollback. In this case, you must submit the rollback version again to make it take effect. By default, the latest submitted version is used for scheduling.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269115641.png
+   .. figure:: /_static/images/en-us_image_0000002586395589.png
       :alt: **Figure 2** Rolling back a version
 
       **Figure 2** Rolling back a version
@@ -97,7 +97,7 @@ The procedure is as follows:
 #. On the right of the page, click the **Versions** tab and view the version submission records. Select the versions to be compared and click **Compare Version**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076436.png
+   .. figure:: /_static/images/en-us_image_0000002586395591.png
       :alt: **Figure 3** Comparing versions
 
       **Figure 3** Comparing versions
@@ -105,10 +105,10 @@ The procedure is as follows:
 #. A new page is displayed, showing the script content of different versions on the left and right separately. The differences between the two versions have been marked. You can use the |image1| and |image2| buttons in the upper right corner to go to the previous or next change.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236252.png
+   .. figure:: /_static/images/en-us_image_0000002586555529.png
       :alt: **Figure 4** Version comparison details
 
       **Figure 4** Version comparison details
 
-.. |image1| image:: /_static/images/en-us_image_0000002271689457.png
-.. |image2| image:: /_static/images/en-us_image_0000002271769549.png
+.. |image1| image:: /_static/images/en-us_image_0000002555715990.png
+.. |image2| image:: /_static/images/en-us_image_0000002586555547.png

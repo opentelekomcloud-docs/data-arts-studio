@@ -22,7 +22,7 @@ Procedure
 
 #. Log in to the management console and choose **Cloud Trace Service** from the service list.
 
-#. The trace list is displayed by default. You can filter traces.
+#. **Optional:** The trace list is displayed by default. You can filter traces.
 
    The sources of DataArts Studio traces include:
 
@@ -31,7 +31,7 @@ Procedure
    -  **DLG**: traces of Management Center, DataArts Architecture, DataArts Quality, DataArts Catalog, and DataArts DataService
 
 
-   .. figure:: /_static/images/en-us_image_0000002269204349.png
+   .. figure:: /_static/images/en-us_image_0000002555718420.png
       :alt: **Figure 1** CDM traces
 
       **Figure 1** CDM traces
@@ -42,4 +42,4 @@ Procedure
 
    For more information about CTS, see *Cloud Trace Service User Guide*.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234085076.png
+.. |image1| image:: /_static/images/en-us_image_0000002586398019.png

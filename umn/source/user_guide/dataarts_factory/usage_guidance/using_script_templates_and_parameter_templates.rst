@@ -15,9 +15,9 @@ This function applies to the following scenarios:
 -  Use a script template in a single-task Flink SQL job.
 -  Use template parameters in a single-task Flink JAR job.
 
-   .. note::
+.. note::
 
-      When you use a script template in a script, ensure that the SQL statement is in **@@{Script template}** format.
+   When you use a script template in a script, ensure that the SQL statement is in **@@{Script template}** format.
 
 Prerequisites
 -------------
@@ -36,7 +36,7 @@ Using Templates
    #. Click **Template**. In the slide-out pane, select a template, for example, **412_mobna**. You can select multiple templates.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269199961.png
+      .. figure:: /_static/images/en-us_image_0000002586397129.png
          :alt: **Figure 1** Using a script template
 
          **Figure 1** Using a script template
@@ -56,7 +56,7 @@ Using Templates
       After the script is selected, the template parameters and values used by the script are automatically displayed.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234080688.png
+      .. figure:: /_static/images/en-us_image_0000002586557085.png
          :alt: **Figure 2** Using the Flink SQL script
 
          **Figure 2** Using the Flink SQL script
@@ -70,7 +70,7 @@ Using Templates
       The parameter names and values are automatically displayed.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269199973.png
+      .. figure:: /_static/images/en-us_image_0000002586397133.png
          :alt: **Figure 3** Using a parameter template for program parameters
 
          **Figure 3** Using a parameter template for program parameters
@@ -84,7 +84,7 @@ Using Templates
    #. Click **Template**. In the slide-out pane, select a template, for example, **412_mobna**. You can select multiple templates.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269199985.png
+      .. figure:: /_static/images/en-us_image_0000002555717536.png
          :alt: **Figure 4** Using a script template in a single-task Flink SQL job
 
          **Figure 4** Using a script template in a single-task Flink SQL job
@@ -104,9 +104,9 @@ Using Templates
       The parameter names and values are automatically displayed.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234080700.png
+      .. figure:: /_static/images/en-us_image_0000002586557089.png
          :alt: **Figure 5** Using a script template in a single-task Flink JAR job.
 
          **Figure 5** Using a script template in a single-task Flink JAR job.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234240552.png
+.. |image1| image:: /_static/images/en-us_image_0000002555877162.png

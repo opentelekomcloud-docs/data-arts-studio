@@ -11,7 +11,7 @@ Symptom
 The default queue of a new DLI SQL script has been deleted.
 
 
-.. figure:: /_static/images/en-us_image_0000002269115609.png
+.. figure:: /_static/images/en-us_image_0000002586392413.png
    :alt: **Figure 1** DLI SQL script
 
    **Figure 1** DLI SQL script

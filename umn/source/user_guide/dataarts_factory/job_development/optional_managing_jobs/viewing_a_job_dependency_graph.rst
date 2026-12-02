@@ -21,19 +21,19 @@ Procedure
 
 #. In the left navigation pane of DataArts Factory, choose **Development** > **Develop Job**.
 
-#. In the job directory, right-click the job you want to view and choose **View Job Dependency Graph** from the shortcut menu.
+#. In the job directory, right-click the job you want to view and select **View Job Dependency Graph**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269204853.png
-      :alt: **Figure 1** Job Dependency page
+   .. figure:: /_static/images/en-us_image_0000002555718510.png
+      :alt: **Figure 1** Development-State Job Dependency View page
 
-      **Figure 1** Job Dependency page
+      **Figure 1** Development-State Job Dependency View page
 
-#. On the displayed **Job Dependency** page, perform any of the following operations:
+#. On the displayed **Development-State Job Dependency View** page, perform any of the following operations:
 
-   -  In the upper right corner, select **Display complete dependency graphs**, **Display the current job and its upstream and downstream jobs**, or **Display the current job and its directly connected jobs**.
+   -  Select **Display complete dependency graphs**, **Display the current job and its upstream and downstream jobs**, or **Display the current job and its directly connected jobs**.
 
-   -  In the search box in the upper right corner, you can enter the name of a node to search for the node. The node found will be highlighted.
+   -  You can search for a job by name. The job found is highlighted.
 
    -  Click **Download** to download the job dependency file.
 
@@ -44,7 +44,7 @@ Procedure
    -  When the cursor is hovered on a job node, the node is marked green, its upstream job is marked blue, and its downstream job is marked yellow.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269124773.png
+      .. figure:: /_static/images/en-us_image_0000002555878138.png
          :alt: **Figure 2** Marking upstream and downstream job nodes of a node
 
          **Figure 2** Marking upstream and downstream job nodes of a node
@@ -52,21 +52,20 @@ Procedure
    -  Right-click a job node to view the job, copy the job name, and collapse upstream or downstream jobs.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234085576.png
+      .. figure:: /_static/images/en-us_image_0000002586558059.png
          :alt: **Figure 3** Job node operations
 
          **Figure 3** Job node operations
 
-
-Viewing a Job Dependency Graph
-------------------------------
+Viewing the Job Dependency Graph
+--------------------------------
 
 #. In the left navigation pane of DataArts Factory, choose **Development** > **Develop Job**.
 
 #. Right-click the job directory and select **View Job Dependency Graph**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234085584.png
+   .. figure:: /_static/images/en-us_image_0000002555878136.png
       :alt: **Figure 4** Viewing the job dependency graph
 
       **Figure 4** Viewing the job dependency graph

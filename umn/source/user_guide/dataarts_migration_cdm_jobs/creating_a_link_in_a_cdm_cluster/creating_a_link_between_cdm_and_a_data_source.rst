@@ -28,7 +28,7 @@ Prerequisites
    -  If the destination data source is a cloud service (such as DWS, MRS, and ECS), the following requirements must be met for network interconnection:
 
       -  If the CDM cluster and the cloud service are in different regions, a public network or a dedicated connection is required for enabling communication between the CDM cluster and the cloud service. If the Internet is used for communication, ensure that an EIP has been bound to the CDM cluster, the host where the data source is located can access the Internet, and the port has been enabled in the firewall rules.
-      -  If the CDM cluster and the cloud service are in the same region, VPC, subnet, and security group, they can communicate with each other by default. If they are in the same VPC but in different subnets or security groups, you must configure routing rules and security group rules. For details about how to configure routing rules, see "Adding Routes to a Route Table" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*. For details about how to configure security group rules, see "Security Group" > "Adding a Security Group Rule" in Virtual Private Cloud (VPC) x.x.x User Guide in Virtual Private Cloud (VPC) x.x.x Usage Guide.
+      -  If the CDM cluster and the cloud service are in the same region, VPC, subnet, and security group, they can communicate with each other by default. If they are in the same VPC but in different subnets or security groups, you must configure routing rules and security group rules. For details about how to configure routing rules, see "Adding Routes to a Route Table" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*. For details about how to configure security group rules, see "Security Group" > "Adding a Security Group Rule" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*.
       -  The cloud service instance and the CDM cluster belong to the same enterprise project. If they do not, you can modify the enterprise project of the workspace.
 
 -  You have obtained the URL and the account for accessing the data source. The account is granted with the read and write permissions for the data source.
@@ -43,7 +43,7 @@ Creating Links
    The connectors are classified based on the type of the data source to be connected. All supported data types are displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235252.png
+   .. figure:: /_static/images/en-us_image_0000002586554817.png
       :alt: **Figure 1** Selecting a connector type
 
       **Figure 1** Selecting a connector type
@@ -64,7 +64,7 @@ Creating Links
       | -  PostgreSQL                     |                                                                                                                                                                                                                        |
       | -  Microsoft SQL Server           |                                                                                                                                                                                                                        |
       +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Data Warehouse Service            | For details about the parameters, see :ref:`GaussDB(DWS) Link Parameters <dataartsstudio_01_0226>`.                                                                                                                    |
+      | Data Warehouse Service            | For details about the parameters, see :ref:`DWS Link Parameters <dataartsstudio_01_0226>`.                                                                                                                             |
       +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | SAP HANA                          | For details about the parameters, see :ref:`SAP HANA Link Parameters <dataartsstudio_01_0227>`.                                                                                                                        |
       +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -129,10 +129,6 @@ Creating Links
       +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Shentong database                 | For details about the parameters, see :ref:`ShenTong Database Link Parameters <dataartsstudio_01_0290>`.                                                                                                               |
       +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-
-   .. note::
-
-      Currently, the following data sources are in the OBT phase: FusionInsight HDFS, FusionInsight HBase, FusionInsight Hive, SAP HANA, Document Database Service, CloudTable Service, Cassandra, DMS Kafka, Cloud Search Service, Sharding Database, and ShenTong Database.
 
 #. After configuring the parameters of the link, click **Test** to check whether the link is available. Alternatively, click **Save**, and the system checks automatically.
 

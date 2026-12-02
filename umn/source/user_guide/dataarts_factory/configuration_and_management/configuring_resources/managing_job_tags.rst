@@ -18,14 +18,14 @@ Adding a Job Tag
 
    .. note::
 
-      You can add a maximum of 100 job tags.
+      By default, a maximum of 100 job tags are allowed. You can configure the number of job tags by setting a parameter.
 
 Deleting a Job Tag
 ------------------
 
 #. In the navigation pane, choose **Configuration** > **Configure**.
 #. Choose **Job Tag**.
-#. Locate the tag you want to delete and click **Delete** in the **Operation** column. In the displayed dialog box, click **OK**.
+#. Locate the tag you want to delete and click **Delete** in the **Operation** column. In the displayed dialog box, click **OK**. To delete multiple tags, select them and click **Batch Delete**. In the displayed dialog box, click **OK**. Tags that are in use cannot be deleted.
 
    .. note::
 
@@ -60,7 +60,7 @@ To perform these operations, you must have the **DARTS** **Administrator**, **Te
 Importing Job Tags
 ------------------
 
-To perform these operations, you must have the **Administrator**, **Tenant Administrator**, or workspace administrator permission.
+To perform these operations, you must have the **Administrator** or workspace administrator permission.
 
 #. In the navigation pane, choose **Configuration** > **Configure**.
 #. Choose **Job Tag**.
@@ -99,7 +99,7 @@ Exporting Job Tags
    The following figure shows the exported job tags.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269118469.png
+   .. figure:: /_static/images/en-us_image_0000002586556931.png
       :alt: **Figure 1** Exporting job tags
 
       **Figure 1** Exporting job tags
@@ -107,4 +107,4 @@ Exporting Job Tags
    .. note::
 
       -  In the exported file, the first row is the tag name, and the first column is the job name. If a job has a specified tag, the value in the corresponding cell is 1. Otherwise, the value is 0.
-      -  The first column displays names of all the jobs in the workspace, including real-time job nodes, For Each subjobs, and Subjob subjobs.
+      -  The first column displays names of all the jobs in the workspace, including real-time job nodes, For Each subjobs and Subjob subjobs.

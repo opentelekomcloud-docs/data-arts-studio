@@ -23,7 +23,7 @@ Solutions
 #. Step 2: Schedule the job.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236592.png
+   .. figure:: /_static/images/en-us_image_0000002555872520.png
       :alt: **Figure 1** Submitting a version
 
       **Figure 1** Submitting a version

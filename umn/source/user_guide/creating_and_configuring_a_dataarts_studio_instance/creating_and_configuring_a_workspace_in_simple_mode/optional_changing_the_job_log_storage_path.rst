@@ -26,18 +26,18 @@ Procedure
 
 #. Log in to the DataArts Studio console by following the instructions in :ref:`Accessing the DataArts Studio Instance Console <dataartsstudio_01_0001>`.
 
-#. On the **Workspaces** page, locate the target workspace and click **Edit** in the **Operation** column.
+#. On the **Workspaces** page, locate a workspace and click **Edit** in the **Operation** column.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235668.png
+   .. figure:: /_static/images/en-us_image_0000002586395155.png
       :alt: **Figure 1** Workspace Information dialog box
 
       **Figure 1** Workspace Information dialog box
 
-#. In the **Workspace Information** dialog box, click **Select** next to **Job Log Path** and **Dirty Data Path** and select a path.
+#. In the **Workspace Information** dialog box, click **Select OBS Path** next to **Job Log Path** and **Dirty Data Path** and select a path.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234239032.png
+   .. figure:: /_static/images/en-us_image_0000002555717532.png
       :alt: **Figure 2** Changing the job log path and DLI dirty data path
 
       **Figure 2** Changing the job log path and DLI dirty data path

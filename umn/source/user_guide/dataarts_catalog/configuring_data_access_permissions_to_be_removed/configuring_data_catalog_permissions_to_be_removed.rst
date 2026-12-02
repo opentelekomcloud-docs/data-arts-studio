@@ -35,7 +35,7 @@ Managing a Data Catalog Permissions Rule
       After a data catalog permissions rule takes effect, only users to whom the configured data directory permissions rule applies can manage data assets with specified tags or classifications. For example, if **Type** is set to **Tag**, **Scope** is set to **test**, and **User** is set to **A**, user A can manage assets with tag **test** after the permissions rule is enabled.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269123285.png
+   .. figure:: /_static/images/en-us_image_0000002586557479.png
       :alt: **Figure 1** Creating a rule
 
       **Figure 1** Creating a rule

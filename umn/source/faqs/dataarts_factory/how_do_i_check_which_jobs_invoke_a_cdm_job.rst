@@ -26,7 +26,7 @@ Solution
       You can query the scheduling and execution information of CDMJob operators by **CDMJob** in **Node Type**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077152.png
+   .. figure:: /_static/images/en-us_image_0000002555873092.png
       :alt: **Figure 1** Batch Job Monitoring
 
       **Figure 1** Batch Job Monitoring

@@ -31,7 +31,7 @@ Creating a Masking Policy
       A data classification rule can be bound to only one masking algorithm.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242548.png
+   .. figure:: /_static/images/en-us_image_0000002555877758.png
       :alt: **Figure 1** Creating a masking policy
 
       **Figure 1** Creating a masking policy

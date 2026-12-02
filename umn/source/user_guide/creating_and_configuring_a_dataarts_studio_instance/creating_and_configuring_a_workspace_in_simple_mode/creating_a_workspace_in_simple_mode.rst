@@ -37,7 +37,7 @@ Creating a Workspace
 #. On the **Workspaces** page, click **Create Workspace**. In the displayed dialog box, set the parameters listed in :ref:`Table 1 <dataartsstudio_01_0116__en-us_topic_0196417517_table1413713319103>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269119389.png
+   .. figure:: /_static/images/en-us_image_0000002586397235.png
       :alt: **Figure 1** Creating a workspace
 
       **Figure 1** Creating a workspace
@@ -60,7 +60,7 @@ Creating a Workspace
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Enterprise Project                | Enterprise project associated with the default workspace of the DataArts Studio instance.                                                                                                                                                                                                                                                                                                  |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                                            |
-      |                                   | This parameter is available only when an enterprise project has been created. If you want to connect the DataArts Studio instance to an instance of another cloud service, such as GaussDB(DWS), MRS, and RDS, ensure that the enterprise project of the DataArts Studio instance's workspace is the same as that of the target cloud service instance.                                    |
+      |                                   | This parameter is available only when an enterprise project has been created. If you want to connect the DataArts Studio instance to an instance of another cloud service, such as DWS, MRS, and RDS, ensure that the enterprise project of the DataArts Studio instance's workspace is the same as that of the target cloud service instance.                                             |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                                            |
       |                                   | -  You can create only one DataArts Studio instance for an enterprise project.                                                                                                                                                                                                                                                                                                             |
       |                                   | -  If you want to enable communication between DataArts Studio and another cloud service, ensure that the enterprise project of DataArts Studio is the same as that of the target cloud service.                                                                                                                                                                                           |
@@ -71,7 +71,7 @@ Creating a Workspace
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Job Log Path                      | OBS bucket for storing the job logs of DataArts Factory of DataArts Studio. To use the DataArts Factory module of DataArts Studio, workspace members must have the read and write permissions on the OBS bucket for storing job logs. Otherwise, the system cannot read or write job logs of DataArts Factory.                                                                             |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                                            |
-      |                                   | -  Click **Select**. You can select an existing OBS bucket. The selected OBS bucket is globally configured in the current workspace.                                                                                                                                                                                                                                                       |
+      |                                   | -  Click **Select OBS Path**. You can select an existing OBS bucket. The selected OBS bucket is globally configured in the current workspace.                                                                                                                                                                                                                                              |
       |                                   | -  If this parameter is not set, job logs generated during data development are stored in the OBS bucket named **dlf-log-{projectId}** by default. **{projectId}** indicates the project ID, which can be obtained in the following way:                                                                                                                                                   |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                                            |
       |                                   |    a. Register with and log in to the management console.                                                                                                                                                                                                                                                                                                                                  |
@@ -84,7 +84,7 @@ Creating a Workspace
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Dirty Data Path                   | OBS bucket for storing dirty data generated during DLI SQL execution in DataArts Factory of DataArts Studio. To use DataArts Factory to develop and execute DLI SQL statements, workspace members must have the read and write permissions on the OBS bucket where DLI dirty data is stored. Otherwise, the system cannot read or write the dirty data generated during DLI SQL execution. |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                                            |
-      |                                   | -  Click **Select**. You can select a created OBS bucket. The selected OBS bucket is globally configured in the current workspace.                                                                                                                                                                                                                                                         |
+      |                                   | -  Click **Select OBS Path**. You can select a created OBS bucket. The selected OBS bucket is globally configured in the current workspace.                                                                                                                                                                                                                                                |
       |                                   | -  If you do not set this parameter, dirty data generated during DLI SQL execution is stored in the OBS bucket named **dlf-log-{projectId}** by default.                                                                                                                                                                                                                                   |
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
@@ -95,13 +95,13 @@ Related Operations
 
 -  Disabling a workspace: After a workspace is created, it is enabled by default. If you do not need a workspace, you can disable it. If you want to use it in the future, you can enable it again.
 
-   On the **Workspaces** page, locate the target workspace, click **More** in the **Operation** column, and select **Disable Workspace**. In the **Disable Workspace** dialog box displayed, read the impact of disabling a workspace. If you want to continue, click **Yes**.
+   On the **Workspaces** page, locate the target workspace and click **More** in the **Operation** column, and select **Disable Workspace**. In the **Disable Workspace** dialog box displayed, read the impact of disabling a workspace. If you want to continue, click **Yes**.
 
    .. note::
 
-      If you disable a workspace, you cannot access the workspace, edit the workspace, or view the quota of the workspace. In addition, jobs being scheduled in the workspace will stop.
+      If you disable a workspace, you cannot access the workspace, or edit the workspace, or view the quota of the workspace. In addition, jobs being scheduled in the workspace will stop.
 
--  Enabling a workspace: On the **Workspaces** page, locate the workspace you want to enable, click **More** in the **Status** column, and select **Enable Workspace**. In the **Enable Workspace** dialog box displayed, read the impact of enabling a workspace. If you want to continue, click **Yes**.
+-  Enabling a workspace: On the **Workspaces** page, locate the workspace you want to enable and click **More** in the **Status** column, and select **Enable Workspace**. In the **Enable Workspace** dialog box displayed, read the impact of enabling a workspace. If you want to continue, click **Yes**.
 
 -  Editing a workspace: On the **Workspaces** page, locate the workspace you want to edit and click **Edit** in the **Operation** column. In the displayed **Workspace Information** dialog box, modify workspace parameters by referring to :ref:`Table 1 <dataartsstudio_01_0116__en-us_topic_0196417517_table1413713319103>` and click **OK**.
 
@@ -111,7 +111,7 @@ Related Operations
 
 -  Pinning a workspace to top: On the **Workspaces** page, locate a workspace, click **More** in the **Operation** column, and select **Pin to Top**.
 
--  Deleting a workspace: On the **Workspaces** page, locate a workspace, click **More** in the **Operation** column, and select **Delete**. In the **Delete Workspace** dialog box, click **OK**.
+-  Deleting a workspace: On the **Workspaces** page, locate a workspace, click **More** in the **Operation** column, and select **Delete**. In the **Delete Workspace** dialog box, enter **DELETE** and click **OK**.
 
    .. note::
 
@@ -131,7 +131,7 @@ Related Operations
    If any module has resources, delete the resources as prompted and try again.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234240048.png
+   .. figure:: /_static/images/en-us_image_0000002555717632.png
       :alt: **Figure 2** Message indicating that the workspace cannot be deleted
 
       **Figure 2** Message indicating that the workspace cannot be deleted

@@ -30,10 +30,10 @@ If you submit a version, the latest job in the development state will be saved a
 
 #. In the job directory, double-click the developed job to access the job development page.
 
-#. Above the job canvas or editor, click **Submit** to submit a version. In the displayed dialog box, select the reviewer, enter the change description (a maximum of 128 characters allowed), and select the check box below. If you do not select this option, you cannot click **OK**. When submitting a version, you can click **Compare Version** to view the differences between the current version and the last version.
+#. Above the job canvas or editor, click **Submit** to submit a version. Select a reviewer, enter a description of a maximum of 128 characters, and select the message. If you do not select the message, you cannot click **OK**. When submitting a version, you can click **Compare Version** to view the differences between the current version and the last version.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269120589.png
+   .. figure:: /_static/images/en-us_image_0000002586397681.png
       :alt: **Figure 1** Submitting a version
 
       **Figure 1** Submitting a version
@@ -47,6 +47,8 @@ If you submit a version, the latest job in the development state will be saved a
       -  If review is enabled, the following operations need to be reviewed: submitting jobs, deleting jobs, and importing submitted jobs.
 
       -  Before disabling the review function, ensure that there are no requests pending review in the current workspace.
+
+      -  When you click Submit, the system displays the message **Not scheduling. This version will be executed when you click Execute.**
 
       -  The enterprise mode does not support the review function.
 
@@ -73,7 +75,7 @@ The procedure is as follows:
 #. On the right of the page, click the **Versions** tab and view the version submission records. Select the version to be rolled back and click **Roll Back**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002236652800.png
+   .. figure:: /_static/images/en-us_image_0000002555877708.png
       :alt: **Figure 2** Rolling back the version
 
       **Figure 2** Rolling back the version
@@ -98,7 +100,7 @@ The procedure is as follows:
    A new page is displayed, showing the job definition of the version. You cannot modify any job attributes in this window.
 
 
-   .. figure:: /_static/images/en-us_image_0000002271691905.png
+   .. figure:: /_static/images/en-us_image_0000002555718084.png
       :alt: **Figure 3** Viewing version details
 
       **Figure 3** Viewing version details
@@ -119,7 +121,7 @@ Version Comparison
    If you select only one version, the selected version is compared with the JSON of the development-state job. If you select two versions, the JSON of the two versions is compared.
 
 
-   .. figure:: /_static/images/en-us_image_0000002424391793.png
+   .. figure:: /_static/images/en-us_image_0000002586557637.png
       :alt: **Figure 4** Comparing versions
 
       **Figure 4** Comparing versions

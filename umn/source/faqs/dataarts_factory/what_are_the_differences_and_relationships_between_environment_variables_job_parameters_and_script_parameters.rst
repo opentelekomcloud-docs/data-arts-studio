@@ -23,7 +23,7 @@ Introduction and usage of environment variables, job parameters, and script para
    -  The value of a constant in different workspaces is the same. When importing a constant to another workspace, you do not need to reconfigure its value.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076288.png
+   .. figure:: /_static/images/en-us_image_0000002555712634.png
       :alt: **Figure 1** Environment variable
 
       **Figure 1** Environment variable
@@ -34,7 +34,7 @@ Introduction and usage of environment variables, job parameters, and script para
    -  The value of a constant in different jobs is the same. When importing a constant to another job, you do not need to reconfigure its value.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195581.png
+   .. figure:: /_static/images/en-us_image_0000002586392247.png
       :alt: **Figure 2** Job parameter.
 
       **Figure 2** Job parameter.
@@ -47,14 +47,14 @@ Introduction and usage of environment variables, job parameters, and script para
 
    .. _dataartsstudio_03_0136__fig136485075917:
 
-   .. figure:: /_static/images/en-us_image_0000002269195577.png
+   .. figure:: /_static/images/en-us_image_0000002586552189.png
       :alt: **Figure 3** Configuring script parameters when the script is executed independently
 
       **Figure 3** Configuring script parameters when the script is executed independently
 
    .. _dataartsstudio_03_0136__fig1236415017593:
 
-   .. figure:: /_static/images/en-us_image_0000002269115493.png
+   .. figure:: /_static/images/en-us_image_0000002586392237.png
       :alt: **Figure 4** Configuring script parameters when the script is executed by job scheduling
 
       **Figure 4** Configuring script parameters when the script is executed by job scheduling

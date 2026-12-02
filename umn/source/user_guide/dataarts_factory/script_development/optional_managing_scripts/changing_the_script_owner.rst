@@ -19,7 +19,7 @@ Procedure
 #. At the top of the script directory, click |image1| and select **Configure Owner**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234080928.png
+   .. figure:: /_static/images/en-us_image_0000002555877402.png
       :alt: **Figure 1** Changing the owner
 
       **Figure 1** Changing the owner
@@ -28,4 +28,4 @@ Procedure
 
 #. When the owner is changed, click **Close**.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269200193.png
+.. |image1| image:: /_static/images/en-us_image_0000002555877404.png

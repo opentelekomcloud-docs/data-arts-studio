@@ -8,7 +8,7 @@ What Are the Differences Between the Metrics in DataArts Architecture and DataAr
 Symptom
 -------
 
-Differences between the metrics in DataArts Architecture and DataArts Quality
+Differences between the metrics in DataArts Architecture and those in DataArts Quality?
 
 Solution
 --------

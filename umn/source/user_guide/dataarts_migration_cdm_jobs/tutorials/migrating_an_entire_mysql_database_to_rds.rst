@@ -98,7 +98,7 @@ Creating an RDS Link
 #. Click **Job Management** in the **Operation** column of the CDM cluster. On the displayed page, click the **Links** tab and then **Create Link**. The **Select Connector** page is displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235252.png
+   .. figure:: /_static/images/en-us_image_0000002586554817.png
       :alt: **Figure 1** Selecting a connector type
 
       **Figure 1** Selecting a connector type
@@ -127,7 +127,7 @@ Creating an Entire DB Migration Job
 
    .. _dataartsstudio_01_0098__en-us_topic_0108275389_fig4434922711956:
 
-   .. figure:: /_static/images/en-us_image_0000002234081548.png
+   .. figure:: /_static/images/en-us_image_0000002555877690.png
       :alt: **Figure 2** Creating an entire DB migration job
 
       **Figure 2** Creating an entire DB migration job

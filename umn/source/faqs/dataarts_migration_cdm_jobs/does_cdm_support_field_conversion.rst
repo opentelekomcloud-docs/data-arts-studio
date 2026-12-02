@@ -16,7 +16,7 @@ Yes. CDM supports the following field converters:
 You can create a field converter on the **Map Field** page when creating a table/file migration job.
 
 
-.. figure:: /_static/images/en-us_image_0000002234076316.png
+.. figure:: /_static/images/en-us_image_0000002555712648.png
    :alt: **Figure 1** Creating a field converter
 
    **Figure 1** Creating a field converter
@@ -81,9 +81,17 @@ During data conversion, if the content to be replaced contains a special charact
 
       Expression: DateUtils.format(DateUtils.parseDate(row[0],"yyyy-MM-dd HH:mm:ss"),"yyyyMMdd")
 
-   #. Convert a timestamp to a date string in *yyyy-MM-dd hh:mm:ss* format, for example, convert **1701312046588** to **2023-11-30 10:40:46**.
+   #. Convert a timestamp **in milliseconds** to a date string in *yyyy-MM-dd hh:mm:ss* format, for example, convert **1701312046588** to **2023-11-30 10:40:46**.
 
-      Expression: DateUtils.format(NumberUtils.toLong(value),"yyyy-MM-dd HH:mm:ss")
+      If the current field is a string, use the following expression: DateUtils.format(NumberUtils.toLong(value),"yyyy-MM-dd HH:mm:ss").
+
+      If the current field is a numeric, use the following expression: DateUtils.format(value,"yyyy-MM-dd HH:mm:ss").
+
+   #. Convert a timestamp **in seconds** to a date string in *yyyy-MM-dd hh:mm:ss* format, for example, convert **1701312046** to **2023-11-30 10:40:46**.
+
+      If the current field is a string, use the following expression: DateUtils.format(NumberUtils.toLong(value+"000"),"yyyy-MM-dd HH:mm:ss").
+
+      If the current field is a numeric, use the following expression: DateUtils.format(value*1000,"yyyy-MM-dd HH:mm:ss").
 
    #. Convert a date string in the yyyy-MM-dd hh:mm:ss format to a timestamp.
 

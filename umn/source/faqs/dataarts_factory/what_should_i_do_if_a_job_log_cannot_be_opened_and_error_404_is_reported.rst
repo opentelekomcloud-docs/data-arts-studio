@@ -33,7 +33,7 @@ To configure the bucket directory for storing job logs, perform the following st
 #. In the displayed **Workspace Information** dialog box, click the **Select** button next to **Job Log Path** and select a path.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236924.png
+   .. figure:: /_static/images/en-us_image_0000002555872690.png
       :alt: **Figure 1** Changing the job log path
 
       **Figure 1** Changing the job log path

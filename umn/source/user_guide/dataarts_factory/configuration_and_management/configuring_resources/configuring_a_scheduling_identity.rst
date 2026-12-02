@@ -28,7 +28,7 @@ Scheduling identities are classified into agencies and IAM accounts.
    -  Public agencies: They apply to all jobs in the workspace. For details about how to configure a public agency, see :ref:`Configuring a Public Agency <dataartsstudio_01_0555__section3485198599>`.
    -  Job agencies: They apply only to a single job. For details about how to configure a job agency, see :ref:`Configuring a Job-Level Agency <dataartsstudio_01_0555__section20224154881414>`.
 
--  IAM accounts: You can configure IAM accounts through user groups in a unified manner and manage permissions in an easier way than agencies. IAM accounts also have better compatibility and support MRS nodes (MRS Presto SQL, MRS Spark, MRS Spark Python, MRS Flink Job, and MRS MapReduce), directly connected nodes (MRS Spark SQL and MRS Hive SQL), and ETL Job nodes whose destination is DWS, so IAM accounts can be used to submit jobs for some MRS clusters and ETL Job nodes that cannot be submitted through agencies.
+-  IAM accounts: You can configure IAM accounts through user groups in a unified manner and manage permissions in an easier way than agencies. IAM accounts also have better compatibility and support MRS nodes (MRS Presto SQL, MRS Spark, MRS Spark Python, MRS Flink Job, and MRS MapReduce), nodes connected through APIs (MRS Spark SQL and MRS Hive SQL), and ETL Job nodes whose destination is DWS, so IAM accounts can be used to submit jobs for some MRS clusters and ETL Job nodes that cannot be submitted through agencies.
 
    IAM accounts are classified into the following types:
 
@@ -42,15 +42,15 @@ Scheduling identities are classified into agencies and IAM accounts.
 Priorities of Scheduling Identities
 -----------------------------------
 
-The system obtains permissions for the job agency, public agency, execution user, and public IAM account in sequence, and then executes jobs with the permissions.
+The system obtains permissions for job agencies, public agencies, execution users, public IAM accounts, and users who schedule jobs in sequence, and then executes jobs with the permissions.
 
 By default, a job is executed by the user who starts the job. If a job is started by a user without the required permissions, the job fails to be executed due to insufficient permissions. You can configure a scheduling identity to resolve this issue.
 
 Constraints
 -----------
 
--  To create or modify an agency, you must have the **Security Administrator** permissions.
--  To configure a workspace-level scheduling identity, you must have the **DARTS Administrator** or **Tenant Administrator** policy.
+-  To create or modify an agency, you must have the **Security Administrator** permission.
+-  To configure a workspace-level scheduling identity, you must have the **DARTS Administrator** or **Tenant Administrator** permission.
 -  To configure a job-level agency, you must have the permission to view the list of agencies.
 
 .. _dataartsstudio_01_0555__section3485198599:
@@ -73,7 +73,7 @@ Configuring a Public Agency
 #. Click **+** to select an agency or create one. For how to create an agency and configure permissions, see :ref:`Reference: Creating an Agency <dataartsstudio_01_0555__section17505112912402>` and :ref:`Reference: Configuring Agency Permissions <dataartsstudio_01_0555__section1813152013116>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195201.png
+   .. figure:: /_static/images/en-us_image_0000002555715502.png
       :alt: **Figure 1** Configuring a workspace-level agency
 
       **Figure 1** Configuring a workspace-level agency
@@ -102,7 +102,7 @@ Configuring a Job-Level Agency
 #. Right-click the job directory and choose **Create Job** from the shortcut menu. The **Create Job** dialog box is displayed. If a workspace-level agency has been configured, it is used for the job by default. You can also select another agency from the agency list. For how to create an agency and configure permissions, see :ref:`Reference: Creating an Agency <dataartsstudio_01_0555__section17505112912402>` and :ref:`Reference: Configuring Agency Permissions <dataartsstudio_01_0555__section1813152013116>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235800.png
+   .. figure:: /_static/images/en-us_image_0000002586395109.png
       :alt: **Figure 2** Configuring an agency for a job
 
       **Figure 2** Configuring an agency for a job
@@ -142,7 +142,7 @@ Reference: Creating an Agency
 #. In the navigation pane, choose **Agencies** and click **Create** **Agency**.
 #. Enter an agency name, for example, **DGC_agency**.
 #. On the displayed page, select **Cloud service** for **Agency Type** and **Data Lake Governance Center (DGC)** for **Cloud Service**. This grants operation permissions to DataArts Studio so that DataArts Studio can use cloud services and perform O&M for you.
-#. Click **Next**.
+#. Click **OK**. When message "Authorize the created agency?" is displayed, click **Authorize**.
 #. On the **Authorize Agency** page, search for and select the **Tenant Administrator** policy. Then click **Next**.
 
    -  Users assigned the **Tenant Administrator** policy have all permissions on all services except on IAMIAM. Therefore, delegate the **Tenant Administrator** policy to DataArts Studio so that DataArts Studio can access all related services.
@@ -150,7 +150,7 @@ Reference: Creating an Agency
    -  If you want to meet the security control requirements for fewer permissions, you only need to configure the **OBS OperateAccess** permissions (During job execution, execution log information needs to be written to OBS. Therefore, you need to add the **OBS OperateAccess** permissions.) Then, configure different agency permissions based on the node type in the job. For example, if a job contains only the **Import GES** node, you can configure the **GES Administrator** and **OBS OperateAccess** permissions. For details, see :ref:`Reference: Configuring Agency Permissions <dataartsstudio_01_0555__section1813152013116>`.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269195241.png
+      .. figure:: /_static/images/en-us_image_0000002555875146.png
          :alt: **Figure 3** Assigning permissions
 
          **Figure 3** Assigning permissions
@@ -198,17 +198,17 @@ The **Admin** permissions can also be configured based on the operations, resour
    | -  MRS Spark SQL and MRS Hive SQL (connecting to MRS clusters through MRS APIs)                     |                             |                                                                                                                                                                                           |
    |                                                                                                     | MRS Fullaccess              | MRS Fullaccess: MRS administrator permission specified in the fine-grained policy                                                                                                         |
    |                                                                                                     |                             |                                                                                                                                                                                           |
-   |                                                                                                     | KMS Administrator           | Users assigned the **KMS Administrator** role have the administrator permissions for encryption keys in DEW.                                                                              |
+   |                                                                                                     | KMS Administrator           | KMS Administrator: administrator permissions for encryption keys in Data Encryption Workshop (DEW)                                                                                        |
    +-----------------------------------------------------------------------------------------------------+-----------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | MRS Spark SQL, MRS Hive SQL, MRS Kafka, and Kafka Client (connecting to the clusters in proxy mode) | DARTS Administrator         | DARTS Administrator has all permissions required for DataArts Studio.                                                                                                                     |
    |                                                                                                     |                             |                                                                                                                                                                                           |
-   |                                                                                                     | KMS Administrator           | Users assigned the **KMS Administrator** policy have the administrator permissions for encryption keys in DEW.                                                                            |
+   |                                                                                                     | KMS Administrator           | KMS Administrator: administrator permissions for encryption keys in Data Encryption Workshop (DEW)                                                                                        |
    +-----------------------------------------------------------------------------------------------------+-----------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | DLI Flink Job, DLI SQL, and DLI Spark                                                               | DLI Service Admin           | All operation permissions for DLI.                                                                                                                                                        |
    +-----------------------------------------------------------------------------------------------------+-----------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | DWS SQL, RDS SQL (connecting to data sources in proxy mode), and Shell                              | DARTS Administrator         | DARTS Administrator has all permissions required for DataArts Studio.                                                                                                                     |
    |                                                                                                     |                             |                                                                                                                                                                                           |
-   |                                                                                                     | KMS Administrator           | Users assigned the **KMS Administrator** policy have the administrator permissions for encryption keys in DEW.                                                                            |
+   |                                                                                                     | KMS Administrator           | KMS Administrator: administrator permissions for encryption keys in Data Encryption Workshop (DEW)                                                                                        |
    +-----------------------------------------------------------------------------------------------------+-----------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | CSS                                                                                                 | DARTS Administrator         | DARTS Administrator has all permissions required for DataArts Studio.                                                                                                                     |
    |                                                                                                     |                             |                                                                                                                                                                                           |
@@ -234,9 +234,9 @@ The **Admin** permissions can also be configured based on the operations, resour
       -  obs:bucket:ListAllMyBuckets
       -  obs:bucket:ListBucket
 
-   -  CDM Job nodes belong to the DataArts Studio module. DataArts Studio does not support fine-grained authorization. Therefore, only the **DataArts Studio Administrator** policy can be configured for jobs containing these types of nodes.
-   -  CSS does not support fine-grained authorization and requires a proxy. Therefore, the **DataArts Studio Administrator** and **Elasticsearch Administrator** policies can be configured for jobs containing these nodes.
-   -  SMN does not support fine-grained authorization. Therefore, jobs containing these nodes require the **SMN Administrator** permissions.
+   -  CDM Job nodes belong to the DataArts Studio module. DataArts Studio does not support fine-grained authorization. Therefore, only the DataArts Studio Administrator permission can be configured for jobs that contain these types of nodes.
+   -  CSS does not support fine-grained authorization and requires a proxy. Therefore, you need to configure the DataArts Studio Administrator and Elasticsearch Administrator permissions for jobs that contain such nodes.
+   -  SMN does not support fine-grained authorization. Therefore, jobs containing such nodes require the SMN Administrator permission.
 
 .. _dataartsstudio_01_0555__table116756441498:
 
@@ -261,7 +261,7 @@ The **Admin** permissions can also be configured based on the operations, resour
    +-----------------------------------------------------------------------------------------------------+-----------------------------------------+
    | MRS Spark SQL, MRS Hive SQL, MRS Kafka, and Kafka Client (connecting to the clusters in proxy mode) | -  kms:dek:crypto                       |
    |                                                                                                     | -  kms:cmk:get                          |
-   |                                                                                                     | -  DataArts Studio Administrator (role) |
+   |                                                                                                     | -  DataArts Studio Administrator role)  |
    +-----------------------------------------------------------------------------------------------------+-----------------------------------------+
    | DLI Flink Job, DLI SQL, and DLI Spark                                                               | -  dli:jobs:get                         |
    |                                                                                                     | -  dli:jobs:update                      |
@@ -272,7 +272,7 @@ The **Admin** permissions can also be configured based on the operations, resour
    +-----------------------------------------------------------------------------------------------------+-----------------------------------------+
    | DWS SQL, RDS SQL (connecting to data sources in proxy mode), and Shell                              | -  kms:dek:crypto                       |
    |                                                                                                     | -  kms:cmk:get                          |
-   |                                                                                                     | -  DataArts Studio Administrator (role) |
+   |                                                                                                     | -  DataArts Studio Administrator (Role) |
    +-----------------------------------------------------------------------------------------------------+-----------------------------------------+
    | Create OBS, Delete OBS, and OBS Manager                                                             | -  obs:bucket:GetBucketLocation         |
    |                                                                                                     | -  obs:bucket:ListBucketVersions        |
@@ -285,5 +285,5 @@ The **Admin** permissions can also be configured based on the operations, resour
    |                                                                                                     | -  obs:bucket:ListBucket                |
    +-----------------------------------------------------------------------------------------------------+-----------------------------------------+
 
-.. |image1| image:: /_static/images/en-us_image_0000002269115113.png
-.. |image2| image:: /_static/images/en-us_image_0000002234075964.png
+.. |image1| image:: /_static/images/en-us_image_0000002586555059.png
+.. |image2| image:: /_static/images/en-us_image_0000002586395105.png

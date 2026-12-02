@@ -10,7 +10,7 @@ Preparations Before Using DataArts Studio
 
 If you are new to DataArts Studio, create a cloud platform account, create a DataArts Studio instance, create workspaces, and make other preparations. For details, see "Creating and Configuring a DataArts Studio Instance" in *User Guide*. Then you can go to the created workspace and start using DataArts Studio.
 
-In this example, the has all the permissions required for performing all the data operations on DataArts Studio so that the entire data governance process using DataArts Studio can be demonstrated.
+In this example, the a cloud platform account has all the permissions required for performing all the data operations on DataArts Studio so that the entire data governance process using DataArts Studio can be demonstrated.
 
 .. _dataartsstudio_04_0004__section167515015515:
 
@@ -48,7 +48,7 @@ To prepare example data, perform the following steps:
 
    c. Upload data to OBS bucket **fast-demo**.
 
-      For details about how to upload a file on the OBS console, see in *Object Storage Service Console Operation Guide*\ **Console Operation Guide > Getting Started > Uploading a File** in *Object Storage Service 3.0* *Usage Guide*.
+      For details about how to upload a file on the OBS console, see in *Object Storage Service Console Operation Guide*"Console Operation Guide" > "Getting Started" > "Uploading a File" in *Object Storage Service (OBS) 3.0* *Usage Guide*.
 
 The example data is as follows:
 
@@ -157,7 +157,7 @@ Preparing a Data Lake
 
 Before using DataArts Studio, you need to select cloud services or databases as the data foundation, which provides storage and compute capabilities. DataArts Studio provides one-stop data development, governance, and services based on the data foundation.
 
-DataArts Studio can integrate cloud services such as GaussDB(DWS), DLI, and MRS Hive, as well as conventional databases such as MySQL. For details, see **Management Center > Data Sources Supported by DataArts Studio** in *DataArts Studio User Guide*.
+DataArts Studio can integrate cloud services such as DWS, DLI, and MRS Hive, as well as conventional databases such as MySQL. For details, see **Management Center > Data Sources Supported by DataArts Studio** in *DataArts Studio User Guide*.
 
 In this example, MapReduce Service (MRS) Hive is used as the data foundation of DataArts Studio. You need to create an MRS security cluster (that is, an MRS cluster with Kerberos authentication enabled). For details, see "Creating a Custom Cluster" in *MapReduce Service (MRS) User Guide*.
 
@@ -170,7 +170,7 @@ To ensure that the MRS cluster can communicate with the DataArts Studio instance
    If the connection fails after you select a cluster, check whether the MRS cluster can communicate with the CDM instance which functions as the agent. They can communicate with each other in the following scenarios:
 
    -  If the CDM cluster in the DataArts Studio instance and the MRS cluster are in different regions, a public network or a dedicated connection is required. If the Internet is used for communication, ensure that an EIP has been bound to the CDM cluster, and the MRS cluster can access the Internet and the port has been enabled in the firewall rule.
-   -  If the CDM cluster in the DataArts Studio instance and the MRS cluster are in the same region, VPC, subnet, and security group, they can communicate with each other by default. If they are in the same VPC but in different subnets or security groups, you must configure routing rules and security group rules. For details about how to configure routing rules, see "Adding Routes to a Route Table" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*. For details about how to configure security group rules, see "Security Group" > "Adding a Security Group Rule" in Virtual Private Cloud (VPC) x.x.x User Guide in Virtual Private Cloud (VPC) x.x.x Usage Guide.
+   -  If the CDM cluster in the DataArts Studio instance and the MRS cluster are in the same region, VPC, subnet, and security group, they can communicate with each other by default. If they are in the same VPC but in different subnets or security groups, you must configure routing rules and security group rules. For details about how to configure routing rules, see "Adding Routes to a Route Table" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*. For details about how to configure security group rules, see "Security Group" > "Adding a Security Group Rule" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*.
    -  The MRS cluster and the DataArts Studio workspace belong to the same enterprise project. If they do not, you can modify the enterprise project of the workspace.
 
    .. note::
@@ -189,7 +189,7 @@ After the data lake is prepared, create a data connection on Management Center t
 #. On the displayed **Manage Data Connections** page, click **Create Data Connection**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232344.png
+   .. figure:: /_static/images/en-us_image_0000002586553723.png
       :alt: **Figure 1** Creating a data connection
 
       **Figure 1** Creating a data connection
@@ -243,13 +243,16 @@ After the data lake is prepared, create a data connection on Management Center t
 
             .. note::
 
+               -  If the status is **Synchronized**, skip this step.
                -  When the policy of the user group to which the IAM user belongs changes from **MRS ReadOnlyAccess** to **MRS CommonOperations**, **MRS FullAccess**, or **MRS Administrator**, wait for 5 minutes until the new policy takes effect after the synchronization is complete because the **SSSD** (System Security Services Daemon) cache of cluster nodes needs time to be updated. Then, submit a job. Otherwise, the job may fail to be submitted.
                -  When the policy of the user group to which the IAM user belongs changes from **MRS CommonOperations**, **MRS FullAccess**, or **MRS Administrator** to **MRS ReadOnlyAccess**, wait for 5 minutes until the new policy takes effect after the synchronization is complete because the **SSSD** cache of cluster nodes needs time to be updated.
 
    -  **Password**: Enter the password of the Kerberos authentication user.
 
+   -  **Real-time Metadata Synchronization**: Retain the default setting.
 
-   .. figure:: /_static/images/en-us_image_0000002269111841.png
+
+   .. figure:: /_static/images/en-us_image_0000002555714188.png
       :alt: **Figure 2** Creating an MRS Hive data connection
 
       **Figure 2** Creating an MRS Hive data connection

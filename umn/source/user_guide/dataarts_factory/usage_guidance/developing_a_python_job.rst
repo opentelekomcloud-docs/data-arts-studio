@@ -12,7 +12,7 @@ Preparing the Environment
 
 -  .. _dataartsstudio_01_0529__li6183612122320:
 
-   An ECS named **ecs-dgc** has been created.
+   ECS has been enabled and an ECS named **ecs-dgc** has been created.
 
    .. note::
 
@@ -22,11 +22,11 @@ Preparing the Environment
 
 -  .. _dataartsstudio_01_0529__li948222884818:
 
-   You have enabled the DataArts Migration incremental package and created a CDM cluster named **cdm-dlfpyhthon**. The cluster provides an agent for the DataArts Factory module to communicate with the ECS.
+   You have enabled the DataArts Migration incremental package and created a CDM cluster named **cdm-dlfpython**. The cluster provides an agent for the DataArts Factory module to communicate with the ECS.
 
 -  Ensure that the ECS can communicate with the CDM cluster, which depends on the following conditions:
 
-   -  If the CDM cluster and the ECS are in the same region, VPC, subnet, and security group, they can communicate with each other by default. If they are in the same VPC but in different subnets or security groups, you must configure routing rules and security group rules. For details about how to configure routing rules, see "Adding Routes to a Route Table" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*. For details about how to configure security group rules, see "Security Group" > "Adding a Security Group Rule" in Virtual Private Cloud (VPC) x.x.x User Guide in Virtual Private Cloud (VPC) x.x.x Usage Guide.
+   -  If the CDM cluster and the ECS are in the same region, VPC, subnet, and security group, they can communicate with each other by default. If they are in the same VPC but in different subnets or security groups, you must configure routing rules and security group rules. For details about how to configure routing rules, see "Adding Routes to a Route Table" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*. For details about how to configure security group rules, see "Security Group" > "Adding a Security Group Rule" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*.
    -  If the CDM cluster and the ECS are in different regions, a public network or a dedicated connection is required for enabling communication between the CDM cluster and the cloud service. If the Internet is used for communication, ensure that an EIP has been bound to the CDM cluster, the host where the data source is located can access the Internet, and the port has been enabled in the firewall rules.
    -  The ECS and the CDM cluster belong to the same enterprise project. If they do not, you can modify the enterprise project of the workspace.
 
@@ -35,6 +35,7 @@ Constraints
 
 -  Python nodes support script parameters and job parameters.
 -  This section uses Python3 as an example.
+-  Python comments cannot start with #{ because it conflicts with the built-in EL expressions of DataArts Factory.
 
 .. _dataartsstudio_01_0529__section3216144795514:
 
@@ -62,6 +63,8 @@ Before developing a Python script, you need to create a connection to the ECS.
       +-----------------------------------------------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Name                                                            | Yes                   | Name of the data connection to create. Data connection names can contain a maximum of 100 characters. They can contain only letters, digits, underscores (_), and hyphens (-).                                                                                                                                                                                                                              |
       +-----------------------------------------------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Description                                                     | No                    | A description which can help identify the data connection more easily. It can contain a maximum of 100 characters.                                                                                                                                                                                                                                                                                          |
+      +-----------------------------------------------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Tag                                                             | No                    | Attribute of the data connection to create. Tags make management easier.                                                                                                                                                                                                                                                                                                                                    |
       |                                                                 |                       |                                                                                                                                                                                                                                                                                                                                                                                                             |
       |                                                                 |                       | .. note::                                                                                                                                                                                                                                                                                                                                                                                                   |
@@ -74,7 +77,7 @@ Before developing a Python script, you need to create a connection to the ECS.
       +-----------------------------------------------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Host Address                                                    | Yes                   | IP address of the Linux host                                                                                                                                                                                                                                                                                                                                                                                |
       |                                                                 |                       |                                                                                                                                                                                                                                                                                                                                                                                                             |
-      |                                                                 |                       | For details, see section "Viewing Details About an ECS" in *Elastic Cloud Server User Guide*.                                                                                                                                                                                                                                                                                                               |
+      |                                                                 |                       | For details, see section "Viewing Details About an ECS" in *ECS User Guide*.                                                                                                                                                                                                                                                                                                                                |
       +-----------------------------------------------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Agent                                                           | Yes                   | CDM cluster used as an agent. If no CDM cluster is available, create one first by referring to :ref:`Creating a CDM Cluster <dataartsstudio_01_0576>`.                                                                                                                                                                                                                                                      |
       |                                                                 |                       |                                                                                                                                                                                                                                                                                                                                                                                                             |
@@ -84,13 +87,13 @@ Before developing a Python script, you need to create a connection to the ECS.
       |                                                                 |                       |                                                                                                                                                                                                                                                                                                                                                                                                             |
       |                                                                 |                       |    -  When scheduling shell or Python scripts, the agent accesses the ECS. If shell and Python scripts are scheduled frequently, the ECS adds the private IP address of the agent to the blocklist. To ensure normal job scheduling, you are advised to use the **root** user of the ECS to add the private IP address bound to the agent (CDM cluster) to the **/etc/hosts.allow** file.                   |
       |                                                                 |                       |                                                                                                                                                                                                                                                                                                                                                                                                             |
-      |                                                                 |                       |       For details about how to obtain the private IP address of the CDM cluster, see :ref:`Viewing and Modifying CDM Cluster Configurations <dataartsstudio_01_0587>`.                                                                                                                                                                                                                                      |
+      |                                                                 |                       |       For details about how to obtain the private IP address of the CDM cluster, see :ref:`Viewing Cluster Information and Modifying Configurations <dataartsstudio_01_0587>`.                                                                                                                                                                                                                              |
       +-----------------------------------------------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Port                                                            | Yes                   | SSH port number of the host.                                                                                                                                                                                                                                                                                                                                                                                |
       |                                                                 |                       |                                                                                                                                                                                                                                                                                                                                                                                                             |
       |                                                                 |                       | By default, port 22 is used to log in to a Linux host. If the port number has been changed, you can obtain the new port number from the **port** field in the **/etc/ssh/sshd_config** file.                                                                                                                                                                                                                |
       +-----------------------------------------------------------------+-----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | KMS Key                                                         | Yes                   | KMS key used to encrypt and decrypt data source authentication information. Select a default or custom key.                                                                                                                                                                                                                                                                                                 |
+      | KMS encryption key                                              | Yes                   | KMS key used to encrypt and decrypt data source authentication information. Select a default or custom key.                                                                                                                                                                                                                                                                                                 |
       |                                                                 |                       |                                                                                                                                                                                                                                                                                                                                                                                                             |
       |                                                                 |                       | .. note::                                                                                                                                                                                                                                                                                                                                                                                                   |
       |                                                                 |                       |                                                                                                                                                                                                                                                                                                                                                                                                             |
@@ -167,7 +170,7 @@ Developing a Python Script
 
    .. _dataartsstudio_01_0529__fig6853134420369:
 
-   .. figure:: /_static/images/en-us_image_0000002269196981.png
+   .. figure:: /_static/images/en-us_image_0000002555876078.png
       :alt: **Figure 1** Editing the Python statements
 
       **Figure 1** Editing the Python statements
@@ -179,7 +182,7 @@ Developing a Python Script
 #. View the script execution result.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269116885.png
+   .. figure:: /_static/images/en-us_image_0000002555876054.png
       :alt: **Figure 2** Viewing the script execution result
 
       **Figure 2** Viewing the script execution result
@@ -198,7 +201,7 @@ Referencing the Python Script in a Job
       The parameters will be transferred to the Python statement when the statement is executed. The parameters are separated by spaces, for example, **Microsoft Oracle**. The parameters must be referenced by the Python statement. Otherwise, the parameters are invalid.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196997.png
+   .. figure:: /_static/images/en-us_image_0000002555716466.png
       :alt: **Figure 3** Configuring properties of the Python node
 
       **Figure 3** Configuring properties of the Python node
@@ -206,7 +209,7 @@ Referencing the Python Script in a Job
 #. Click **Test** and view the job running result.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269116909.png
+   .. figure:: /_static/images/en-us_image_0000002586396051.png
       :alt: **Figure 4** Checking the job execution result
 
       **Figure 4** Checking the job execution result
@@ -215,4 +218,4 @@ Referencing the Python Script in a Job
 
 #. Click **Submit**. After a version is submitted, the job can be scheduled.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234237528.png
+.. |image1| image:: /_static/images/en-us_image_0000002586555983.png

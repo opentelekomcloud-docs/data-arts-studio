@@ -7,7 +7,7 @@ Developing a Real-Time Processing Single-Task MRS Flink SQL Job
 
 This section describes how to develop and configure a job.
 
-For details about how to develop a real-time processing Flink SQL job in single-task mode, see sections :ref:`Developing an SQL Script <dataartsstudio_01_1823__section037832452814>`, :ref:`Configuring Job Parameters <dataartsstudio_01_1823__en-us_topic_0099797007_section754991272419>`, :ref:`Saving a Job <dataartsstudio_01_1823__section1462324142616>`, and :ref:`Templates <dataartsstudio_01_1823__section2246103584414>`.
+For details about how to develop a real-time processing Flink SQL job in single-task mode, see sections :ref:`Developing an SQL Script <dataartsstudio_01_1823__section037832452814>`, :ref:`Configuring Job Parameters <dataartsstudio_01_1823__en-us_topic_0099797007_section754991272419>`, :ref:`Saving and Running the Job <dataartsstudio_01_1823__section1462324142616>`, and :ref:`Templates <dataartsstudio_01_1823__section2246103584414>`.
 
 Prerequisites
 -------------
@@ -39,14 +39,6 @@ Developing an SQL Script
       +=====================================================+===============================================================================================================================================================================================================================================================================================================+
       | Owner                                               | An owner configured during job creation is automatically matched. This parameter value can be modified.                                                                                                                                                                                                       |
       +-----------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Executor                                            | This parameter is available when **Scheduling Identities** is set to **Yes**.                                                                                                                                                                                                                                 |
-      |                                                     |                                                                                                                                                                                                                                                                                                               |
-      |                                                     | User that executes the job. When you enter an executor, the job is executed by the executor. If the executor is left unspecified, the job is executed by the user who submitted the job for startup.                                                                                                          |
-      |                                                     |                                                                                                                                                                                                                                                                                                               |
-      |                                                     | .. note::                                                                                                                                                                                                                                                                                                     |
-      |                                                     |                                                                                                                                                                                                                                                                                                               |
-      |                                                     |    You can configure execution users only after you apply for the whitelist membership. To enable it, contact customer service or technical support.                                                                                                                                                          |
-      +-----------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Job Agency                                          | This parameter is available when **Scheduling Identities** is set to **Yes**.                                                                                                                                                                                                                                 |
       |                                                     |                                                                                                                                                                                                                                                                                                               |
       |                                                     | After an agency is configured, the job interacts with other services as an agency during job execution.                                                                                                                                                                                                       |
@@ -57,7 +49,7 @@ Developing an SQL Script
       +-----------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Exclude Waiting Time from Instance Timeout Duration | Whether to exclude the wait time from the instance execution timeout duration                                                                                                                                                                                                                                 |
       |                                                     |                                                                                                                                                                                                                                                                                                               |
-      |                                                     | If you select this option, the time to wait before an instance starts running is excluded from the timeout duration. You can modify this setting in :ref:`Default Configuration > Exclude Waiting Time from Instance Timeout Duration <dataartsstudio_01_04501__section14959925164217>`.                      |
+      |                                                     | If you select this option, the time to wait before an instance starts running is excluded from the timeout duration. You can modify this setting in :ref:`Default Configuration \> Exclude Waiting Time from Instance Timeout Duration <dataartsstudio_01_04501__section14959925164217>`.                     |
       |                                                     |                                                                                                                                                                                                                                                                                                               |
       |                                                     | If you do not select this option, the time to wait before an instance starts running is included in the timeout duration.                                                                                                                                                                                     |
       +-----------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -66,8 +58,6 @@ Developing an SQL Script
       | Job Tag                                             | Configure job tags to manage jobs by category.                                                                                                                                                                                                                                                                |
       |                                                     |                                                                                                                                                                                                                                                                                                               |
       |                                                     | Click **Add** to add a tag to the job. You can also select a tag configured in :ref:`Managing Job Tags <dataartsstudio_01_0532>`.                                                                                                                                                                             |
-      +-----------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Job Description                                     | Description of the job                                                                                                                                                                                                                                                                                        |
       +-----------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
    .. table:: **Table 2** Attributes of the real-time processing single-task MRS Flink SQL job
@@ -120,20 +110,27 @@ Developing an SQL Script
       |                                   |                                                                                                                                                                                                           |
       |                                   | Click **Select Template** and select a parameter template. You can also select multiple templates. For details about how to create templates, see :ref:`Configuring a Template <dataartsstudio_01_1282>`. |
       |                                   |                                                                                                                                                                                                           |
-      |                                   | For details about the parameters of MRS Flink jobs, see **Managing an Existing Cluster** > **Job Management** > **Running a Flink Job** in *MapReduce Service (MRS) User Guide*.                          |
+      |                                   | For details about the program parameters of MRS Flink jobs, see **Managing Active Clusters > Managing Jobs > Running a Flink Job** in the MapReduce Service (MRS) User Guide .                            |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Flink Job Parameter               | Set the parameters for the Flink job.                                                                                                                                                                     |
       |                                   |                                                                                                                                                                                                           |
       |                                   | Variables required for executing the Flink job. These variables are specified by the functions in the Hive script. Multiple parameters are separated by spaces.                                           |
+      |                                   |                                                                                                                                                                                                           |
+      |                                   | .. note::                                                                                                                                                                                                 |
+      |                                   |                                                                                                                                                                                                           |
+      |                                   |    Do not enter sensitive information, such as the AK, SK, password, and authorization information.                                                                                                       |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | MRS Resource Queue                | Select a created MRS resource queue.                                                                                                                                                                      |
-      |                                   |                                                                                                                                                                                                           |
-      |                                   | This parameter is mandatory if :ref:`Whether MRS Resource Queue Is Mandatory <dataartsstudio_01_04501__section146531751579>` is set to **Yes**.                                                           |
       |                                   |                                                                                                                                                                                                           |
       |                                   | Select a queue you configured in the queue permissions of DataArts Security. If you set multiple resource queues for this node, the resource queue you select here has the highest priority.              |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Rerun Policy                      | -  Rerun from the previous checkpoint                                                                                                                                                                     |
+      |                                   |                                                                                                                                                                                                           |
+      |                                   |    If a Flink real-time jobs fails, the system automatically obtains the latest checkpoint and continues running the job from the checkpoint. If there is no latest checkpoint, the job cannot start.     |
+      |                                   |                                                                                                                                                                                                           |
       |                                   | -  Rerun the job                                                                                                                                                                                          |
+      |                                   |                                                                                                                                                                                                           |
+      |                                   |    The job is restarted based on the current configuration. No position or checkpoint is required.                                                                                                        |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Input Data Path                   | Set the input data path. You can select an HDFS or OBS path.                                                                                                                                              |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -185,15 +182,15 @@ Developing an SQL Script
             select 1;
             select * from a where b="dsfa\;";  --example 1\;example 2.
 
-      -  The script cannot be larger than 16 MB.
+      -  The script cannot be larger than 1 MB.
 
       -  The system date obtained by using an SQL statement is different from that obtained by using the database tool. The query result is stored in the database in the YYYY-MM-DD format, but the query result displayed on the page is in the converted format.
 
-      -  You can click **Check Syntax** to check the syntax of Flink SQL jobs. Above the editor, click **Check Syntax** to verify the semantics of SQL statements. After the check is complete, you can view the check result in the lower part of the page.
-
-      -  When viewing the script execution result, you can double-click a field in any row to view the result details. You can copy the field name.
+      -  You can click **Check Syntax** to check the syntax of Flink SQL jobs. Above the editor, click **Check Syntax** to check the syntax of SQL statements. After the SQL statement is checked, you can view the syntax check details.
 
       -  You can control display of the script execution history by setting **Script Execution History** in **Default Configuration** to **Myself** or **All users**.
+
+      -  Do not enter sensitive information, such as the AK, SK, password, and authorization information.
 
    To facilitate script development, DataArts Factory provides the following capabilities:
 
@@ -263,7 +260,7 @@ Click **Parameters** on the right of the editor and set the parameters described
    |                                                                              |                                                                                                                                                                                                 |
    |                                                                              | -  Parameter name                                                                                                                                                                               |
    |                                                                              |                                                                                                                                                                                                 |
-   |                                                                              |    Only letters, numbers, periods (.), hyphens (-), and underscores (_) are allowed.                                                                                                            |
+   |                                                                              |    Only letters, numbers, periods (.), hyphens, and underscores (_) are allowed.                                                                                                                |
    |                                                                              |                                                                                                                                                                                                 |
    |                                                                              | -  Parameter value                                                                                                                                                                              |
    |                                                                              |                                                                                                                                                                                                 |
@@ -286,7 +283,7 @@ Click **Parameters** on the right of the editor and set the parameters described
    |                                                                              |                                                                                                                                                                                                 |
    |                                                                              | -  Parameter name                                                                                                                                                                               |
    |                                                                              |                                                                                                                                                                                                 |
-   |                                                                              |    Only letters, numbers, periods (.), hyphens (-), and underscores (_) are allowed.                                                                                                            |
+   |                                                                              |    Only letters, numbers, periods (.), hyphens, and underscores (_) are allowed.                                                                                                                |
    |                                                                              |                                                                                                                                                                                                 |
    |                                                                              | -  Parameter value                                                                                                                                                                              |
    |                                                                              |                                                                                                                                                                                                 |
@@ -344,20 +341,35 @@ Click the **Parameter Preview** tab and configure the parameters listed in :ref:
 
 .. _dataartsstudio_01_1823__section1462324142616:
 
-Saving a Job
-------------
+Saving and Running the Job
+--------------------------
 
-After configuring the job, perform the following operations:
+After configuring the job, click **Save** to save the job configuration and submit the job.
 
-#. Click **Start** to execute the job. When viewing the script execution result, you can double-click a field in any row to view the result details. You can copy the field name.
+After the job is saved, a version is automatically generated and displayed in **Versions**. The version can be rolled back. If you save a job multiple times within a minute, only one version is recorded. If the intermediate data is important, you can click **Save new version** to save and add a version.
+
+After saving and submitting the job, perform the following operations:
+
+#. Click **Start** above the canvas, select a startup mode, and run the job. When viewing the script execution result, you can double-click a field in any row to view the result details. You can copy the field name.
 
    .. note::
 
       A maximum of 1,000 records can be displayed in the execution result. The size of the execution result cannot exceed 3 MB. If the size exceeds 3 MB, the result will be truncated.
 
-#. After the job is executed, click |image6| to save the job configuration.
+      You can clear the filter criteria for the MRS Flink SQL script execution results displayed in a list with one click.
 
-   After the job is saved, a version is automatically generated and displayed in **Versions**. The version can be rolled back. If you save a job multiple times within a minute, only one version is recorded. If the intermediate data is important, you can click **Save new version** to save and add a version.
+      MRS Flink allows you to trigger savepoints through tenant-plane connections in jobGateway mode. After triggering a savepoint for an MRS Flink job and modifying the job, you can start the job from the savepoint to prevent data loss. (A savepoint is a snapshot of a real-time job at a certain time point. When a Flink real-time job is stopped, the system automatically saves a savepoint. After the job is modified, the job runs from time when the job is stopped.)
+
+      Jobs can be started in stateless or stateful mode. In stateless mode, jobs are started without any initial state. In stateful mode, jobs are started with the latest or a specified state. Stateful startup includes the following modes:
+
+      -  Latest state
+      -  A specified state: Select a checkpoint or savepoint to start the job.
+
+         -  State set: Select a checkpoint or savepoint from the state set.
+         -  OBS: Select a checkpoint or savepoint from OBS or enter one.
+         -  HDFS: Select a checkpoint or savepoint from HDFS or enter one.
+
+#. After the job is executed, choose **Job Monitoring** and click the **Real-Time Jobs** tab to view the job execution details.
 
 .. _dataartsstudio_01_1823__section2246103584414:
 
@@ -366,9 +378,8 @@ Templates
 
 When developing a real-time processing, single-task Flink SQL job, you can use a public script template. For details about how to create a template, see :ref:`Configuring a Template <dataartsstudio_01_1282>`. For details about how to use a script template, see :ref:`Using Script Templates and Parameter Templates <dataartsstudio_01_1582>`.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234237164.png
-.. |image2| image:: /_static/images/en-us_image_0000002234077316.png
-.. |image3| image:: /_static/images/en-us_image_0000002269116521.png
-.. |image4| image:: /_static/images/en-us_image_0000002269116529.png
-.. |image5| image:: /_static/images/en-us_image_0000002269196601.png
-.. |image6| image:: /_static/images/en-us_image_0000002234079692.png
+.. |image1| image:: /_static/images/en-us_image_0000002586395613.png
+.. |image2| image:: /_static/images/en-us_image_0000002555875646.png
+.. |image3| image:: /_static/images/en-us_image_0000002586555565.png
+.. |image4| image:: /_static/images/en-us_image_0000002555875648.png
+.. |image5| image:: /_static/images/en-us_image_0000002555716024.png

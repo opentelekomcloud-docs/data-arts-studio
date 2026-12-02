@@ -8,7 +8,7 @@ What Should I Do If Error Message "UnicodeEncodeError: 'ascii' codec can't encod
 This error occurs when **json.dumps(json_data, ensure_ascii=False)** is configured in the Python script. The following figure shows the error.
 
 
-.. figure:: /_static/images/en-us_image_0000002234076304.png
+.. figure:: /_static/images/en-us_image_0000002555712690.png
    :alt: **Figure 1** Error message
 
    **Figure 1** Error message
@@ -24,7 +24,7 @@ Solution
 #. Use the Python3 interpreter to create a soft connection on the host.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236144.png
+   .. figure:: /_static/images/en-us_image_0000002586552235.png
       :alt: **Figure 2** Creating a soft connection on the host
 
       **Figure 2** Creating a soft connection on the host

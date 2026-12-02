@@ -19,7 +19,7 @@ Procedure
 #. At the top of the job directory, click |image1| and select **Configure Owner**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269199053.png
+   .. figure:: /_static/images/en-us_image_0000002555717326.png
       :alt: **Figure 1** Changing the owner
 
       **Figure 1** Changing the owner
@@ -28,4 +28,4 @@ Procedure
 
 #. When the owner is changed, click **Close**.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234239624.png
+.. |image1| image:: /_static/images/en-us_image_0000002555876956.png

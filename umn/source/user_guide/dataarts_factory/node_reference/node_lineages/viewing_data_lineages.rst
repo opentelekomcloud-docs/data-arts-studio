@@ -43,7 +43,7 @@ After metadata is collected, the system generates data lineages based on the lat
       If you click **Test**, the system will not parse lineages of the job.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269198345.png
+   .. figure:: /_static/images/en-us_image_0000002555717256.png
       :alt: **Figure 1** Starting job scheduling
 
       **Figure 1** Starting job scheduling
@@ -65,7 +65,7 @@ Viewing Data Lineages
       Jobs do not belong to any data connection. If you select a data connection in the search filters, no result will be returned.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269198329.png
+   .. figure:: /_static/images/en-us_image_0000002586556799.png
       :alt: **Figure 2** Selecting types
 
       **Figure 2** Selecting types
@@ -73,7 +73,7 @@ Viewing Data Lineages
 #. In the search result, click the name of an asset ending with **\_job** to view its details. On the job details page, click the **Job** tab and then **Edit** to go to the job editing page.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269118261.png
+   .. figure:: /_static/images/en-us_image_0000002586396853.png
       :alt: **Figure 3** Viewing job details
 
       **Figure 3** Viewing job details
@@ -85,7 +85,7 @@ Viewing Data Lineages
    -  Click the **Job** tab and then **Edit** to go to the job editing page.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269198357.png
+   .. figure:: /_static/images/en-us_image_0000002586556819.png
       :alt: **Figure 4** Viewing lineages of a node
 
       **Figure 4** Viewing lineages of a node
@@ -96,9 +96,9 @@ Viewing Data Lineages
    -  Click a table to view its details.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234238896.png
+   .. figure:: /_static/images/en-us_image_0000002555876878.png
       :alt: **Figure 5** Viewing lineages of a table
 
       **Figure 5** Viewing lineages of a table
 
-.. |image1| image:: /_static/images/en-us_image_0000002234079060.png
+.. |image1| image:: /_static/images/en-us_image_0000002555876882.png

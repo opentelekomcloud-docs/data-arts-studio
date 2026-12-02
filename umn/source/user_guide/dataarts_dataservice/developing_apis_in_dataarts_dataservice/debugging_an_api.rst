@@ -78,7 +78,7 @@ Related Operations
 -  Debugging APIs: On the DataArts DataService Exclusive console, choose **API Management** > **APIs** in the navigation pane on the left. In the right pane, select APIs, click **Batch Operation** above the list, and select **Debug**. On the displayed page, import the Excel file with the modified API debugging parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195549.png
+   .. figure:: /_static/images/en-us_image_0000002555715470.png
       :alt: **Figure 1** Batch operation
 
       **Figure 1** Batch operation

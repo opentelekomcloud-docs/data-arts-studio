@@ -14,7 +14,7 @@ You can use CDM to export data in a specified period of time from HBase (includi
 When creating a table/file migration job and selecting the link to HBase or CloudTable as the source link, you can set the time range in advanced attributes.
 
 
-.. figure:: /_static/images/en-us_image_0000002269120765.png
+.. figure:: /_static/images/en-us_image_0000002586397583.png
    :alt: **Figure 1** Time range
 
    **Figure 1** Time range

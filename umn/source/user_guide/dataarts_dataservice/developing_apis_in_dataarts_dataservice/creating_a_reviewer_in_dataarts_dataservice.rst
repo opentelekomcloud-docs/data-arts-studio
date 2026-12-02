@@ -14,9 +14,8 @@ Therefore, if you do not have the reviewer permission and want to publish an API
 
 .. note::
 
-   An admin, developer, or operator can be a reviewer. A viewer cannot be a reviewer.
-
-   Regardless of whether they are added as reviewers, users with the admin role of the workspace have the reviewer permissions by default.
+   -  Only workspace administrators and developers can be added as reviewers. O&M personnel and visitors cannot be added as reviewers.
+   -  By default, the workspace administrator does not have the review permission. If you want to have the review permission, you can add yourself as a reviewer.
 
 Procedure
 ---------
@@ -29,7 +28,7 @@ Procedure
 4. Choose **Operation Management** > **Review Center** from the left navigation pane. On the page displayed, choose **Reviewer Management** and click **Add**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269118965.png
+   .. figure:: /_static/images/en-us_image_0000002555717774.png
       :alt: **Figure 1** Adding reviewers
 
       **Figure 1** Adding reviewers

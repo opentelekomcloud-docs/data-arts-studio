@@ -17,7 +17,7 @@ Creating and Publishing a Time Filter
 #. (Optional) On the DataArts Architecture console, choose **Configuration Center** in the left navigation pane, click the **Functions** tab, and determine whether to enable **Time-Limited Generation Using Dynamic Expressions** (disabled by default).
 
 
-   .. figure:: /_static/images/en-us_image_0000002234237744.png
+   .. figure:: /_static/images/en-us_image_0000002555716328.png
       :alt: **Figure 1** Functions
 
       **Figure 1** Functions
@@ -29,7 +29,7 @@ Creating and Publishing a Time Filter
 #. On the **Create Time Filter** page, set the parameters described in :ref:`Table 1 <dataartsstudio_01_0614__table18469131994611>` and click **Publish**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202037.png
+   .. figure:: /_static/images/en-us_image_0000002555877418.png
       :alt: **Figure 2** Creating a time filter
 
       **Figure 2** Creating a time filter
@@ -70,7 +70,7 @@ Managing a Time Filter
 #. On the DataArts Architecture page, choose **Metrics** > **Technical Metrics** in the left navigation pane. On the displayed page, click the **Time Filters** tab.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082764.png
+   .. figure:: /_static/images/en-us_image_0000002555717792.png
       :alt: **Figure 3** Time Filters tab page
 
       **Figure 3** Time Filters tab page

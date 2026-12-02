@@ -14,7 +14,7 @@ Field Mapping in Automatic Table Creation
 
 .. _dataartsstudio_01_2000__en-us_topic_0000001684203293_en-us_topic_0108275392_fig662181513539:
 
-.. figure:: /_static/images/en-us_image_0000002269198369.png
+.. figure:: /_static/images/en-us_image_0000002586557059.png
    :alt: **Figure 1** Field mapping in automatic table creation
 
    **Figure 1** Field mapping in automatic table creation

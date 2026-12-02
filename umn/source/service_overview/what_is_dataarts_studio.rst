@@ -37,12 +37,12 @@ DataArts Studio is a one-stop data operations platform that drives digital trans
 
 .. _dataartsstudio_07_001__fig156921728104018:
 
-.. figure:: /_static/images/en-us_image_0000002234228660.png
+.. figure:: /_static/images/en-us_image_0000002586551509.png
    :alt: **Figure 1** Architecture
 
    **Figure 1** Architecture
 
-As shown in the figure, DataArts Studio is built on the data foundation and provides capabilities such as data integration, development, and governance. DataArts Studio can connect to data lakes and cloud database services, such as MRS Hive and GaussDB(DWS). These data lakes and cloud database services are used as the data foundation. DataArts Studio can also connect to traditional enterprise data warehouses, such as Oracle and MySQL.
+As shown in the figure, DataArts Studio is built on the data foundation and provides capabilities such as data integration, development, and governance. DataArts Studio can connect to data lakes and cloud database services, such as MRS Hive and DWS. These data lakes and cloud database services are used as the data foundation. DataArts Studio can also connect to traditional enterprise data warehouses, such as Oracle and MySQL.
 
 DataArts Studio consists of the following functional modules:
 
@@ -60,7 +60,7 @@ DataArts Studio consists of the following functional modules:
 
 -  **DataArts Factory**
 
-   DataArts Factory helps you build a big data processing center, create data models, integrate data, develop scripts, and orchestrate workflows.
+   DataArts Factory helps you build a big data processing center, develop scripts and jobs, orchestrate workflows, and perform job O&M and scheduling operations to achieve data processing and analysis.
 
 -  **DataArts Quality**
 

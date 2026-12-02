@@ -31,10 +31,12 @@ Procedure
 
 3. In the navigation pane, choose **API Development** > **APIs**. Locate an API, click **More** in the **Operation** column, and select **Publish**.
 
+   You can also test the API on the creation, editing, and debugging pages and click Publish.
+
 4. In the displayed dialog box, select the target cluster.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234244312.png
+   .. figure:: /_static/images/en-us_image_0000002586557929.png
       :alt: **Figure 1** Selecting a cluster
 
       **Figure 1** Selecting a cluster
@@ -50,21 +52,20 @@ Procedure
 
    .. note::
 
-      The data connection of an API in the pending review state cannot be changed. It can be changed only when the application is rejected by a user with the workspace administrator role.
+      The data connection of an API pending review can be changed only after the reviewer rejects the review application or the applicant cancels the application.
 
-      An admin, developer, or operator can be a reviewer. A viewer cannot be a reviewer.
-
-      Regardless of whether they are added as reviewers, users with the admin role of the workspace have the reviewer permissions by default.
+      -  Only workspace administrators and developers can be added as reviewers. O&M personnel and visitors cannot be added as reviewers.
+      -  By default, the workspace administrator does not have the review permission. If you want to have the review permission, you can add yourself as a reviewer.
 
 6. After the API is published, you can go to the **Service Catalogs** page to view the API information.
 
 Related Operations
 ------------------
 
-Publishing APIs in batches: On the **APIs** page, select APIs, click **Batch Operation** above the list, and select **Publish**.
+Publishing APIs in batches: On the **APIs** page on the Exclusive Edition console, select APIs, click **Batch Operation** above the list, and select **Publish**.
 
 
-.. figure:: /_static/images/en-us_image_0000002269195549.png
+.. figure:: /_static/images/en-us_image_0000002555715470.png
    :alt: **Figure 2** Batch operation
 
    **Figure 2** Batch operation

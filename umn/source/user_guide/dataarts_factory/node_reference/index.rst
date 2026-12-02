@@ -8,7 +8,11 @@ Node Reference
 -  :ref:`Node Overview <dataartsstudio_01_0442>`
 -  :ref:`Node Lineages <dataartsstudio_01_0552>`
 -  :ref:`CDM Job <dataartsstudio_01_0443>`
+-  :ref:`DIS Stream <dataartsstudio_01_0444>`
+-  :ref:`DIS Dump <dataartsstudio_01_0445>`
+-  :ref:`DIS Client <dataartsstudio_01_0446>`
 -  :ref:`Rest Client <dataartsstudio_01_0447>`
+-  :ref:`Import GES <dataartsstudio_01_0448>`
 -  :ref:`MRS Kafka <dataartsstudio_01_0537>`
 -  :ref:`Kafka Client <dataartsstudio_01_0538>`
 -  :ref:`ROMA FDI Job <dataartsstudio_01_1098>`
@@ -28,7 +32,10 @@ Node Reference
 -  :ref:`CSS <dataartsstudio_01_0458>`
 -  :ref:`Shell <dataartsstudio_01_0459>`
 -  :ref:`RDS SQL <dataartsstudio_01_0460>`
+-  :ref:`ETL Job <dataartsstudio_01_0461>`
 -  :ref:`Python <dataartsstudio_01_4504>`
+-  :ref:`DORIS SQL <dataartsstudio_01_4509>`
+-  :ref:`ModelArts Train <dataartsstudio_01_4500>`
 -  :ref:`Create OBS <dataartsstudio_01_0462>`
 -  :ref:`Delete OBS <dataartsstudio_01_0463>`
 -  :ref:`OBS Manager <dataartsstudio_01_0464>`
@@ -46,7 +53,11 @@ Node Reference
    node_overview
    node_lineages/index
    cdm_job
+   dis_stream
+   dis_dump
+   dis_client
    rest_client
+   import_ges
    mrs_kafka
    kafka_client
    roma_fdi_job
@@ -66,7 +77,10 @@ Node Reference
    css
    shell
    rds_sql
+   etl_job
    python
+   doris_sql
+   modelarts_train
    create_obs
    delete_obs
    obs_manager

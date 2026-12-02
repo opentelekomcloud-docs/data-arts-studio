@@ -22,7 +22,7 @@ You can access the Management Center, DataArts Catalog, DataArts Quality, DataAr
 Member and Role
 ---------------
 
-A member is a account that has been assigned the permissions required to access and use a workspace. As an admin, when you add a workspace member, you must set a role.
+A member is a a cloud platform account account that has been assigned the permissions required to access and use a workspace. As an admin, when you add a workspace member, you must set a role.
 
 A role is a predefined combination of permissions. Different roles have different permission sets. After a role is assigned to a member, the member has all the permissions of that role. Each member must have at least one role, and they can have multiple roles at the same time.
 
@@ -225,7 +225,7 @@ Metadata
 
 Metadata is data about data. Specifically, it is information about the organization, domain, and relationships of data. Metadata includes metadata entities and metadata elements. A metadata element is a basic unit of metadata, and several related metadata elements form a metadata entity.
 
-In DataArts Studio, metadata may be used to describe the attributes of data (such as the data connection, type, name, and size) or other related information of data (such as the data owner, tag, category, and security level).
+In DataArts Studio, metadata may be used to describe the attributes of data (such as the data connection, type, name, and size) or other related information of data (such as the data owner, category, security level, and tag).
 
 Metadata Collection
 -------------------

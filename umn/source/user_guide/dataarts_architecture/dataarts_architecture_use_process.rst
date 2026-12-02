@@ -8,7 +8,7 @@ DataArts Architecture Use Process
 The process of using DataArts Architecture is as follows.
 
 
-.. figure:: /_static/images/en-us_image_0000002269116861.png
+.. figure:: /_static/images/en-us_image_0000002555875776.png
    :alt: **Figure 1** DataArts Architecture use process
 
    **Figure 1** DataArts Architecture use process

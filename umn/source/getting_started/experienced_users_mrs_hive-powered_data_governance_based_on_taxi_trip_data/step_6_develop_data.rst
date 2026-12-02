@@ -48,7 +48,7 @@ Developing a Script
    In the created **HIVE_untitled** script, select **mrs_hive_link** for **Connection**, select **demo_dwr_db** for **Database**, and enter the script content.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232232.png
+   .. figure:: /_static/images/en-us_image_0000002586553677.png
       :alt: **Figure 1** Editing a script
 
       **Figure 1** Editing a script
@@ -81,7 +81,7 @@ Developing a Script
 #. Click **Execute** and check whether the script is correct.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191773.png
+   .. figure:: /_static/images/en-us_image_0000002586553725.png
       :alt: **Figure 2** Executing the script
 
       **Figure 2** Executing the script
@@ -91,13 +91,13 @@ Developing a Script
    After the test is successful, click **Save**. In the displayed dialog box, enter the script name, for example, **demo_taxi_dim_data**, select the directory for saving the script, and click **OK**. Then click **Submit**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072336.png
+   .. figure:: /_static/images/en-us_image_0000002555873754.png
       :alt: **Figure 3** Saving the script
 
       **Figure 3** Saving the script
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191645.png
+   .. figure:: /_static/images/en-us_image_0000002555873758.png
       :alt: **Figure 4** Submitting the script version
 
       **Figure 4** Submitting the script version
@@ -192,7 +192,7 @@ Developing a Batch Job
 #. Right-click the job directory and choose **Create Job** from the shortcut menu.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191741.png
+   .. figure:: /_static/images/en-us_image_0000002555714160.png
       :alt: **Figure 5** Creating a job
 
       **Figure 5** Creating a job
@@ -200,7 +200,7 @@ Developing a Batch Job
 #. In the dialog box displayed, enter a job name, for example, **demo_taxi_trip_data**, set **Processing Mode** to **Batch processing**, retain the default values for other parameters, and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072380.png
+   .. figure:: /_static/images/en-us_image_0000002586553681.png
       :alt: **Figure 6** Creating a batch processing job
 
       **Figure 6** Creating a batch processing job
@@ -208,7 +208,7 @@ Developing a Batch Job
 #. Orchestrate a batch job, as shown in the figure below.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111613.png
+   .. figure:: /_static/images/en-us_image_0000002586553691.png
       :alt: **Figure 7** Orchestrating a job
 
       **Figure 7** Orchestrating a job
@@ -218,7 +218,7 @@ Developing a Batch Job
    -  **source_sdi**: a CDM Job node, which is used to import data from OBS to the original table in MRS Hive. Set **CDM Cluster Name** and **CDM job name** to the cluster and job created in :ref:`Step 3: DataArts Migration <dataartsstudio_04_0005>`, respectively. (The following figure shows an example.)
 
 
-      .. figure:: /_static/images/en-us_image_0000002234232236.png
+      .. figure:: /_static/images/en-us_image_0000002586393727.png
          :alt: **Figure 8** source_sdi node properties
 
          **Figure 8** source_sdi node properties
@@ -226,7 +226,7 @@ Developing a Batch Job
    -  **demo_etl_sdi_dwi**: an MRS Hive SQL node, which is used to cleanse and filter data in an original table at the SDI layer and write valid data into the standard business table **dwi_taxi_trip_data** at the DWI layer in DataArts Architecture. Set **SQL script** to the **demo_etl_sdi_dwi** script created in :ref:`Developing a Script <dataartsstudio_04_0008__en-us_topic_0222516981_section1588624654113>`.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072420.png
+      .. figure:: /_static/images/en-us_image_0000002586553695.png
          :alt: **Figure 9** demo_etl_sdi_dwi node properties
 
          **Figure 9** demo_etl_sdi_dwi node properties
@@ -234,7 +234,7 @@ Developing a Batch Job
    -  **dwi_data_monitoring**: a Data Quality Monitor node, which is used to monitor the quality of standard business data at the DWI layer. Set **Quality Rule Name** to **standard business data**, which is automatically generated when the standard business table at the DWI layer is published.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072436.png
+      .. figure:: /_static/images/en-us_image_0000002555873790.png
          :alt: **Figure 10** dwi_data_monitoring node
 
          **Figure 10** dwi_data_monitoring node
@@ -242,7 +242,7 @@ Developing a Batch Job
    -  **demo_etl_dwi_dwr_fact**: an MRS Hive SQL node, which is used to write source data at the DWI layer to fact table **fact_stroke_order** at the DWR layer. Set **SQL script** to the **demo_etl_dwi_dwr_fact** script created in :ref:`Developing a Script <dataartsstudio_04_0008__en-us_topic_0222516981_section1588624654113>`.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072312.png
+      .. figure:: /_static/images/en-us_image_0000002555873748.png
          :alt: **Figure 11** demo_etl_dwi_dwr_fact node properties
 
          **Figure 11** demo_etl_dwi_dwr_fact node properties
@@ -250,7 +250,7 @@ Developing a Batch Job
    -  **demo_lookup_dimension_dwr**: an MRS Hive SQL node, which is used to write the payment type, rate code, and vendor information to the corresponding dimension table at the DWR layer. Set **SQL script** to the **demo_taxi_dim_data** script created in :ref:`Developing a Script <dataartsstudio_04_0008__en-us_topic_0222516981_section1588624654113>`.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234232336.png
+      .. figure:: /_static/images/en-us_image_0000002586393771.png
          :alt: **Figure 12** demo_lookup_dimension_dwr node properties
 
          **Figure 12** demo_lookup_dimension_dwr node properties
@@ -258,7 +258,7 @@ Developing a Batch Job
    -  **dummy_pending**: a Dummy node, which does not perform any operation but waits until the previous node stops running.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234232292.png
+      .. figure:: /_static/images/en-us_image_0000002586553701.png
          :alt: **Figure 13** dummy_pending node
 
          **Figure 13** dummy_pending node
@@ -270,7 +270,7 @@ Developing a Batch Job
          To enable a data development job to be automatically generated, ensure that you have selected **Create data development jobs** in :ref:`Configuration Center Management <dataartsstudio_04_0007__section83068019428>`.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269111573.png
+      .. figure:: /_static/images/en-us_image_0000002586553675.png
          :alt: **Figure 14** summary_by_payment_type node properties
 
          **Figure 14** summary_by_payment_type node properties
@@ -278,7 +278,7 @@ Developing a Batch Job
    -  **summary_by_rate_code**: an MRS Hive SQL node, which collects statistics on the total revenue till the current date by rate code. This node is a data development job automatically generated when summary table **summary_by_rate_code** is published. The job name is prefixed with **demo_dm_db_dws_rate_code\_** and followed by *Database name*\ **\_**\ *Summary table code*. After the node is copied, set **Data Connection** and **Database** for the node. You must set **Database** to the database where the fact table is located.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072304.png
+      .. figure:: /_static/images/en-us_image_0000002555714106.png
          :alt: **Figure 15** summary_by_rate_code node properties
 
          **Figure 15** summary_by_rate_code node properties
@@ -286,7 +286,7 @@ Developing a Batch Job
    -  **summary_by_vendor**: an MRS Hive SQL node, which collects statistics on the total revenue of each time dimension till the current date by vendor. This node is a data development job automatically generated when summary table **summary_by_vendor** is published. The job name is prefixed with **demo_dm_db_dws_vendor\_** and followed by **Database name_Summary table code**. After the node is copied, set **Data Connection** and **Database** for the node. You must set **Database** to the database where the fact table is located.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191713.png
+      .. figure:: /_static/images/en-us_image_0000002586553697.png
          :alt: **Figure 16** summary_by_vendor node properties
 
          **Figure 16** summary_by_vendor node properties
@@ -294,7 +294,7 @@ Developing a Batch Job
    -  **Dummy_finish**: a Dummy node, which marks the end of a job.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234232180.png
+      .. figure:: /_static/images/en-us_image_0000002586553665.png
          :alt: **Figure 17** Dummy_finish node
 
          **Figure 17** Dummy_finish node
@@ -304,7 +304,7 @@ Developing a Batch Job
 #. Configure the job scheduling mode as required. Click **Scheduling Setup** in the right pane. Currently, three scheduling types are available: **Run once**, **Run periodically**, and **Event-based**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111533.png
+   .. figure:: /_static/images/en-us_image_0000002586553667.png
       :alt: **Figure 18** Configuring the job scheduling mode
 
       **Figure 18** Configuring the job scheduling mode
@@ -312,7 +312,7 @@ Developing a Batch Job
 #. After configuring the scheduling parameters, click **Save** to save the job and click **Submit** to submit the job version. Then, click **Execute** to start job scheduling.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111597.png
+   .. figure:: /_static/images/en-us_image_0000002586553683.png
       :alt: **Figure 19** Saving, submitting, and executing the job
 
       **Figure 19** Saving, submitting, and executing the job
@@ -331,7 +331,7 @@ You can use the O&M scheduling function to view the running statuses of jobs and
 #. On this page, you can view the scheduling start time, frequency, and status of batch jobs. Select jobs and click **Execute**, **Stop Scheduling**, or **Configure Notification** to perform operations on the jobs.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111677.png
+   .. figure:: /_static/images/en-us_image_0000002555714168.png
       :alt: **Figure 20** Processing jobs in batches
 
       **Figure 20** Processing jobs in batches
@@ -341,7 +341,7 @@ You can use the O&M scheduling function to view the running statuses of jobs and
    On the **Monitor Instance** page, you can view the running details and logs of job instances.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191737.png
+   .. figure:: /_static/images/en-us_image_0000002586553711.png
       :alt: **Figure 21** Monitoring instances
 
       **Figure 21** Monitoring instances
@@ -353,7 +353,7 @@ You can use the O&M scheduling function to view the running statuses of jobs and
       SELECT * FROM demo_dm_db.dws_payment_type;
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232212.png
+   .. figure:: /_static/images/en-us_image_0000002555714118.png
       :alt: **Figure 22** Querying results
 
       **Figure 22** Querying results

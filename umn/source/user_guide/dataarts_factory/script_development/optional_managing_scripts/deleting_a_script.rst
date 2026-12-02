@@ -38,5 +38,5 @@ Batch Deleting Scripts
 #. Select the scripts to be deleted, click |image2|, and select **Batch Delete**.
 #. In the displayed dialog box, click **OK**.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234235716.png
-.. |image2| image:: /_static/images/en-us_image_0000002234235716.png
+.. |image1| image:: /_static/images/en-us_image_0000002555715316.png
+.. |image2| image:: /_static/images/en-us_image_0000002555715316.png

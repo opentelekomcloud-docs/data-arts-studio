@@ -20,7 +20,7 @@ Solution
 #. Click **View History** in the **Operation** column of the target rule template.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076704.png
+   .. figure:: /_static/images/en-us_image_0000002586552701.png
       :alt: **Figure 1** Viewing publish history
 
       **Figure 1** Viewing publish history
@@ -28,7 +28,7 @@ Solution
 #. Click **Suspend** on the right of a historical version. You can view the jobs associated with the rule template.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076692.png
+   .. figure:: /_static/images/en-us_image_0000002586392733.png
       :alt: **Figure 2** Viewing associated jobs
 
       **Figure 2** Viewing associated jobs

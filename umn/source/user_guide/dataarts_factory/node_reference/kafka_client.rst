@@ -24,7 +24,7 @@ Parameters
    +-----------------+-----------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory | Description                                                                                                                                                                             |
    +=================+===========+=========================================================================================================================================================================================+
-   | Data Connection | Yes       | Select the MRS Kafka connection created in the management center.                                                                                                                       |
+   | Data Connection | Yes       | Select the MRS Kafka connection created in Management Center.                                                                                                                           |
    +-----------------+-----------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Topic Name      | Yes       | Select the topic to which data is to be uploaded. If there are multiple partitions, data is sent to partition 0 by default.                                                             |
    +-----------------+-----------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -70,5 +70,5 @@ Parameters
    | Task Groups                                                    | No                    | Select a task group. If you select a task group, you can control the maximum number of concurrent nodes in the task group in a fine-grained manner in scenarios where a job contains multiple nodes, a data patching task is ongoing, or a job is rerunning. |
    +----------------------------------------------------------------+-----------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-.. |image1| image:: /_static/images/en-us_image_0000002269122377.png
-.. |image2| image:: /_static/images/en-us_image_0000002269122377.png
+.. |image1| image:: /_static/images/en-us_image_0000002555877702.png
+.. |image2| image:: /_static/images/en-us_image_0000002555877702.png

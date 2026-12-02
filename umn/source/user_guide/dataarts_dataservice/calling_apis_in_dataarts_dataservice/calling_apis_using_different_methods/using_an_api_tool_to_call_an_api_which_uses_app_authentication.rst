@@ -41,7 +41,7 @@ Notes and Constraints
       duration: 60491ms //Total duration
       url_duration: 0ms //URL matching duration
       auth_duration: 70ms //Authentication duration
-      befor_sql_duration: 402ms //Preprocessing duration before SQL execution
+      before_sql_duration: 402ms //Preprocessing duration before SQL execution
       sql_duration: 60001ms //SQL execution duration
       after_sql_duration:18ms //Postprocessing duration after SQL execution
 
@@ -61,21 +61,21 @@ Obtaining App and API Information
    In the navigation pane on the left, choose **Apps**. Locate the app to which the API has been authorized, click the app name to access its details page, and record the AppKey and AppSecret.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269197741.png
+   .. figure:: /_static/images/en-us_image_0000002555717314.png
       :alt: **Figure 1** Recording the AppKey and AppSecret
 
       **Figure 1** Recording the AppKey and AppSecret
 
 #. Obtain the URL, request method, and input parameters of the API to be called.
 
-   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters of the API.
+   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters.
 
-   -  URL for calling the API: The exclusive edition supports both private and public IP addresses. To use the public IP address, you need to bind an EIP to the cluster during cluster creation. If you want to call an API in DataArts DataService Exclusive locally, you need to use a public IP address to ensure network connectivity.
+   -  URL for calling the API: The exclusive edition supports both private and public IP addresses. To use the public IP address, you need to bind an EIP to the cluster during cluster creation. If you want to call an API in DataArts DataService Exclusive locally, you need to use a public IP address to ensure network connectivity
 
    -  Input parameters: In this example, an API with various input parameter locations is created to describe how to enter various input parameters during an API call. Static is a static parameter that does not change with the value transferred by the API caller. Therefore, you do not need to set Static when calling an API.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234238292.png
+      .. figure:: /_static/images/en-us_image_0000002586396909.png
          :alt: **Figure 2** Recording the URL, request method, and input parameters
 
          **Figure 2** Recording the URL, request method, and input parameters
@@ -88,7 +88,7 @@ Obtaining the JavaScript SDK Package
 #. On the DataArts DataService console, choose **SDKs** in the navigation pane. On the displayed page, download the JavaScript SDK.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234240260.png
+   .. figure:: /_static/images/en-us_image_0000002555717828.png
       :alt: **Figure 3** Downloading the JavaScript SDK
 
       **Figure 3** Downloading the JavaScript SDK
@@ -127,7 +127,7 @@ Generating Authentication Information
    -  **Body**: Use braces (**{}**) to enclose a string in "**Body parameter name**":**Body parameter value** format, for example, **{"body":4}** in this example.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269119653.png
+   .. figure:: /_static/images/en-us_image_0000002586397437.png
       :alt: **Figure 4** Generating authentication information
 
       **Figure 4** Generating authentication information
@@ -157,7 +157,7 @@ Calling an API
    -  Request method and calling URL: Obtain them by referring to :ref:`Obtaining App and API Information <dataartsstudio_01_0356__section88414974315>`. The values must be the same as those in :ref:`Generating Authentication Information <dataartsstudio_01_0356__section218417910487>`.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234240268.png
+      .. figure:: /_static/images/en-us_image_0000002555717830.png
          :alt: **Figure 5** Request method and calling URL
 
          **Figure 5** Request method and calling URL
@@ -165,7 +165,7 @@ Calling an API
    -  **Params**: If the Query parameter has been added to the end of the calling URL in the ?\ **Query** **parameter name**\ =\ **Query parameter value** format, the value of **Query Params** is automatically generated. Otherwise, you need to enter a value.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269199717.png
+      .. figure:: /_static/images/en-us_image_0000002555877458.png
          :alt: **Figure 6** Params
 
          **Figure 6** Params
@@ -175,7 +175,7 @@ Calling an API
       -  (Optional) Pagination configuration: By default, the system assigns pagination data to the APIs created using configuration or a script/MyBatis. If you want to obtain specified pagination data, modify the following parameters. **pageSize** indicates the page size, and **pageNum** indicates the page number.
 
 
-         .. figure:: /_static/images/en-us_image_0000002234236796.png
+         .. figure:: /_static/images/en-us_image_0000002555875370.png
             :alt: **Figure 7** Pagination parameters
 
             **Figure 7** Pagination parameters
@@ -187,7 +187,7 @@ Calling an API
       -  (Optional) Sorting configuration: By default, the system provides the default sorting based on the ranking parameters. By default, the custom ranking mode is ascending. To change the sorting, modify the **pre_order_by** parameter. The value of **pre_order_by** is in either of the following formats: **Ranking parameter name**:ASC (ascending order) or **Ranking parameter name**:DESC (descending order). Separate multiple ranking parameter descriptions by semicolons (;).
 
 
-         .. figure:: /_static/images/en-us_image_0000002234076968.png
+         .. figure:: /_static/images/en-us_image_0000002555875376.png
             :alt: **Figure 8** Ranking parameters
 
             **Figure 8** Ranking parameters
@@ -208,7 +208,7 @@ Calling an API
       -  (Optional) Number of returned records: If **Return Total Records** is enabled during API creation, it takes a long time to obtain the total number of data records if the data table corresponding to the API contains a large amount of data. In this case, if you do not want the system to calculate and return the total number of data records during an API call, you can modify the **use_total_num** parameter. The **use_total_num** parameter specifies whether to calculate and return the total number of data records. If its value is **1**, the total number of data records is returned. If its value is not **1**, the total number of data records is not returned.
 
 
-         .. figure:: /_static/images/en-us_image_0000002269196241.png
+         .. figure:: /_static/images/en-us_image_0000002555715738.png
             :alt: **Figure 9** Number of returned records
 
             **Figure 9** Number of returned records
@@ -220,7 +220,7 @@ Calling an API
          By default, Postman automatically selects **Host** and generates a host value from the URI.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234080440.png
+      .. figure:: /_static/images/en-us_image_0000002555877456.png
          :alt: **Figure 10** Headers
 
          **Figure 10** Headers
@@ -228,7 +228,7 @@ Calling an API
    -  **Body**: Select the **raw** format and use braces (**{}**) to enclose a string in "**Body parameter name**":**Body parameter value** format, for example, **{"body":4}** in this example.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234080464.png
+      .. figure:: /_static/images/en-us_image_0000002555717834.png
          :alt: **Figure 11** Body
 
          **Figure 11** Body
@@ -240,7 +240,7 @@ Calling an API
       If the API call fails and message "Could not get any response" is displayed, disable **SSL certificate verification** or proxy as prompted, and try again.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196237.png
+   .. figure:: /_static/images/en-us_image_0000002555715736.png
       :alt: **Figure 12** Calling an API
 
       **Figure 12** Calling an API

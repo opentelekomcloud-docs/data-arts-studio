@@ -5,7 +5,7 @@
 Developing APIs in DataArts DataService
 =======================================
 
--  :ref:`Creating and Managing an Exclusive Cluster <dataartsstudio_01_0314>`
+-  :ref:`Managing Exclusive Clusters <dataartsstudio_01_0314>`
 -  :ref:`Creating a Reviewer in DataArts DataService <dataartsstudio_01_0313>`
 -  :ref:`Creating an API <dataartsstudio_01_0303>`
 -  :ref:`Debugging an API <dataartsstudio_01_0316>`
@@ -19,7 +19,7 @@ Developing APIs in DataArts DataService
    :maxdepth: 1
    :hidden: 
 
-   creating_and_managing_an_exclusive_cluster
+   managing_exclusive_clusters
    creating_a_reviewer_in_dataarts_dataservice
    creating_an_api/index
    debugging_an_api

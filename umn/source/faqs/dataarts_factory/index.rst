@@ -33,7 +33,7 @@ DataArts Factory
 -  :ref:`How Do I Configure Notifications for All Jobs? <dataartsstudio_03_0148>`
 -  :ref:`Can I Change the Time Zone of a DataArts Studio Instance? <dataartsstudio_03_0193>`
 -  :ref:`How Do I Synchronize the Changed Names of CDM Jobs to DataArts Factory? <dataartsstudio_03_0194>`
--  :ref:`Why Does the Execution of an RDS SQL Statement Fail and an Error Is Reported Indicating That hll Does Not Exist? <dataartsstudio_03_0400>`
+-  :ref:`Why Does the Execution of an RDS SQL Statement Fail and Why Is an Error Reported Indicating that hll Does Not Exist? <dataartsstudio_03_0400>`
 -  :ref:`What Should I Do If Error Message "The account has been locked" Is Displayed When I Am Creating a DWS Data Connection? <dataartsstudio_03_0402>`
 -  :ref:`What Should I Do If a Job Instance Is Canceled and Message "The node start execute failed, so the current node status is set to cancel." Is Displayed? <dataartsstudio_03_0403>`
 -  :ref:`What Should I Do If Error Message "Workspace does not exists" Is Displayed When I Call a DataArts Factory API? <dataartsstudio_03_0404>`
@@ -52,6 +52,9 @@ DataArts Factory
 -  :ref:`What Should I Do If a Message Is Displayed Indicating that the ID Does Not Exist During the Execution of a DWS SQL Script? <dataartsstudio_03_0620>`
 -  :ref:`How Do I Check Which Jobs Invoke a CDM Job? <dataartsstudio_03_0621>`
 -  :ref:`What Should I Do If Error Message "The request parameter invalid" Is Displayed When I Use Python to Call the API for Executing Scripts? <dataartsstudio_03_0623>`
+-  :ref:`What Should I Do If a Shell Script Debugged on an ECS Fails to Be Executed in DataArts Factory? <dataartsstudio_03_0624>`
+-  :ref:`How Do I Reference a Python Script in a Spark Python Job? <dataartsstudio_03_0625>`
+-  :ref:`Why Does a Doris SQL Job Fail in DataArts Factory? <dataartsstudio_03_0627>`
 -  :ref:`What Should I Do If the Default Queue of a New DLI SQL Script in DataArts Factory Has Been Deleted? <dataartsstudio_03_0628>`
 -  :ref:`Does the Event-based Scheduling Type in DataArts Factory Support Offline Kafka? <dataartsstudio_03_0629>`
 -  :ref:`What Should I Do If an Error Is Reported When I Submit an MRS Job with an Agency Through an MRS Cluster Connected Using an MRS API or the MRS Tenant Plane? <dataartsstudio_03_0630>`
@@ -88,7 +91,7 @@ DataArts Factory
    how_do_i_configure_notifications_for_all_jobs
    can_i_change_the_time_zone_of_a_dataarts_studio_instance
    how_do_i_synchronize_the_changed_names_of_cdm_jobs_to_dataarts_factory
-   why_does_the_execution_of_an_rds_sql_statement_fail_and_an_error_is_reported_indicating_that_hll_does_not_exist
+   why_does_the_execution_of_an_rds_sql_statement_fail_and_why_is_an_error_reported_indicating_that_hll_does_not_exist
    what_should_i_do_if_error_message_the_account_has_been_locked_is_displayed_when_i_am_creating_a_dws_data_connection
    what_should_i_do_if_a_job_instance_is_canceled_and_message_the_node_start_execute_failed_so_the_current_node_status_is_set_to_cancel._is_displayed
    what_should_i_do_if_error_message_workspace_does_not_exists_is_displayed_when_i_call_a_dataarts_factory_api
@@ -107,6 +110,9 @@ DataArts Factory
    what_should_i_do_if_a_message_is_displayed_indicating_that_the_id_does_not_exist_during_the_execution_of_a_dws_sql_script
    how_do_i_check_which_jobs_invoke_a_cdm_job
    what_should_i_do_if_error_message_the_request_parameter_invalid_is_displayed_when_i_use_python_to_call_the_api_for_executing_scripts
+   what_should_i_do_if_a_shell_script_debugged_on_an_ecs_fails_to_be_executed_in_dataarts_factory
+   how_do_i_reference_a_python_script_in_a_spark_python_job
+   why_does_a_doris_sql_job_fail_in_dataarts_factory
    what_should_i_do_if_the_default_queue_of_a_new_dli_sql_script_in_dataarts_factory_has_been_deleted
    does_the_event-based_scheduling_type_in_dataarts_factory_support_offline_kafka
    what_should_i_do_if_an_error_is_reported_when_i_submit_an_mrs_job_with_an_agency_through_an_mrs_cluster_connected_using_an_mrs_api_or_the_mrs_tenant_plane

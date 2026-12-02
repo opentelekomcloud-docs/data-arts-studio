@@ -5,7 +5,7 @@
 Overview
 ========
 
-DataArts Migration is an efficient and easy-to-use data integration service. Based on the big data migration to the cloud and intelligent data lake solutions, CDM provides easy-to-use migration capabilities and can integrate various types of data sources into the data lake, which simplifies data source migration and integration and improves efficiency for you.
+DataArts Migration is an efficient and easy-to-use data integration service provided by DataArts Studio. Based on the big data migration to the cloud and intelligent data lake solutions, DataArts Migration provides easy-to-use migration capabilities and can integrate various types of data sources into the data lake, which simplifies data source migration and integration and improves efficiency for you.
 
 In this document, DataArts Migration refers to Cloud Data Migration (CDM).
 
@@ -15,7 +15,7 @@ Introduction to CDM
 CDM uses a distributed compute framework and concurrent processing techniques to help you migrate enterprise data in batches without any downtime and rapidly build desired data structures.
 
 
-.. figure:: /_static/images/en-us_image_0000002234076228.png
+.. figure:: /_static/images/en-us_image_0000002555715546.png
    :alt: **Figure 1** CDM
 
    **Figure 1** CDM
@@ -59,7 +59,7 @@ When a tenant uses CDM, the CDM system provisions a fully-managed CDM instance i
 CDM works in push-pull mode. CDM pulls data from the migration source and pushes the data to the migration destination. Data access operations are initiated by CDM. SSL will be used if the data source (such as RDS) supports it. During the migration, the usernames and passwords of the migration source and destination are required. Such information is stored in the database of the CDM instance. Protecting such information is critical to ensure CDM security.
 
 
-.. figure:: /_static/images/en-us_image_0000002269115445.png
+.. figure:: /_static/images/en-us_image_0000002586395145.png
    :alt: **Figure 2** Migration principles
 
    **Figure 2** Migration principles

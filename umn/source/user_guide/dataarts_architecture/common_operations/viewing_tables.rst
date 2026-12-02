@@ -19,7 +19,7 @@ After creating a table in an ER model, you can query the table models in the lis
 #. Click the table name and click the **Relationship Diagrams** tab to view the model view.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234244036.png
+   .. figure:: /_static/images/en-us_image_0000002586397797.png
       :alt: **Figure 1** Model view
 
       **Figure 1** Model view
@@ -41,7 +41,7 @@ Viewing Table Details and Previewing an SQL Statement
 #. In the table list, select a table, and choose **More** > **Preview SQL** in the **Operation** column to preview or copy the SQL statement. Then, click **OK** to return to the previous page.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269123409.png
+   .. figure:: /_static/images/en-us_image_0000002555718196.png
       :alt: **Figure 2** ER model list
 
       **Figure 2** ER model list
@@ -49,7 +49,7 @@ Viewing Table Details and Previewing an SQL Statement
 #. In the table list, click a table name to access the table details page and view the table details, relationship diagrams, publish history, and review history.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269203501.png
+   .. figure:: /_static/images/en-us_image_0000002586557753.png
       :alt: **Figure 3** Relationship diagrams
 
       **Figure 3** Relationship diagrams
@@ -66,9 +66,9 @@ After a table is published, you can view its publish history, version comparison
 #. In the table list, locate the target table, and choose **More** > **View History**. On the page displayed, you can view the table publish history, version comparisons, and publish logs.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234244024.png
+   .. figure:: /_static/images/en-us_image_0000002555877822.png
       :alt: **Figure 4** Viewing publish history
 
       **Figure 4** Viewing publish history
 
-.. |image1| image:: /_static/images/en-us_image_0000002234084228.png
+.. |image1| image:: /_static/images/en-us_image_0000002555877824.png

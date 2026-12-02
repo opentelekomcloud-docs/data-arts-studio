@@ -10,6 +10,8 @@ Functions
 
 The MRS Kafka node is used to query the number of messages that are not consumed by a topic.
 
+Kafka is an open-source, distributed, partitioned, and replicated commit log service. Kafka is publish-subscribe messaging, rethought as a distributed commit log. It features message endurance, high throughput, distributed methods, multi-client support, and real time. It applies to both online and offline message consumption, such as regular message collection, website activeness tracking, aggregation of statistical system operation data (monitoring data), and log collection. These scenarios engage large amounts of data collection for Internet services. As a message publishing and subscription system, Kafka allows high-speed data transmission between different subsystems of the FusionInsight platform.
+
 Parameters
 ----------
 

@@ -29,7 +29,7 @@ Solution
 #. Click the **Links** tab and click **Edit** to edit the link.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196341.png
+   .. figure:: /_static/images/en-us_image_0000002555713286.png
       :alt: **Figure 1** Editing the link
 
       **Figure 1** Editing the link
@@ -39,7 +39,7 @@ Solution
    Click **Show Advanced Attributes**, add parameters **connectTimeout** and **socketTimeout** and their values in **Link Attributes** , and click **Save**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196349.png
+   .. figure:: /_static/images/en-us_image_0000002555872922.png
       :alt: **Figure 2** Editing advanced attributes
 
       **Figure 2** Editing advanced attributes

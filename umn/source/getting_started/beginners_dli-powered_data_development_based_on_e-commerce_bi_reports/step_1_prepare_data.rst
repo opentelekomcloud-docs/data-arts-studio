@@ -46,7 +46,7 @@ To facilitate demonstration, this practice provides some data used to simulate t
 
          When associating a CSV table with DLI to create an OBS foreign table, you cannot specify the file name and can only specify the file path. Therefore, you need to place CSV tables in different file paths and ensure that each file path contains only the required CSV table.
 
-      For details about how to upload a file on the OBS console, see in *Object Storage Service Console Operation Guide*\ **Console Operation Guide > Getting Started > Uploading a File** in *Object Storage Service 3.0* *Usage Guide*.
+      For details about how to upload a file on the OBS console, see in *Object Storage Service Console Operation Guide*"Console Operation Guide" > "Getting Started" > "Uploading a File" in *Object Storage Service 3.0* *Usage Guide*.
 
 This practice involves the following sample data: user data (:ref:`user_data.csv <dataartsstudio_04_0022__li132871346727>`), product data (:ref:`product_data.csv <dataartsstudio_04_0022__li18914287154>`), comment data (:ref:`comment_data.csv <dataartsstudio_04_0022__li166101229182018>`), and action data (:ref:`action_data.csv <dataartsstudio_04_0022__li62981631172015>`). Descriptions of the data are as follows:
 
@@ -396,7 +396,7 @@ This practice uses DLI as the data foundation. To ensure network connectivity be
 
 .. note::
 
-   -  The version of the default Spark component of the default DLI queue is not up-to-date, and an error may be reported indicating that a table creation statement cannot be executed. In this case, you are advised to create a queue to run your tasks. To enable the execution of table creation statements in the default queue, contact the customer service or technical support of the DLI service.
+   -  The version of the default Spark component of the default DLI queue is not up-to-date, and an error may be reported indicating that a table creation statement cannot be executed. In this case, you are advised to create a queue to run your tasks. If you want to execute table creation statements in the default queue, contact the DLI customer service or technical support.
 
    -  The default queue **default** of DLI is only used for trial. It may be occupied by multiple users at a time. Therefore, it is possible that you fail to obtain the resource for related operations. If the execution takes a long time or fails, you are advised to try again during off-peak hours or use a self-built queue to run the job.
 
@@ -409,7 +409,7 @@ After enabling DLI, you need to create a DLI connection in Management Center, cr
 #. On the displayed **Manage Data Connections** page, click **Create Data Connection**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269210125.png
+   .. figure:: /_static/images/en-us_image_0000002586553515.png
       :alt: **Figure 1** Creating a data connection
 
       **Figure 1** Creating a data connection
@@ -421,31 +421,37 @@ After enabling DLI, you need to create a DLI connection in Management Center, cr
    Click **Test** to test the connection. If the test is successful, click **Save**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269130181.png
+   .. figure:: /_static/images/en-us_image_0000002555873630.png
       :alt: **Figure 2** Creating a data connection
 
       **Figure 2** Creating a data connection
 
 #. Go to the **DataArts Factory** page.
 
+
+   .. figure:: /_static/images/en-us_image_0000002555873568.png
+      :alt: **Figure 3** DataArts Factory page
+
+      **Figure 3** DataArts Factory page
+
 #. .. _dataartsstudio_04_0022__li17522165311514:
 
-   Right-click the DLI connection to create a database named **BI** for storing data tables. For how to create a database, see :ref:`Figure 3 <dataartsstudio_04_0022__fig1221414337597>`.
+   Right-click the DLI connection to create a database named **BI** for storing data tables. For how to create a database, see :ref:`Figure 4 <dataartsstudio_04_0022__fig1221414337597>`.
 
    .. _dataartsstudio_04_0022__fig1221414337597:
 
-   .. figure:: /_static/images/en-us_image_0000002269130185.png
-      :alt: **Figure 3** Creating a database
+   .. figure:: /_static/images/en-us_image_0000002555873628.png
+      :alt: **Figure 4** Creating a database
 
-      **Figure 3** Creating a database
+      **Figure 4** Creating a database
 
 #. Create a DLI SQL script used to create data tables by entering DLI SQL statements in the editor.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269129953.png
-      :alt: **Figure 4** Creating a script
+   .. figure:: /_static/images/en-us_image_0000002555713868.png
+      :alt: **Figure 5** Creating a script
 
-      **Figure 4** Creating a script
+      **Figure 5** Creating a script
 
 #. In the SQL editor, enter the following SQL statements and click **Execute** to create data tables. Among them, **user**, **product**, **comment**, and **action** are OBS foreign tables that store raw data. The data in these files is from CSV files in specified OBS paths. **top_like_product** and **top_bad_comment_product** are DLI tables that store analysis results.
 
@@ -484,10 +490,10 @@ After enabling DLI, you need to create a DLI connection in Management Center, cr
       create table top_bad_comment_product(product_id int, comment_num int, bad_comment_rate float);
 
 
-   .. figure:: /_static/images/en-us_image_0000002269210285.png
-      :alt: **Figure 5** Creating data tables
+   .. figure:: /_static/images/en-us_image_0000002586553545.png
+      :alt: **Figure 6** Creating data tables
 
-      **Figure 5** Creating data tables
+      **Figure 6** Creating data tables
 
    The key parameters are as follows:
 
@@ -497,7 +503,7 @@ After enabling DLI, you need to create a DLI connection in Management Center, cr
 
       .. note::
 
-         -  The version of the default Spark component of the default DLI queue is not up-to-date, and an error may be reported indicating that a table creation statement cannot be executed. In this case, you are advised to create a queue to run your tasks. To enable the execution of table creation statements in the default queue, contact the customer service or technical support of the DLI service.
+         -  The version of the default Spark component of the default DLI queue is not up-to-date, and an error may be reported indicating that a table creation statement cannot be executed. In this case, you are advised to create a queue to run your tasks. If you want to execute table creation statements in the default queue, contact the DLI customer service or technical support.
 
          -  The default queue **default** of DLI is only used for trial. It may be occupied by multiple users at a time. Therefore, it is possible that you fail to obtain the resource for related operations. If the execution takes a long time or fails, you are advised to try again during off-peak hours or use a self-built queue to run the job.
 

@@ -31,7 +31,7 @@ To convert the result returned by an API from JSON data into an Excel file, perf
 4. Choose **API Development** > **API Orchestration** and click **Create**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234080776.png
+   .. figure:: /_static/images/en-us_image_0000002555877586.png
       :alt: **Figure 1** API orchestration page
 
       **Figure 1** API orchestration page
@@ -39,7 +39,7 @@ To convert the result returned by an API from JSON data into an Excel file, perf
 5. Drag the Entry API operator to the canvas, click the operator, and configure its parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200065.png
+   .. figure:: /_static/images/en-us_image_0000002586397565.png
       :alt: **Figure 2** Configuring the Entry API operator
 
       **Figure 2** Configuring the Entry API operator
@@ -47,7 +47,7 @@ To convert the result returned by an API from JSON data into an Excel file, perf
 6. Drag the target Common API operator to the canvas and mount it to the Entry API operator. Click the Common API operator and copy its code, for example, **NormalApi_5274d**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200001.png
+   .. figure:: /_static/images/en-us_image_0000002555877576.png
       :alt: **Figure 3** Copying code
 
       **Figure 3** Copying code
@@ -58,7 +58,7 @@ To convert the result returned by an API from JSON data into an Excel file, perf
    -  Select **EXCEL** for **Return Format**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269119973.png
+   .. figure:: /_static/images/en-us_image_0000002555717956.png
       :alt: **Figure 4** Configuring the Output Processing operator
 
       **Figure 4** Configuring the Output Processing operator
@@ -82,7 +82,7 @@ The following APIs are available: AreaInformation, SupplierInformation, SalesRat
 4.  Choose **API Development** > **API Orchestration** and click **Create**.
 
 
-    .. figure:: /_static/images/en-us_image_0000002234080776.png
+    .. figure:: /_static/images/en-us_image_0000002555877586.png
        :alt: **Figure 5** API orchestration page
 
        **Figure 5** API orchestration page
@@ -90,7 +90,7 @@ The following APIs are available: AreaInformation, SupplierInformation, SalesRat
 5.  Drag the Entry API operator to the canvas, click the operator, and configure its parameters.
 
 
-    .. figure:: /_static/images/en-us_image_0000002234240604.png
+    .. figure:: /_static/images/en-us_image_0000002555877580.png
        :alt: **Figure 6** Configuring the Entry API operator
 
        **Figure 6** Configuring the Entry API operator
@@ -98,7 +98,7 @@ The following APIs are available: AreaInformation, SupplierInformation, SalesRat
 6.  Drag the AreaInformation API operator in the API catalogs to the canvas and mount it to the Entry API operator. Click the AreaInformation API operator and copy its code, for example, **NormalApi_ff8bd**.
 
 
-    .. figure:: /_static/images/en-us_image_0000002234240644.png
+    .. figure:: /_static/images/en-us_image_0000002586397567.png
        :alt: **Figure 7** Copying the code of the AreaInformation operator
 
        **Figure 7** Copying the code of the AreaInformation operator
@@ -111,7 +111,7 @@ The following APIs are available: AreaInformation, SupplierInformation, SalesRat
     -  For the RetailerInformation operator, set **Condition Type** to **Does not meet other conditions**. If the conditions of the Parallel Processing operator are not met, the RetailerInformation operator is executed.
 
 
-    .. figure:: /_static/images/en-us_image_0000002234080772.png
+    .. figure:: /_static/images/en-us_image_0000002586397557.png
        :alt: **Figure 8** Configuring the Conditional Branch operator
 
        **Figure 8** Configuring the Conditional Branch operator
@@ -121,7 +121,7 @@ The following APIs are available: AreaInformation, SupplierInformation, SalesRat
     Click the Parallel Processing operator and set **Policy Upon Branch Failure** and **Timeout Duration** for the SupplierInformation and SalesRating operators. (retain their default values.) When the Parallel Processing operator is executed, the SupplierInformation and SalesRating operators are both scheduled.
 
 
-    .. figure:: /_static/images/en-us_image_0000002234240620.png
+    .. figure:: /_static/images/en-us_image_0000002555717962.png
        :alt: **Figure 9** Configuring the Parallel Processing operator
 
        **Figure 9** Configuring the Parallel Processing operator
@@ -131,7 +131,7 @@ The following APIs are available: AreaInformation, SupplierInformation, SalesRat
     Add three mappings to output the results of the three Common API operators. Set the expressions of the mappings to the results of the corresponding Common API operators, for example, **${NormalApi_3ad5c|payload}**, **${NormalApi_01e7e|payload}**, and **${NormalApi_de62d|payload}**, and set the result set names.
 
 
-    .. figure:: /_static/images/en-us_image_0000002269119993.png
+    .. figure:: /_static/images/en-us_image_0000002555877588.png
        :alt: **Figure 10** Configuring the Output Processing operator
 
        **Figure 10** Configuring the Output Processing operator

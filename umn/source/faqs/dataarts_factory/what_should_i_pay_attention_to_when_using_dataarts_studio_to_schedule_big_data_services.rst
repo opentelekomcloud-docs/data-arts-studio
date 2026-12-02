@@ -8,7 +8,7 @@ What Should I Pay Attention to When Using DataArts Studio to Schedule Big Data S
 Symptom
 -------
 
-Notes for scheduling big data services using DataArts Studio
+Things I need to pay attention to when using DataArts Studio to schedule big data services.
 
 Solution
 --------

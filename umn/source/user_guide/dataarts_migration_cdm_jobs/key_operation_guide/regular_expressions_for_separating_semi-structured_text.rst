@@ -10,7 +10,7 @@ During table/file migration, CDM uses delimiters to separate fields in CSV files
 The regular expression is configured in **Source Job Configuration**. The migration source must be an object storage or file system, and **File Format** must be **CSV**.
 
 
-.. figure:: /_static/images/en-us_image_0000002234080632.png
+.. figure:: /_static/images/en-us_image_0000002555877566.png
    :alt: **Figure 1** Setting regular expression parameters
 
    **Figure 1** Setting regular expression parameters

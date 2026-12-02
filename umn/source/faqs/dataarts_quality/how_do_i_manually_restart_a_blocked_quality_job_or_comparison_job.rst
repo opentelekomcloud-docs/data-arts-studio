@@ -18,7 +18,7 @@ A blocked job will be automatically terminated if it is not started within one d
 To manually restart a blocked job, choose **Quality Monitoring** > **O&M Management** in the navigation pane of the Data Quality Control page, and click **Cancel** in the **Operation** column of the job. After the job status changes to **Failed**, click **Rerun** in the **Operation** column to restart the job.
 
 
-.. figure:: /_static/images/en-us_image_0000002269196473.png
+.. figure:: /_static/images/en-us_image_0000002586392851.png
    :alt: **Figure 1** Running a job
 
    **Figure 1** Running a job

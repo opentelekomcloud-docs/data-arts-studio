@@ -35,21 +35,21 @@ Creating a Database on the DataArts Factory Console
 
    .. table:: **Table 1** Creating a database
 
-      +-----------------------+-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Parameter             | Mandatory             | Description                                                                                                                                                                           |
-      +=======================+=======================+=======================================================================================================================================================================================+
-      | Database Name         | Yes                   | Name of a database. The naming rules are as follows:                                                                                                                                  |
-      |                       |                       |                                                                                                                                                                                       |
-      |                       |                       | -  DLI: The value must contain only numbers, letters, and underscores (_). It cannot start with an underscore (_) or contain only numbers.                                            |
-      |                       |                       | -  DWS: The value must contain only numbers, letters, and underscores (_). It cannot start with an underscore (_) or contain only numbers.                                            |
-      |                       |                       | -  MRS Hive: The value must contain 1 to 128 characters, including only letters, numbers, and underscores (_). It must start with a number or letter and cannot contain only numbers. |
-      +-----------------------+-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Description           | No                    | Descriptive information about the database. The requirements are as follows:                                                                                                          |
-      |                       |                       |                                                                                                                                                                                       |
-      |                       |                       | -  DLI: The value contains a maximum of 256 characters.                                                                                                                               |
-      |                       |                       | -  DWS: The value contains a maximum of 1,024 characters.                                                                                                                             |
-      |                       |                       | -  MRS Hive: The value contains a maximum of 1,024 characters.                                                                                                                        |
-      +-----------------------+-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      +-----------------------+-----------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Parameter             | Mandatory             | Description                                                                                                                                                                                |
+      +=======================+=======================+============================================================================================================================================================================================+
+      | Database Name         | Yes                   | Name of a database. The naming rules are as follows:                                                                                                                                       |
+      |                       |                       |                                                                                                                                                                                            |
+      |                       |                       | -  DLI: The value must contain only numbers, letters, and underscores (_). It cannot start with an underscore (_) or contain only numbers. It can contain a maximum of 64 characters.      |
+      |                       |                       | -  DWS: The value must contain only numbers, letters, and underscores (_). It cannot start with an underscore (_) or contain only numbers. It can contain a maximum of 64 characters.      |
+      |                       |                       | -  MRS Hive: The value must contain only numbers, letters, and underscores (_). It cannot start with an underscore (_) or contain only numbers. It can contain a maximum of 64 characters. |
+      +-----------------------+-----------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Description           | No                    | Descriptive information about the database. The requirements are as follows:                                                                                                               |
+      |                       |                       |                                                                                                                                                                                            |
+      |                       |                       | -  DLI: The value contains a maximum of 64 characters.                                                                                                                                     |
+      |                       |                       | -  DWS: The value contains a maximum of 64 characters.                                                                                                                                     |
+      |                       |                       | -  MRS Hive: The value contains a maximum of 64 characters.                                                                                                                                |
+      +-----------------------+-----------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 #. Click **OK**.
 
@@ -63,6 +63,6 @@ Related Operations
 
       Deleted databases cannot be recovered. Exercise caution when performing this operation.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234081428.png
-.. |image2| image:: /_static/images/en-us_image_0000002269120645.png
-.. |image3| image:: /_static/images/en-us_image_0000002234081440.png
+.. |image1| image:: /_static/images/en-us_image_0000002555717728.png
+.. |image2| image:: /_static/images/en-us_image_0000002555877356.png
+.. |image3| image:: /_static/images/en-us_image_0000002555717730.png

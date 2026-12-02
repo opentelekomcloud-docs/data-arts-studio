@@ -9,7 +9,7 @@ CDM extracts data from the migration source and writes the data to the migration
 
 .. _dataartsstudio_01_0591__en-us_topic_0000001197579313_en-us_topic_0000001151779052_en-us_topic_0108275377_fig4667102414522:
 
-.. figure:: /_static/images/en-us_image_0000002269198113.png
+.. figure:: /_static/images/en-us_image_0000002555716594.png
    :alt: **Figure 1** Migrating files to OBS
 
    **Figure 1** Migrating files to OBS

@@ -16,19 +16,22 @@ When you use EL expression **#{Job.getNodeOutput("Name of the previous node")}**
 
 .. table:: **Table 1** Methods for obtaining output values
 
-   +-----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | Method                                                                                              | Key Configuration                                                                                                                                                                                                                                   | Application Scenario Requirements                                                                                                                                                                                                                                 |
-   +=====================================================================================================+=====================================================================================================================================================================================================================================================+===================================================================================================================================================================================================================================================================+
-   | :ref:`Obtaining Output Value Using StringUtil <dataartsstudio_01_0584__section14854144844313>`      | If the output of the SQL node contains only one field, for example **[["11"]]**, you can use the StringUtil EL expression with an embedded object to split the two-dimensional array and obtain the field value in the output of the previous node. | This method is easy to use but has the following requirements on application scenarios:                                                                                                                                                                           |
-   |                                                                                                     |                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                   |
-   |                                                                                                     | #{StringUtil.split(StringUtil.split(StringUtil.split(Job.getNodeOutput("**Name of the previous node**"),"]")[0],"[")[0],"\\\\")[0]}                                                                                                                 | -  The output of the previous SQL node contains only one field, for example, **[["11"]]**.                                                                                                                                                                        |
-   |                                                                                                     |                                                                                                                                                                                                                                                     | -  The output value is a string. The application scenario must support the string data type. For example, if the IF condition needs to be used to judge the size of the output value, the string type is not supported. In this case, this method cannot be used. |
-   +-----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | :ref:`Obtaining Output Values Using the For Each Node <dataartsstudio_01_0584__section23728149243>` | Use the For Each node to cyclically obtain the values in the two-dimensional array in the dataset.                                                                                                                                                  | This method is applicable to more scenarios, though jobs need to be split into main jobs and subjobs.                                                                                                                                                             |
-   |                                                                                                     |                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                   |
-   |                                                                                                     | -  For Each node dataset: #{Job.getNodeOutput('**Name of the previous node**')}                                                                                                                                                                     |                                                                                                                                                                                                                                                                   |
-   |                                                                                                     | -  Subjob parameters of the For Each node: #{Loop.current[**Index**]}                                                                                                                                                                               |                                                                                                                                                                                                                                                                   |
-   +-----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   +-----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | Method                                                                                              | Key Configuration                                                                                                                                                                                                                                                                                                                                               | Application Scenario Requirements                                                                                                                                                                                                                                 |
+   +=====================================================================================================+=================================================================================================================================================================================================================================================================================================================================================================+===================================================================================================================================================================================================================================================================+
+   | :ref:`Obtaining Output Value Using StringUtil <dataartsstudio_01_0584__section14854144844313>`      | If the output of the SQL node contains only one field, for example **[["11"]]**, you can use the StringUtil EL expression with an embedded object to split the two-dimensional array and obtain the field value in the output of the previous node.                                                                                                             | This method is easy to use but has the following requirements on application scenarios:                                                                                                                                                                           |
+   |                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                                   |
+   |                                                                                                     | **#{StringUtil.split(StringUtil.split(StringUtil.split(Job.getNodeOutput("**\ *Name of the previous node*\ **"),"]")[0],"[")[0],"\\\\"")[0]}**                                                                                                                                                                                                                  | -  The output of the previous SQL node contains only one field, for example, **[["11"]]**.                                                                                                                                                                        |
+   |                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                 | -  The output value is a string. The application scenario must support the string data type. For example, if the IF condition needs to be used to judge the size of the output value, the string type is not supported. In this case, this method cannot be used. |
+   |                                                                                                     | .. note::                                                                                                                                                                                                                                                                                                                                                       |                                                                                                                                                                                                                                                                   |
+   |                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                                   |
+   |                                                                                                     |    When the **Subjob operator** is used, if you want to transfer the execution result of the previous SQL node to a subjob, ensure that the expression of the subjob parameter is **#{StringUtil.split(StringUtil.split(StringUtil.split(Job.getNodeOutput("**\ *Name of the previous node*\ **"),"]")[0],"[")[0],"\\"")[0]}**. Otherwise, an error will occur. |                                                                                                                                                                                                                                                                   |
+   +-----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | :ref:`Obtaining Output Values Using the For Each Node <dataartsstudio_01_0584__section23728149243>` | Use the For Each node to cyclically obtain the values in the two-dimensional array in the dataset.                                                                                                                                                                                                                                                              | This method is applicable to more scenarios, though jobs need to be split into main jobs and subjobs.                                                                                                                                                             |
+   |                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                                   |
+   |                                                                                                     | -  For Each node dataset: #{Job.getNodeOutput('**Name of the previous node**')}                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                                   |
+   |                                                                                                     | -  Subjob parameters of the For Each node: #{Loop.current[**Index**]}                                                                                                                                                                                                                                                                                           |                                                                                                                                                                                                                                                                   |
+   +-----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_01_0584__section14854144844313:
 
@@ -47,7 +50,7 @@ In this example, the MRS Hive SQL node returns a two-dimensional array that cont
 
 .. _dataartsstudio_01_0584__fig1785564894317:
 
-.. figure:: /_static/images/en-us_image_0000002269116113.png
+.. figure:: /_static/images/en-us_image_0000002586555523.png
    :alt: **Figure 1** Example job
 
    **Figure 1** Example job
@@ -81,7 +84,7 @@ The key configuration of the Kafka Client node is the **Sent Content** parameter
           ('ZHENG', '87'),
           ('WANG', '97'),
           ('FENG', '83'),
-          ('CEHN', '99');
+          ('CHEN', '99');
 
 #. .. _dataartsstudio_01_0584__li19298135016154:
 
@@ -97,7 +100,7 @@ The key configuration of the Kafka Client node is the **Sent Content** parameter
 #. Configuring parameters for an MRS Hive SQL node Select the **count95** script submitted in :ref:`4 <dataartsstudio_01_0584__li19298135016154>` for **SQL script** and select a Hive connection and database.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196257.png
+   .. figure:: /_static/images/en-us_image_0000002555875630.png
       :alt: **Figure 2** Configuring parameters for an MRS Hive SQL node
 
       **Figure 2** Configuring parameters for an MRS Hive SQL node
@@ -105,7 +108,7 @@ The key configuration of the Kafka Client node is the **Sent Content** parameter
 #. Configure parameters for the Kafka Client node. Set **Sent Content** to **#{StringUtil.split(StringUtil.split(StringUtil.split(Job.getNodeOutput("count95"),"]")[0],"[")[0],"\\\\"")[0]}** and select a Kafka connection and a topic name.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077004.png
+   .. figure:: /_static/images/en-us_image_0000002555875640.png
       :alt: **Figure 3** Configuring parameters for the Kafka Client node
 
       **Figure 3** Configuring parameters for the Kafka Client node
@@ -117,7 +120,7 @@ The key configuration of the Kafka Client node is the **Sent Content** parameter
       You can set **Sent Content** of the Kafka Client node to **#{Job.getNodeOutput("count95")}** and run the job. Then you can view the log of the Kafka Client node to verify that the result returned by the MRS Hive SQL node is two-dimensional array **[["2"]]**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196209.png
+   .. figure:: /_static/images/en-us_image_0000002555875610.png
       :alt: **Figure 4** Check the Kafka Client node logs.
 
       **Figure 4** Check the Kafka Client node logs.
@@ -144,7 +147,7 @@ Orchestrate the main job shown in :ref:`Figure 5 <dataartsstudio_01_0584__en-us_
 
 .. _dataartsstudio_01_0584__en-us_topic_0000001162343901_fig1639792911135:
 
-.. figure:: /_static/images/en-us_image_0000002269116181.png
+.. figure:: /_static/images/en-us_image_0000002555716004.png
    :alt: **Figure 5** Example main job
 
    **Figure 5** Example main job
@@ -153,7 +156,7 @@ For the subjobs selected for the For Each node, you must set their parameter nam
 
 .. _dataartsstudio_01_0584__en-us_topic_0000001162343901_fig517111111225:
 
-.. figure:: /_static/images/en-us_image_0000002234236804.png
+.. figure:: /_static/images/en-us_image_0000002555875626.png
    :alt: **Figure 6** Example subjob
 
    **Figure 6** Example subjob
@@ -179,7 +182,7 @@ Developing a Subjob
       To obtain the parameter values passed from the parent job and the global variables configured for the workspace, you are advised to use the **${job_param_name}** expression.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076984.png
+   .. figure:: /_static/images/en-us_image_0000002586395601.png
       :alt: **Figure 7** Configuring parameters for the Kafka Client node
 
       **Figure 7** Configuring parameters for the Kafka Client node
@@ -207,7 +210,7 @@ Developing a Main Job
           ('ZHENG', '87'),
           ('WANG', '97'),
           ('FENG', '83'),
-          ('CEHN', '99');
+          ('CHEN', '99');
 
 #. .. _dataartsstudio_01_0584__li16477457163015:
 
@@ -223,7 +226,7 @@ Developing a Main Job
 #. Configure parameters for the MRS Hive SQL node. Select the **select95** script submitted in :ref:`3 <dataartsstudio_01_0584__li16477457163015>` for **SQL script** and select a Hive connection and database.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269116161.png
+   .. figure:: /_static/images/en-us_image_0000002555715994.png
       :alt: **Figure 8** Configuring parameters for an MRS Hive SQL node
 
       **Figure 8** Configuring parameters for an MRS Hive SQL node
@@ -235,7 +238,7 @@ Developing a Main Job
    -  **Subjob Parameter Name**: Enter the parameter name defined in the subjob. Transfer the parameter value defined in the main job to the subjob. Set the subjob parameter names to **name** and **score**, whose values are those in the first and second columns in the dataset, respectively. EL expressions **#{Loop.current[0]}** and **#{Loop.current[1]}** are used.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269116149.png
+   .. figure:: /_static/images/en-us_image_0000002555875618.png
       :alt: **Figure 9** Configuring properties for the For Each node
 
       **Figure 9** Configuring properties for the For Each node
@@ -251,7 +254,7 @@ Testing the Main Job
 #. After the job is executed, view the cyclic execution result of the subjob **EL_test_slave** on the **Monitor Instance** page.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076948.png
+   .. figure:: /_static/images/en-us_image_0000002586395585.png
       :alt: **Figure 10** Execution result of the subjob
 
       **Figure 10** Execution result of the subjob
@@ -259,10 +262,10 @@ Testing the Main Job
 #. View the log of the cyclic execution of subjob **EL_test_slave**. The log shows that the output values of the previous node of the For Each node was obtained through the For Each node and the EL expression with a Loop embedded object.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269116221.png
+   .. figure:: /_static/images/en-us_image_0000002555716016.png
       :alt: **Figure 11** Viewing the log
 
       **Figure 11** Viewing the log
 
-.. |image1| image:: /_static/images/en-us_image_0000002234236776.png
-.. |image2| image:: /_static/images/en-us_image_0000002234076960.png
+.. |image1| image:: /_static/images/en-us_image_0000002555875614.png
+.. |image2| image:: /_static/images/en-us_image_0000002555716000.png

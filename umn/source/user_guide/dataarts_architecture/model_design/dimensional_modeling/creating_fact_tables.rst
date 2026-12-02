@@ -23,7 +23,7 @@ Creating and Publishing a Fact Table
    a. Set the parameters in the **Basic Settings** area.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269121481.png
+      .. figure:: /_static/images/en-us_image_0000002555717884.png
          :alt: **Figure 1** Basic Settings area
 
          **Figure 1** Basic Settings area
@@ -39,7 +39,7 @@ Creating and Publishing a Fact Table
          +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
          | \*Table English Name              | It must start with **fact\_**. Only letters, digits, and underscores (_) are allowed.                                                                                                                                                                                                                                                                                                                                                                                                                          |
          |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-         |                                   | The system can automatically generate the table code through translation based on a configured naming dictionary.                                                                                                                                                                                                                                                                                                                                                                                              |
+         |                                   | The system can automatically generate English table names based on the configured :ref:`Naming Dictionary <dataartsstudio_01_0648>` using the translation function.                                                                                                                                                                                                                                                                                                                                            |
          +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
          | \*Data Connection Type            | Select a data connection type from the drop-down list box.                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
          +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -112,7 +112,7 @@ Creating and Publishing a Fact Table
       For details about the field parameters, see :ref:`Table 2 <dataartsstudio_01_0612__en-us_topic_0171848092_table455493481210>`. After adding a field, you can click |image1| or |image2| to move the field up or down.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269201553.png
+      .. figure:: /_static/images/en-us_image_0000002586397481.png
          :alt: **Figure 2** Adding a dimension or measure field
 
          **Figure 2** Adding a dimension or measure field
@@ -149,6 +149,8 @@ Creating and Publishing a Fact Table
          |                                   | Alternatively, click **Import from Data Standard** and select a data standard to associate with the field.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
          |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
          |                                   | If no data standard is available, create one. See :ref:`Creating Data Standards <dataartsstudio_01_0605>` for details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+         |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+         |                                   | A maximum of 1,000 data standards can be automatically associated at a time.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
          +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
          | Security Level                    | You can click |image4| to add a security level for the logical entity attribute.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
          |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
@@ -175,10 +177,12 @@ Creating and Publishing a Fact Table
          | Operation                         | Related operations                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
          +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
+      Click **Import from Existing Table** above the field list. The **Import Field** dialog box is displayed. Set **Data Warehouse Layer**, **Model**, and **Table Name** to import fields of an existing table as new fields.
+
    c. On the **Mapping Settings** tab page, click **Create Mapping** and set mapping parameters.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234082344.png
+      .. figure:: /_static/images/en-us_image_0000002586397507.png
          :alt: **Figure 3** Configuring mapping parameters
 
          **Figure 3** Configuring mapping parameters
@@ -201,7 +205,7 @@ Creating and Publishing a Fact Table
          |                                   |                                                                                                                                                                                                                                                                                                         |
          |                                   | .. _dataartsstudio_01_0612__en-us_topic_0189921409_fig208201148164919:                                                                                                                                                                                                                                  |
          |                                   |                                                                                                                                                                                                                                                                                                         |
-         |                                   | .. figure:: /_static/images/en-us_image_0000002269200645.png                                                                                                                                                                                                                                            |
+         |                                   | .. figure:: /_static/images/en-us_image_0000002586557331.png                                                                                                                                                                                                                                            |
          |                                   |    :alt: **Figure 4** Join Condition dialog box                                                                                                                                                                                                                                                         |
          |                                   |                                                                                                                                                                                                                                                                                                         |
          |                                   |    **Figure 4** Join Condition dialog box                                                                                                                                                                                                                                                               |
@@ -240,7 +244,7 @@ Managing a Fact Table
 After a fact table is created, you can access the **Fact Tables** page of **Dimensional Modeling** in DataArts Architecture. On the page displayed, you can edit, publish, suspend, and delete the fact table, as well as view the publish logs.
 
 
-.. figure:: /_static/images/en-us_image_0000002234242112.png
+.. figure:: /_static/images/en-us_image_0000002586557443.png
    :alt: **Figure 5** Fact table management
 
    **Figure 5** Fact table management
@@ -317,12 +321,12 @@ Associating a Fact Table with a Quality Rule
 #. In the fact table list, click the name of the target fact table. Click **Associate Rule**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242176.png
+   .. figure:: /_static/images/en-us_image_0000002555877532.png
       :alt: **Figure 6** Associating a fact table with a quality rule
 
       **Figure 6** Associating a fact table with a quality rule
 
-#. On the page displayed, set the parameters. After the configuration is complete, click **OK**.
+#. On the page displayed, set the parameters. Click **OK**.
 
    -  **Update Existing Rule**: If this option is selected, the newly added rule will overwrite the old rule.
    -  **Table Field**: This parameter applies to all fields by default. You can enter a regular expression to filter fields as required.
@@ -335,7 +339,7 @@ Associating a Fact Table with a Quality Rule
    -  An alarm condition expression consists of alarm parameters and logical operators. When a quality job is running, the system calculates the result of the alarm condition expression and determines whether to trigger the alarm based on the result of the expression. If the expression result is **true**, the alarm will be triggered. Otherwise, no quality alarm will be triggered. In the **Associate Quality Rule** dialog box, the alarm parameters of each quality rule are displayed as buttons.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121517.png
+   .. figure:: /_static/images/en-us_image_0000002555877520.png
       :alt: **Figure 7** Associating a fact table with a quality rule
 
       **Figure 7** Associating a fact table with a quality rule
@@ -352,7 +356,7 @@ Creating a Field in the Fact Table
 #. Click **Create** in the **Table Fields** area, select a new field type from the drop-down list, and set the related parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201557.png
+   .. figure:: /_static/images/en-us_image_0000002555877514.png
       :alt: **Figure 8** Creating a field
 
       **Figure 8** Creating a field
@@ -371,7 +375,7 @@ Associating a Fact Table Field with a Data Standard
 #. In the table field list on the details page of the fact table, search for the target field, click |image10| corresponding to the field to configure the association between the field and the data standard. For details on the sources of data standards, see :ref:`Creating a Data Standard <dataartsstudio_01_0605__en-us_topic_0189641496_section181715220144>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242096.png
+   .. figure:: /_static/images/en-us_image_0000002586557439.png
       :alt: **Figure 9** Associating a fact table field with a data standard
 
       **Figure 9** Associating a fact table field with a data standard
@@ -379,7 +383,7 @@ Associating a Fact Table Field with a Data Standard
 #. After the configuration is complete, click **OK**. If a public workspace is available, you need to manually set the data standard source to the public workspace or the current workspace when selecting a data standard in a common workspace. When **Public workspace** is enabled, the data standards of the public workspace can be referenced in common workspaces.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082268.png
+   .. figure:: /_static/images/en-us_image_0000002555877508.png
       :alt: **Figure 10** Associating a data standard
 
       **Figure 10** Associating a data standard
@@ -396,7 +400,7 @@ Associating a Fact Table Field with a Quality Rule
 #. In the table field list on the fact table details page, locate the target field and click |image11| to associate the field with a quality rule.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201585.png
+   .. figure:: /_static/images/en-us_image_0000002586557453.png
       :alt: **Figure 11** Associating a fact table field with a quality rule
 
       **Figure 11** Associating a fact table field with a quality rule
@@ -404,7 +408,7 @@ Associating a Fact Table Field with a Quality Rule
 #. After the configuration is complete, click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082308.png
+   .. figure:: /_static/images/en-us_image_0000002586397497.png
       :alt: **Figure 12** Adding a rule
 
       **Figure 12** Adding a rule
@@ -421,7 +425,7 @@ Associating Fact Table Fields with a Quality Rule in Batches
 #. In the table field list on the fact table details page, select the target table fields and click **Associate Rule**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242080.png
+   .. figure:: /_static/images/en-us_image_0000002586557437.png
       :alt: **Figure 13** Associating fact table fields with a quality rule
 
       **Figure 13** Associating fact table fields with a quality rule
@@ -429,7 +433,7 @@ Associating Fact Table Fields with a Quality Rule in Batches
 #. On the page displayed, add a rule and set the rule parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201621.png
+   .. figure:: /_static/images/en-us_image_0000002555877530.png
       :alt: **Figure 14** Adding a rule
 
       **Figure 14** Adding a rule
@@ -478,12 +482,14 @@ By reversing databases, you can import one or more created database tables from 
       |                                   |       If you select **Description**, field comments of a table must be unique.                                                                                                                                                                                                                                        |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | \*Data Table                      | You can select **All** or **Partial**.                                                                                                                                                                                                                                                                                |
+      |                                   |                                                                                                                                                                                                                                                                                                                       |
+      |                                   | If you select **Partial**, you can enter multiple table names and separate them with semicolons (;) to filter tables. The name can contain a maximum of 2,000 characters. A maximum of 20 records can be returned at a time.                                                                                          |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 #. You can view the result on the **Last Reverse** tab page. If the reverse operation is successful, click **Close**. If the reverse operation fails, you can view the failure cause. After the fault is rectified, select the table again and click **Reverse** to retry.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242140.png
+   .. figure:: /_static/images/en-us_image_0000002586557451.png
       :alt: **Figure 15** Last Reverse tab page
 
       **Figure 15** Last Reverse tab page
@@ -492,31 +498,36 @@ Viewing Fact Table Details
 --------------------------
 
 #. On the DataArts Architecture page, choose **Models** > **Dimensional Modeling** in the left navigation pane.
-#. Click the **Fact Tables** tab.
-#. Click the name of a fact table to go to its details page.
-#. View the basic information and fields of the fact table. You can also configure anomaly data output settings.
 
-   a. Click **Modify** and enable **Generate Anomaly Data**. Anomaly data will be stored in the specified database based on the configured parameters.
-   b. **Database/Schema**: Enter the database or schema that stores anomaly data.
-   c. Set **Table Prefix** and **Table Suffix**, which indicate the prefix and suffix of the table that stores anomaly data.
+#. Click the **Fact Tables** tab.
+
+#. Click the name of a fact table to go to its details page.
+
+#. View the basic information and fields of the fact table. On the **Table Fields** tab page of the details page, you can configure anomaly data output. Click **Anomaly Data Output Settings** and enable **Generate Anomaly Data**. After that, anomaly data will be stored in the specified database based on the configured parameters.
+
+   -  **Database/Schema**: Select a database or schema from the drop-down list.
+
+   -  **Custom Anomaly Table**: You can define an anomaly table by clicking **Add Table Prefix or Suffix** or **Select Existing Table**.
+
+      If you select **Add Table Prefix or Suffix**, set the prefix and suffix of the anomaly table. If you select **Select Existing Table**, select an existing table as the anomaly table.
 
       .. note::
 
          The prefix and suffix of the table can contain only letters, digits, and underscores (_).
 
-   d. Click |image12| to save the settings.
+   Click |image12| to save the settings.
 
 #. You can configure a where condition expression to filter fields.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269121513.png
-.. |image2| image:: /_static/images/en-us_image_0000002234082332.png
-.. |image3| image:: /_static/images/en-us_image_0000002269201581.png
-.. |image4| image:: /_static/images/en-us_image_0000002269121449.png
-.. |image5| image:: /_static/images/en-us_image_0000002269121469.png
-.. |image6| image:: /_static/images/en-us_image_0000002234241184.png
-.. |image7| image:: /_static/images/en-us_image_0000002234081388.png
-.. |image8| image:: /_static/images/en-us_image_0000002269200653.png
-.. |image9| image:: /_static/images/en-us_image_0000002234241268.png
-.. |image10| image:: /_static/images/en-us_image_0000002234242164.png
-.. |image11| image:: /_static/images/en-us_image_0000002234242116.png
-.. |image12| image:: /_static/images/en-us_image_0000002234082304.png
+.. |image1| image:: /_static/images/en-us_image_0000002555717890.png
+.. |image2| image:: /_static/images/en-us_image_0000002555717904.png
+.. |image3| image:: /_static/images/en-us_image_0000002555717892.png
+.. |image4| image:: /_static/images/en-us_image_0000002555717878.png
+.. |image5| image:: /_static/images/en-us_image_0000002555717882.png
+.. |image6| image:: /_static/images/en-us_image_0000002555717752.png
+.. |image7| image:: /_static/images/en-us_image_0000002586557333.png
+.. |image8| image:: /_static/images/en-us_image_0000002586397379.png
+.. |image9| image:: /_static/images/en-us_image_0000002555877412.png
+.. |image10| image:: /_static/images/en-us_image_0000002555877528.png
+.. |image11| image:: /_static/images/en-us_image_0000002586397489.png
+.. |image12| image:: /_static/images/en-us_image_0000002555877518.png

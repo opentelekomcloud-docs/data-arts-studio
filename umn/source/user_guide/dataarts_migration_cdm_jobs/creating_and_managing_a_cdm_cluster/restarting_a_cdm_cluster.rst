@@ -27,7 +27,7 @@ Restarting a cluster
 2. Locate the row that contains the target cluster, click **More** in the **Operation** column, and select **Restart** from the drop-down list.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200177.png
+   .. figure:: /_static/images/en-us_image_0000002586557179.png
       :alt: **Figure 1** Restarting a cluster
 
       **Figure 1** Restarting a cluster

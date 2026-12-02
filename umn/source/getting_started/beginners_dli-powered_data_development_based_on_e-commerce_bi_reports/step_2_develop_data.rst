@@ -17,7 +17,7 @@ Analyze 10 Products Users Like Most
 #. Create a DLI SQL script used to create data tables by entering DLI SQL statements in the editor.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269129953.png
+   .. figure:: /_static/images/en-us_image_0000002555713868.png
       :alt: **Figure 1** Creating a script
 
       **Figure 1** Creating a script
@@ -26,25 +26,10 @@ Analyze 10 Products Users Like Most
 
    .. code-block::
 
-      INSERT
-        OVERWRITE table top_like_product
-      SELECT
-        product.brand as brand,
-        COUNT(product.brand) as like_count
-      FROM
-        action
-        JOIN product ON (action.product_id = product.product_id)
-      WHERE
-        action.type = 'like'
-      group by
-        brand
-      ORDER BY
-        like_count desc
-      LIMIT
-        10
+      INSERT  OVERWRITE table top_like_productSELECT  product.brand as brand,  COUNT(product.brand) as like_countFROM  action  JOIN product ON (action.product_id = product.product_id)WHERE  action.type = 'like'group by  brandORDER BY  like_count descLIMIT  10
 
 
-   .. figure:: /_static/images/en-us_image_0000002269129925.png
+   .. figure:: /_static/images/en-us_image_0000002586393443.png
       :alt: **Figure 2** Script for analyzing the 10 products users like most
 
       **Figure 2** Script for analyzing the 10 products users like most
@@ -57,7 +42,7 @@ Analyze 10 Products Users Like Most
 
       .. note::
 
-         -  The version of the default Spark component of the default DLI queue is not up-to-date, and an error may be reported indicating that a table creation statement cannot be executed. In this case, you are advised to create a queue to run your tasks. To enable the execution of table creation statements in the default queue, contact the customer service or technical support of the DLI service.
+         -  The version of the default Spark component of the default DLI queue is not up-to-date, and an error may be reported indicating that a table creation statement cannot be executed. In this case, you are advised to create a queue to run your tasks. If you want to execute table creation statements in the default queue, contact the DLI customer service or technical support.
 
          -  The default queue **default** of DLI is only used for trial. It may be occupied by multiple users at a time. Therefore, it is possible that you fail to obtain the resource for related operations. If the execution takes a long time or fails, you are advised to try again during off-peak hours or use a self-built queue to run the job.
 
@@ -71,7 +56,7 @@ Analyze 10 Products Users Like Most
 
    .. _dataartsstudio_04_0023__fig1475143652816:
 
-   .. figure:: /_static/images/en-us_image_0000002269210033.png
+   .. figure:: /_static/images/en-us_image_0000002555713854.png
       :alt: **Figure 3** Viewing the data in the top_like_product table
 
       **Figure 3** Viewing the data in the top_like_product table
@@ -86,7 +71,7 @@ Analyze 10 Products Users Dislike Most
 #. Create a DLI SQL script used to create data tables by entering DLI SQL statements in the editor.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269129953.png
+   .. figure:: /_static/images/en-us_image_0000002555713868.png
       :alt: **Figure 4** Creating a script
 
       **Figure 4** Creating a script
@@ -95,23 +80,10 @@ Analyze 10 Products Users Dislike Most
 
    .. code-block::
 
-      INSERT
-        OVERWRITE table top_bad_comment_product
-      SELECT
-        DISTINCT product_id,
-        comment_num,
-        bad_comment_rate
-      FROM
-        comment
-      WHERE
-        comment_num > 3
-      ORDER BY
-        bad_comment_rate desc
-      LIMIT
-        10
+      INSERT  OVERWRITE table top_bad_comment_productSELECT  DISTINCT product_id,  comment_num,  bad_comment_rate FROM   comment WHERE   comment_num > 3 ORDER BY  bad_comment_rate desc LIMIT  10
 
 
-   .. figure:: /_static/images/en-us_image_0000002269210057.png
+   .. figure:: /_static/images/en-us_image_0000002555713872.png
       :alt: **Figure 5** Script for analyzing the 10 products users dislike most
 
       **Figure 5** Script for analyzing the 10 products users dislike most
@@ -124,7 +96,7 @@ Analyze 10 Products Users Dislike Most
 
       .. note::
 
-         -  The version of the default Spark component of the default DLI queue is not up-to-date, and an error may be reported indicating that a table creation statement cannot be executed. In this case, you are advised to create a queue to run your tasks. To enable the execution of table creation statements in the default queue, contact the customer service or technical support of the DLI service.
+         -  The version of the default Spark component of the default DLI queue is not up-to-date, and an error may be reported indicating that a table creation statement cannot be executed. In this case, you are advised to create a queue to run your tasks. If you want to execute table creation statements in the default queue, contact the DLI customer service or technical support.
 
          -  The default queue **default** of DLI is only used for trial. It may be occupied by multiple users at a time. Therefore, it is possible that you fail to obtain the resource for related operations. If the execution takes a long time or fails, you are advised to try again during off-peak hours or use a self-built queue to run the job.
 
@@ -138,7 +110,7 @@ Analyze 10 Products Users Dislike Most
 
    .. _dataartsstudio_04_0023__fig383328104119:
 
-   .. figure:: /_static/images/en-us_image_0000002269129937.png
+   .. figure:: /_static/images/en-us_image_0000002555873488.png
       :alt: **Figure 6** Viewing the data in the top_bad_comment_product table
 
       **Figure 6** Viewing the data in the top_bad_comment_product table
@@ -155,13 +127,13 @@ Assume that the BI reports in the OBS bucket are changing every day. To update t
 #. Create a batch processing job named **BI_analysis**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269129969.png
+   .. figure:: /_static/images/en-us_image_0000002555873512.png
       :alt: **Figure 7** Creating a job
 
       **Figure 7** Creating a job
 
 
-   .. figure:: /_static/images/en-us_image_0000002234090784.png
+   .. figure:: /_static/images/en-us_image_0000002555873508.png
       :alt: **Figure 8** Configuring the job
 
       **Figure 8** Configuring the job
@@ -170,7 +142,7 @@ Assume that the BI reports in the OBS bucket are changing every day. To update t
 
    .. _dataartsstudio_04_0023__en-us_topic_0119212931_fig196701229164812:
 
-   .. figure:: /_static/images/en-us_image_0000002234090776.png
+   .. figure:: /_static/images/en-us_image_0000002586393463.png
       :alt: **Figure 9** Connecting nodes and configuring node properties
 
       **Figure 9** Connecting nodes and configuring node properties
@@ -187,7 +159,7 @@ Assume that the BI reports in the OBS bucket are changing every day. To update t
 #. If the job runs properly, click **Scheduling Setup** in the right pane and configure the scheduling policy for the job.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234250624.png
+   .. figure:: /_static/images/en-us_image_0000002586393483.png
       :alt: **Figure 10** Configuring scheduling
 
       **Figure 10** Configuring scheduling
@@ -204,7 +176,7 @@ Assume that the BI reports in the OBS bucket are changing every day. To update t
 #. If you want to check the job execution result, choose **Monitoring** > **Monitor Instance** in the left navigation pane.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234090764.png
+   .. figure:: /_static/images/en-us_image_0000002555713856.png
       :alt: **Figure 11** Viewing the job execution status
 
       **Figure 11** Viewing the job execution status
@@ -213,7 +185,7 @@ You can also configure notifications to be sent through SMS messages or emails, 
 
 Now you have learned the data development process based on e-commerce BI reports. In addition, you can analyze the age distribution and gender ratio of users and their browsing, purchase, and evaluation of products to provide valuable information for marketing decision-making, advertising, credit rating, brand monitoring, and user behavior prediction.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269210029.png
-.. |image2| image:: /_static/images/en-us_image_0000002269210073.png
-.. |image3| image:: /_static/images/en-us_image_0000002269129929.png
-.. |image4| image:: /_static/images/en-us_image_0000002234250604.png
+.. |image1| image:: /_static/images/en-us_image_0000002586553395.png
+.. |image2| image:: /_static/images/en-us_image_0000002586393487.png
+.. |image3| image:: /_static/images/en-us_image_0000002555873484.png
+.. |image4| image:: /_static/images/en-us_image_0000002586553415.png

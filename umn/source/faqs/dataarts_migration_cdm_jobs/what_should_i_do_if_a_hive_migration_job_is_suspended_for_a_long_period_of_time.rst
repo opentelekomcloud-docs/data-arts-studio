@@ -22,4 +22,4 @@ In the figure on the left:
 
 |image1|
 
-.. |image1| image:: /_static/images/en-us_image_0000002234236836.png
+.. |image1| image:: /_static/images/en-us_image_0000002586392829.png

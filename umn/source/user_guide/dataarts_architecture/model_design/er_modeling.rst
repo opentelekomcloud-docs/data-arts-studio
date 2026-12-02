@@ -44,7 +44,7 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
 #. In the middle of the page, select a physical model from the drop-down list box on the top or click a physical model in data warehouse planning to go to the physical model list page. Then click **Create**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200741.png
+   .. figure:: /_static/images/en-us_image_0000002555877422.png
       :alt: **Figure 1** Entry for creating a table
 
       **Figure 1** Entry for creating a table
@@ -54,7 +54,7 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
    a. Set the basic parameters.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234241228.png
+      .. figure:: /_static/images/en-us_image_0000002555877400.png
          :alt: **Figure 2** Basic Settings tab page
 
          **Figure 2** Basic Settings tab page
@@ -76,7 +76,7 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
          +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
          | \*Table Code                      | Code of the table to create. Table codes cannot start with numbers. Only letters, numbers, and the following special characters are allowed: \_${}                                                                                                                                                                                                                                           |
          |                                   |                                                                                                                                                                                                                                                                                                                                                                                              |
-         |                                   | The system can automatically generate the table code through translation based on a configured naming dictionary.                                                                                                                                                                                                                                                                            |
+         |                                   | The system can automatically generate English table names based on the configured :ref:`Naming Dictionary <dataartsstudio_01_0648>` using the translation function.                                                                                                                                                                                                                          |
          +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
          | \*Data Connection Type            | Data connection type configured in the data warehouse layer by default. The value cannot be changed.                                                                                                                                                                                                                                                                                         |
          +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -156,7 +156,7 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
    b. Click **Add** to add required fields on the **Table Fields** page.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269120629.png
+      .. figure:: /_static/images/en-us_image_0000002586557313.png
          :alt: **Figure 3** Adding required table fields
 
          **Figure 3** Adding required table fields
@@ -177,6 +177,8 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
          | Data Standard                     | If you have created data standards, click |image2| to select one to associate with the field. If **Create Data Quality Jobs** is selected for **Model Design Process** on the **Function Settings** tab page in Configuration Center and a field is associated with a data standard, a quality job is automatically generated after a table is published. A quality rule is generated for each field associated with the data standard. The quality of the field is monitored based on the data standard. You can access the **Quality Job** page of DataArts Quality to view the job details. |
          |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
          |                                   | If no data standard is available, create one. See :ref:`Creating Data Standards <dataartsstudio_01_0605>` for details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+         |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+         |                                   | A maximum of 1,000 data standards can be automatically associated at a time.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
          +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
          | Primary Key                       | If this parameter is selected, the field is a primary key.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
          |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
@@ -208,6 +210,8 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
          | Operation                         | Related operations                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
          +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
+      Click **Import from Existing Table** above the field list. The **Import Field** dialog box is displayed. Set **Data Warehouse Layer**, **Model**, and **Table Name** to import fields of an existing table as new fields.
+
    c. (Optional) On the **Relationships** tab page, click **Add** to create a relationship.
 
       A relationship refers to the association between a parent and a child table (also called a primary and a secondary table). It describes how a table is associated with another table, or the impact of a table's behavior on another table. Relationships between tables in a data model are particularly important and must be accurately defined. Otherwise, the actual business rules cannot be accurately described in the data model, and data consistency is greatly damaged.
@@ -222,7 +226,7 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
       -  Parent to child: |image6|
 
 
-      .. figure:: /_static/images/en-us_image_0000002234081448.png
+      .. figure:: /_static/images/en-us_image_0000002586557349.png
          :alt: **Figure 4** (Optional) Adding a relationship
 
          **Figure 4** (Optional) Adding a relationship
@@ -294,7 +298,7 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
 
       .. _dataartsstudio_01_0606__fig105495519419:
 
-      .. figure:: /_static/images/en-us_image_0000002234241300.png
+      .. figure:: /_static/images/en-us_image_0000002586397397.png
          :alt: **Figure 5** Configuring a mapping
 
          **Figure 5** Configuring a mapping
@@ -319,7 +323,7 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
          |                                   |                                                                                                                                                                                                                                                                                                         |
          |                                   | .. _dataartsstudio_01_0606__fig208201148164919:                                                                                                                                                                                                                                                         |
          |                                   |                                                                                                                                                                                                                                                                                                         |
-         |                                   | .. figure:: /_static/images/en-us_image_0000002269200645.png                                                                                                                                                                                                                                            |
+         |                                   | .. figure:: /_static/images/en-us_image_0000002586557331.png                                                                                                                                                                                                                                            |
          |                                   |    :alt: **Figure 6** Join Condition dialog box                                                                                                                                                                                                                                                         |
          |                                   |                                                                                                                                                                                                                                                                                                         |
          |                                   |    **Figure 6** Join Condition dialog box                                                                                                                                                                                                                                                               |
@@ -332,7 +336,7 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
    e. (Optional) If the type of the new table is **DWS_VIEW**, click **Create** to create a view.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234241220.png
+      .. figure:: /_static/images/en-us_image_0000002555877398.png
          :alt: **Figure 7** Creating a view
 
          **Figure 7** Creating a view
@@ -353,7 +357,7 @@ After creating an ER model on the **Data Warehouse Layer** page, you can create 
          |                                   |                                                                                                                                                                                                                                                                                                         |
          |                                   | .. _dataartsstudio_01_0606__fig196354110235:                                                                                                                                                                                                                                                            |
          |                                   |                                                                                                                                                                                                                                                                                                         |
-         |                                   | .. figure:: /_static/images/en-us_image_0000002269200769.png                                                                                                                                                                                                                                            |
+         |                                   | .. figure:: /_static/images/en-us_image_0000002555877426.png                                                                                                                                                                                                                                            |
          |                                   |    :alt: **Figure 8** Join Settings dialog box                                                                                                                                                                                                                                                          |
          |                                   |                                                                                                                                                                                                                                                                                                         |
          |                                   |    **Figure 8** Join Settings dialog box                                                                                                                                                                                                                                                                |
@@ -431,12 +435,14 @@ By reversing databases, you can import one or more created database tables from 
       |                                   |       If you select **Description**, field comments of a table must be unique.                                                                                                                                                                                                                                            |
       +-----------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | \*Data Table                      | You can select **All** or **Partial**.                                                                                                                                                                                                                                                                                    |
+      |                                   |                                                                                                                                                                                                                                                                                                                           |
+      |                                   | If you select **Partial**, you can enter multiple table names and separate them with semicolons (;) to filter tables. The name can contain a maximum of 2,000 characters. A maximum of 20 records can be returned at a time.                                                                                              |
       +-----------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 #. You can view the result on the **Last Reverse** tab page. If the reverse operation is successful, click **Close**. If the reverse operation fails, you can view the failure cause. After the fault is rectified, select the table again and click **Reverse** to retry.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200721.png
+   .. figure:: /_static/images/en-us_image_0000002586397395.png
       :alt: **Figure 9** Last Reverse tab page
 
       **Figure 9** Last Reverse tab page
@@ -493,10 +499,38 @@ More Operations on Physical Tables
    Click **Import** above the physical table list and select **Import EXCEL**. In the displayed **Import Table** dialog box, set **Update Table**, select and upload a file, and click **Close**. You can click the **Last Import** tab to view the import result.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241208.png
+   .. figure:: /_static/images/en-us_image_0000002555877394.png
       :alt: **Figure 10** Importing an Excel file
 
       **Figure 10** Importing an Excel file
+
+   **Importing a PDM model**
+
+   .. note::
+
+      -  Before importing a PDM model, select a subject. Otherwise, the model cannot be imported.
+      -  Physical models can be imported.
+      -  Prepare a .pdm physical model exported from the third-party system Power Designer in advance.
+      -  A PDM model of version 16.\ *x* can be imported.
+      -  If the data source type is not supported during the import of a physical model, the system inherits the data connection type of the physical model by default.
+
+   In the physical table list, click **Import** above the list and select **Import PDM**. In the **Import Table** dialog box, click the **Import** tab.
+
+
+   .. figure:: /_static/images/en-us_image_0000002586557353.png
+      :alt: **Figure 11** Importing a PDM model
+
+      **Figure 11** Importing a PDM model
+
+   Set **Update Table**, which determines whether to update existing data.
+
+   -  **No**: If the data to be imported already exists in the system, the existing data in the system will not be replaced.
+   -  **Yes**: If the data to be imported already exists in the system:
+
+      -  If the existing data in the system is in draft state, the data will be replaced and new draft data will be generated.
+      -  If the existing data in the system is in published state, expanded data will be generated.
+
+   Click **Select File** and select the prepared .pdm physical model. Click **Upload**. When the template is uploaded, the **Last Import** page is displayed. You can view the imported data. Click **Close** to exit the page.
 
 -  Exporting physical tables
 
@@ -506,6 +540,20 @@ More Operations on Physical Tables
 
    In the physical table list, locate a physical table and click **Edit** in the **Operation** column.
 
+-  Viewing a physical table
+
+   In the physical table list, click the name of a physical table to go to its details page. On the **Table Fields** page, you can configure the anomaly data output. Click **Anomaly Data Output Settings** and enable **Generate Anomaly Data**. After that, anomaly data will be stored in the specified database based on the configured parameters.
+
+   -  **Database or Schema**: Select a database or schema from the drop-down list.
+
+   -  **Custom Anomaly Table**: You can define an anomaly table by clicking **Add Table Prefix or Suffix** or **Select Existing Table**.
+
+      If you select **Add Table Prefix or Suffix**, set the prefix and suffix of the anomaly table. If you select **Select Existing Table**, select an existing table as the anomaly table.
+
+   -  **WHERE Clause**: This parameter can be used to filter fields.
+
+   -  **Associate Quality Rule**/**Clear Quality Rule**: You can associate a quality rule with or clear a quality rule for a configured table field.
+
 -  Viewing the publishing history
 
    In the physical table list, locate a physical table, click **More** in the **Operation** column, and select **View History** to view the publishing history and version comparison of the physical table.
@@ -514,34 +562,34 @@ More Operations on Physical Tables
 
    In the physical table list, locate a physical table, click **More** in the **Operation** column, and select **Preview SQL** to preview the SQL information of the physical table.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269120565.png
-.. |image2| image:: /_static/images/en-us_image_0000002269200709.png
-.. |image3| image:: /_static/images/en-us_image_0000002269120653.png
-.. |image4| image:: /_static/images/en-us_image_0000002234081412.png
-.. |image5| image:: /_static/images/en-us_image_0000002269120613.png
-.. |image6| image:: /_static/images/en-us_image_0000002269120713.png
-.. |image7| image:: /_static/images/en-us_image_0000002269120621.png
-.. |image8| image:: /_static/images/en-us_image_0000002234081396.png
-.. |image9| image:: /_static/images/en-us_image_0000002234241280.png
-.. |image10| image:: /_static/images/en-us_image_0000002234081408.png
-.. |image11| image:: /_static/images/en-us_image_0000002234081404.png
-.. |image12| image:: /_static/images/en-us_image_0000002234081344.png
-.. |image13| image:: /_static/images/en-us_image_0000002269200649.png
-.. |image14| image:: /_static/images/en-us_image_0000002269200749.png
-.. |image15| image:: /_static/images/en-us_image_0000002234241320.png
-.. |image16| image:: /_static/images/en-us_image_0000002269200657.png
-.. |image17| image:: /_static/images/en-us_image_0000002234241236.png
-.. |image18| image:: /_static/images/en-us_image_0000002234241184.png
-.. |image19| image:: /_static/images/en-us_image_0000002234081388.png
-.. |image20| image:: /_static/images/en-us_image_0000002269200653.png
-.. |image21| image:: /_static/images/en-us_image_0000002234241268.png
-.. |image22| image:: /_static/images/en-us_image_0000002269200757.png
-.. |image23| image:: /_static/images/en-us_image_0000002234241328.png
-.. |image24| image:: /_static/images/en-us_image_0000002234081368.png
-.. |image25| image:: /_static/images/en-us_image_0000002269120569.png
-.. |image26| image:: /_static/images/en-us_image_0000002234081360.png
-.. |image27| image:: /_static/images/en-us_image_0000002269120557.png
-.. |image28| image:: /_static/images/en-us_image_0000002269200757.png
-.. |image29| image:: /_static/images/en-us_image_0000002234241328.png
-.. |image30| image:: /_static/images/en-us_image_0000002234081352.png
-.. |image31| image:: /_static/images/en-us_image_0000002234081496.png
+.. |image1| image:: /_static/images/en-us_image_0000002555877390.png
+.. |image2| image:: /_static/images/en-us_image_0000002586557347.png
+.. |image3| image:: /_static/images/en-us_image_0000002555717790.png
+.. |image4| image:: /_static/images/en-us_image_0000002586397385.png
+.. |image5| image:: /_static/images/en-us_image_0000002555717780.png
+.. |image6| image:: /_static/images/en-us_image_0000002586397403.png
+.. |image7| image:: /_static/images/en-us_image_0000002555877410.png
+.. |image8| image:: /_static/images/en-us_image_0000002586557337.png
+.. |image9| image:: /_static/images/en-us_image_0000002586397391.png
+.. |image10| image:: /_static/images/en-us_image_0000002586557339.png
+.. |image11| image:: /_static/images/en-us_image_0000002586397383.png
+.. |image12| image:: /_static/images/en-us_image_0000002555877380.png
+.. |image13| image:: /_static/images/en-us_image_0000002586397377.png
+.. |image14| image:: /_static/images/en-us_image_0000002586557355.png
+.. |image15| image:: /_static/images/en-us_image_0000002555717796.png
+.. |image16| image:: /_static/images/en-us_image_0000002586397381.png
+.. |image17| image:: /_static/images/en-us_image_0000002555717778.png
+.. |image18| image:: /_static/images/en-us_image_0000002555717752.png
+.. |image19| image:: /_static/images/en-us_image_0000002586557333.png
+.. |image20| image:: /_static/images/en-us_image_0000002586397379.png
+.. |image21| image:: /_static/images/en-us_image_0000002555877412.png
+.. |image22| image:: /_static/images/en-us_image_0000002586397401.png
+.. |image23| image:: /_static/images/en-us_image_0000002555877424.png
+.. |image24| image:: /_static/images/en-us_image_0000002555717768.png
+.. |image25| image:: /_static/images/en-us_image_0000002555717766.png
+.. |image26| image:: /_static/images/en-us_image_0000002555877392.png
+.. |image27| image:: /_static/images/en-us_image_0000002555877386.png
+.. |image28| image:: /_static/images/en-us_image_0000002586397401.png
+.. |image29| image:: /_static/images/en-us_image_0000002555877424.png
+.. |image30| image:: /_static/images/en-us_image_0000002586397365.png
+.. |image31| image:: /_static/images/en-us_image_0000002555717798.png

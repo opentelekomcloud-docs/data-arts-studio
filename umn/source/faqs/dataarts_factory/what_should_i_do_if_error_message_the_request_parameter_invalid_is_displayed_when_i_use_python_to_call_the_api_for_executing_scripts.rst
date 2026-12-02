@@ -38,5 +38,5 @@ Change the value of **content-type**.
 
 After the value of **content-type** is changed, the API can be called successfully.
 
-.. |image1| image:: /_static/images/en-us_image_0000002424392261.png
-.. |image2| image:: /_static/images/en-us_image_0000002269116277.png
+.. |image1| image:: /_static/images/en-us_image_0000002555872900.png
+.. |image2| image:: /_static/images/en-us_image_0000002555713276.png

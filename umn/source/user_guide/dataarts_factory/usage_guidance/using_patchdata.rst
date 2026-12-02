@@ -76,7 +76,7 @@ Among the product data tables of a company, there is a source data table A that 
       INSERT INTO B (SELECT * FROM A WHERE DATE = ${DATE})
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076104.png
+   .. figure:: /_static/images/en-us_image_0000002586395019.png
       :alt: **Figure 1** Developing a script
 
       **Figure 1** Developing a script
@@ -90,7 +90,7 @@ Among the product data tables of a company, there is a source data table A that 
    In the left navigation pane of the DataArts Factory console, choose **Data Development** > **Develop Job**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235952.png
+   .. figure:: /_static/images/en-us_image_0000002555875062.png
       :alt: **Figure 2** Node parameters
 
       **Figure 2** Node parameters
@@ -116,7 +116,7 @@ Among the product data tables of a company, there is a source data table A that 
    Configure the scheduling period of the PatchData job. Click **Scheduling Setup** and set **Scheduling Frequency** to **Every day**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269115341.png
+   .. figure:: /_static/images/en-us_image_0000002555715434.png
       :alt: **Figure 3** Configuring the scheduling period
 
       **Figure 3** Configuring the scheduling period
@@ -146,7 +146,7 @@ Among the product data tables of a company, there is a source data table A that 
       If you want to supplement historical data from February 27, 2023 to March 1, 2023, set **Date** to **Feb 28, 2023 00:00:00 - Mar 02, 2023 23:59:59**. The system automatically transfers the configured date to the planned job time. In the expression of the script time variable **DATE**, the defined time is the planned job time minus one day. That is, the time of the day before the planned job time is the time range (**Feb 27, 2023 to Mar 1, 2023**) for PatchData.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269195385.png
+      .. figure:: /_static/images/en-us_image_0000002586395015.png
          :alt: **Figure 4** Configuring PatchData
 
          **Figure 4** Configuring PatchData
@@ -187,7 +187,7 @@ Among the product data tables of a company, there is a source data table A that 
    d. On the **Monitor PatchData** page, you can view the PatchData task status, date, number of parallel periods, PatchData job name, and stopped tasks. You can also view logs of the PatchData task.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269195381.png
+      .. figure:: /_static/images/en-us_image_0000002586395013.png
          :alt: **Figure 5** Querying PatchData details
 
          **Figure 5** Querying PatchData details
@@ -198,5 +198,5 @@ Among the product data tables of a company, there is a source data table A that 
 
          SELECT * FROM B
 
-.. |image1| image:: /_static/images/en-us_image_0000002269195369.png
-.. |image2| image:: /_static/images/en-us_image_0000002234076120.png
+.. |image1| image:: /_static/images/en-us_image_0000002586395007.png
+.. |image2| image:: /_static/images/en-us_image_0000002555875068.png

@@ -85,7 +85,7 @@ This section describes how to view data table details on the **Technical Assets*
          In regions where DataArts Security is available:The data map capability is provided by the Data Map module, and the data security and permission capabilities are provided by the DataArts Security module. These capabilities are no longer evolved in the DataArts Catalog module. If DataArts Security and Data Map are available, related capabilities will be unavailable in DataArts Catalog. You cannot create security levels or configure security levels for assets in DataArts Catalog. Instead, you can create security levels and configure security levels for assets through DataArts Security and Data Map. For details, see :ref:`Creating Data Security Levels <dataartsstudio_01_1010>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076640.png
+   .. figure:: /_static/images/en-us_image_0000002586395383.png
       :alt: **Figure 1** Details tab page
 
       **Figure 1** Details tab page
@@ -93,18 +93,24 @@ This section describes how to view data table details on the **Technical Assets*
 #. On the **Permission** tab page, you can apply for data table permissions or grant permissions to other users.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236492.png
+   .. figure:: /_static/images/en-us_image_0000002586555345.png
       :alt: **Figure 2** Permissions tab page
 
       **Figure 2** Permissions tab page
 
-#. On the **Column Attributes** tab page, view the column attributes of the table; add or delete classifications, tags, and security levels for the data columns; edit the description.
+#. On the **Column Attributes** tab page, view the column attributes of the table; add or delete classifications, security levels, and tags for the data columns; edit the description.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195933.png
+   .. figure:: /_static/images/en-us_image_0000002586555349.png
       :alt: **Figure 3** Managing column attributes
 
       **Figure 3** Managing column attributes
+
+
+   .. figure:: /_static/images/en-us_image_0000002555715790.png
+      :alt: **Figure 4** Managing column attributes
+
+      **Figure 4** Managing column attributes
 
 #. On the **Lineage** tab page, view table lineages and impacts. For details on how to set a data lineage, see :ref:`Viewing Data Lineages Through DataArts Catalog <dataartsstudio_01_0830>`. If a node that supports automatic lineage is configured for a data development job or the lineage of a node is manually configured, the data lineage can be automatically parsed during job execution and displayed in the data catalog.
 

@@ -26,10 +26,10 @@ Procedure
 
 #. Log in to the DataArts Studio console by following the instructions in :ref:`Accessing the DataArts Studio Instance Console <dataartsstudio_01_0001>`.
 
-#. On the **Workspaces** page, locate the target workspace and click **Edit** in the **Operation** column.
+#. On the **Workspaces** page, locate a workspace and click **Edit** in the **Operation** column.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235668.png
+   .. figure:: /_static/images/en-us_image_0000002586395155.png
       :alt: **Figure 1** Workspace Information dialog box
 
       **Figure 1** Workspace Information dialog box
@@ -39,7 +39,7 @@ Procedure
    The allocated quota indicates the quota that can be used in the current workspace. It cannot be less than the used quota or greater than the unallocated quota (total quota minus total allocated quota).
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195137.png
+   .. figure:: /_static/images/en-us_image_0000002586555097.png
       :alt: **Figure 2** Setting the allocated quota
 
       **Figure 2** Setting the allocated quota
