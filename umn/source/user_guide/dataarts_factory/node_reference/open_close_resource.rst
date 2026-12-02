@@ -8,7 +8,7 @@ Open/Close Resource
 Functions
 ---------
 
-You can use the Open/Close Resource node to enable or disable services as required.
+You can use the Open/Close Resource node to enable or disable cloud services as required.
 
 Parameters
 ----------

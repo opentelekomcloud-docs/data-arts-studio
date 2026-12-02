@@ -34,7 +34,7 @@ Creating and Publishing a Dimension
    Set the basic settings and physicalization settings as described below.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242788.png
+   .. figure:: /_static/images/en-us_image_0000002555718028.png
       :alt: **Figure 1** Dimension parameters
 
       **Figure 1** Dimension parameters
@@ -50,7 +50,7 @@ Creating and Publishing a Dimension
       +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | \*Dimension English Name          | It can contain only letters, digits, and underscores (_), and must start with **dim\_**.                                                                                                                             |
       |                                   |                                                                                                                                                                                                                      |
-      |                                   | The system can automatically generate the English dimension name through translation based on a configured naming dictionary.                                                                                        |
+      |                                   | The system can automatically generate English dimension names based on the configured :ref:`Naming Dictionary <dataartsstudio_01_0648>` using the translation function.                                              |
       +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | \*Type                            | -  **Basic**: a dimension that does not have a hierarchical structure.                                                                                                                                               |
       |                                   | -  **Lookup Table**: a dimension created based on a lookup table. The field information and data of the dimension are the same as those of the lookup table, indicating that the content is an enumerable dimension. |
@@ -128,7 +128,7 @@ Creating and Publishing a Dimension
    Add dimension fields in the **Attribute Settings** area. You can click **Add** to add multiple dimension fields.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269122157.png
+   .. figure:: /_static/images/en-us_image_0000002586397619.png
       :alt: **Figure 2** Field configuration
 
       **Figure 2** Field configuration
@@ -147,6 +147,8 @@ Creating and Publishing a Dimension
       | Data Standard                     | Click |image1| to select a data standard to be associated with the field. If **Create Data Quality Jobs** is selected for **Model Design Process** on the **Function Settings** tab page in Configuration Center and a field is associated with a data standard, a quality job is automatically generated after a dimension is published. A quality rule is generated for each field associated with the data standard. The quality of the field is monitored based on the data standard. You can access the **Quality Job** page of DataArts Quality to view the job details. |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
       |                                   | If no data standard is available, create one. See :ref:`Creating Data Standards <dataartsstudio_01_0605>` for details.                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+      |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+      |                                   | A maximum of 1,000 data standards can be automatically associated at a time.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Security Level                    | You can click |image2| to add a security level for the logical entity attribute.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
       |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
@@ -175,10 +177,12 @@ Creating and Publishing a Dimension
       | Operation                         | Related operations                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
+   Click **Import from Existing Table** above the field list. The **Import Field** dialog box is displayed. Set **Data Warehouse Layer**, **Model**, and **Table Name** to import fields of an existing table as new fields.
+
    On the **Mapping Settings** tab page, click **Create** to create a mapping between dimensions and physical tables. Set the parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202221.png
+   .. figure:: /_static/images/en-us_image_0000002586557579.png
       :alt: **Figure 3** Mapping settings
 
       **Figure 3** Mapping settings
@@ -201,7 +205,7 @@ Creating and Publishing a Dimension
       |                                   |                                                                                                                                                                                                                                                                                                         |
       |                                   | .. _dataartsstudio_01_0609__en-us_topic_0189921409_fig208201148164919:                                                                                                                                                                                                                                  |
       |                                   |                                                                                                                                                                                                                                                                                                         |
-      |                                   | .. figure:: /_static/images/en-us_image_0000002269200645.png                                                                                                                                                                                                                                            |
+      |                                   | .. figure:: /_static/images/en-us_image_0000002586557331.png                                                                                                                                                                                                                                            |
       |                                   |    :alt: **Figure 4** Join Condition dialog box                                                                                                                                                                                                                                                         |
       |                                   |                                                                                                                                                                                                                                                                                                         |
       |                                   |    **Figure 4** Join Condition dialog box                                                                                                                                                                                                                                                               |
@@ -236,7 +240,7 @@ Creating and Publishing a Dimension
    In the dimension table list, you can view the synchronization status of the dimension table in the **Sync Status** column.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242760.png
+   .. figure:: /_static/images/en-us_image_0000002586397623.png
       :alt: **Figure 5** Sync Status of the dimension table
 
       **Figure 5** Sync Status of the dimension table
@@ -293,7 +297,7 @@ You can also perform the following steps to publish multiple dimensions:
    **DataArts Quality Job Scheduling Time** refers to the scheduling time for automatic quality job creation after the dimension is published.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202249.png
+   .. figure:: /_static/images/en-us_image_0000002555877654.png
       :alt: **Figure 6** Publishing multiple dimensions
 
       **Figure 6** Publishing multiple dimensions
@@ -370,22 +374,24 @@ By reversing databases, you can import one or more created database tables from 
       |                                   |       If you select **Description**, field comments of a table must be unique.                                                                                                                                                                                                                                       |
       +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | \*Data Table                      | You can select **All** or **Partial**.                                                                                                                                                                                                                                                                               |
+      |                                   |                                                                                                                                                                                                                                                                                                                      |
+      |                                   | If you select **Partial**, you can enter multiple table names and separate them with semicolons (;) to filter tables. The name can contain a maximum of 2,000 characters. A maximum of 20 records can be returned at a time.                                                                                         |
       +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 #. You can view the result on the **Last Reverse** tab page. If the reverse operation is successful, click **Close**. If the reverse operation fails, you can view the failure cause. After the fault is rectified, select the table again and click **Reverse** to retry.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269122141.png
+   .. figure:: /_static/images/en-us_image_0000002555877646.png
       :alt: **Figure 7** Last Reverse tab page
 
       **Figure 7** Last Reverse tab page
 
-.. |image1| image:: /_static/images/en-us_image_0000002234242816.png
-.. |image2| image:: /_static/images/en-us_image_0000002234082908.png
-.. |image3| image:: /_static/images/en-us_image_0000002234241184.png
-.. |image4| image:: /_static/images/en-us_image_0000002234081388.png
-.. |image5| image:: /_static/images/en-us_image_0000002269200653.png
-.. |image6| image:: /_static/images/en-us_image_0000002234241268.png
-.. |image7| image:: /_static/images/en-us_image_0000002269200757.png
-.. |image8| image:: /_static/images/en-us_image_0000002234241328.png
-.. |image9| image:: /_static/images/en-us_image_0000002269122193.png
+.. |image1| image:: /_static/images/en-us_image_0000002555877656.png
+.. |image2| image:: /_static/images/en-us_image_0000002555718020.png
+.. |image3| image:: /_static/images/en-us_image_0000002555717752.png
+.. |image4| image:: /_static/images/en-us_image_0000002586557333.png
+.. |image5| image:: /_static/images/en-us_image_0000002586397379.png
+.. |image6| image:: /_static/images/en-us_image_0000002555877412.png
+.. |image7| image:: /_static/images/en-us_image_0000002586397401.png
+.. |image8| image:: /_static/images/en-us_image_0000002555877424.png
+.. |image9| image:: /_static/images/en-us_image_0000002555718030.png

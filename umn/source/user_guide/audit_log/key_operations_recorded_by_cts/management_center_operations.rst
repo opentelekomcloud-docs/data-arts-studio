@@ -25,4 +25,7 @@ CTS provides records of operations on cloud service resources. With CTS, you can
    Deleting workspace users     User          deleteWorkspaceUser
    Downloading files            Config        downloadFile
    Creating import/export tasks Config        createObsImportOrExportTask
+   Querying the workspace list  workspace     listWorkspace
+   Querying agencies            agency        inquireAgencies
+   Querying the instance list   userOrder     getUserOrderInfo
    ============================ ============= ===========================

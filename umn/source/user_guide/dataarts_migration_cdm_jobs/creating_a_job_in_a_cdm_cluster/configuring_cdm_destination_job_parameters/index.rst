@@ -20,6 +20,8 @@ Configuring CDM Destination Job Parameters
 -  :ref:`To MRS Hudi <dataartsstudio_01_0186>`
 -  :ref:`To MRS ClickHouse <dataartsstudio_01_0287>`
 -  :ref:`To MongoDB <dataartsstudio_01_0332>`
+-  :ref:`To Doris <dataartsstudio_01_0999>`
+-  :ref:`To GaussDB <dataartsstudio_01_1646>`
 
 .. toctree::
    :maxdepth: 1
@@ -40,3 +42,5 @@ Configuring CDM Destination Job Parameters
    to_mrs_hudi
    to_mrs_clickhouse
    to_mongodb
+   to_doris
+   to_gaussdb

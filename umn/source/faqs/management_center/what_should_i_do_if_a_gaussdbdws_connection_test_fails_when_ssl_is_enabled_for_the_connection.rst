@@ -16,7 +16,7 @@ Solution
 On the DWS console, click the corresponding cluster, choose **Security Settings**, and disable **Rights Separation**.
 
 
-.. figure:: /_static/images/en-us_image_0000002234236240.png
+.. figure:: /_static/images/en-us_image_0000002586552307.png
    :alt: **Figure 1** Disabling Rights Separation for the DWS cluster
 
    **Figure 1** Disabling Rights Separation for the DWS cluster

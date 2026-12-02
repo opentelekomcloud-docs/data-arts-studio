@@ -150,11 +150,13 @@ Procedure
 
    -  Owner
 
-      Click **Basic Info** to set the script owner and description.
+      Click **Basic Info** to set the script owner.
 
-   -  The script cannot be larger than 16 MB.
+   -  The script cannot be larger than 1 MB.
 
-   -  Allows you to go to the release page from the script development page in enterprise mode. Place the cursor over |image1| and click **Release**.
+   -  Do not enter sensitive information, such as the AK, SK, password, and authorization information.
+
+   -  Allows you to go to the release page from the script development page in enterprise mode. You can switch to the task release page by clicking **Release**.
 
 #. In the lower part of the editor, click **Execute**. After executing the shell statement, view the execution history and result of the script in the lower part of the editor.
 
@@ -191,5 +193,3 @@ Procedure
       If you open an unsaved script, you can restore its content from the local cache.
 
       After the script is saved, a version is automatically generated and displayed in **Versions**. The version can be rolled back. If you save a script multiple times within a minute, only one version is recorded. If the intermediate data is important, you can click **Save new version** to save and add a version.
-
-.. |image1| image:: /_static/images/en-us_image_0000002269116013.png

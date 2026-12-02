@@ -36,7 +36,7 @@ Notes and Constraints
       duration: 60491ms //Total duration
       url_duration: 0ms //URL matching duration
       auth_duration: 70ms //Authentication duration
-      befor_sql_duration: 402ms //Preprocessing duration before SQL execution
+      before_sql_duration: 402ms //Preprocessing duration before SQL execution
       sql_duration: 60001ms //SQL execution duration
       after_sql_duration:18ms //Postprocessing duration after SQL execution
 
@@ -53,14 +53,14 @@ Obtaining API Information
 
 #. Obtain the URL, request method, and input parameters of the API to be called.
 
-   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters of the API.
+   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters.
 
-   -  URL for calling the API: The exclusive edition supports both private and public IP addresses. To use the public IP address, you need to bind an EIP to the cluster during cluster creation. If you want to call an API in DataArts DataService Exclusive locally, you need to use a public IP address to ensure network connectivity.
+   -  URL for calling the API: The exclusive edition supports both private and public IP addresses. To use the public IP address, you need to bind an EIP to the cluster during cluster creation. If you want to call an API in DataArts DataService Exclusive locally, you need to use a public IP address to ensure network connectivity
 
    -  Input parameters: In this example, an API with Query and Path input parameters is created to describe how to enter various input parameters during an API call.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269198589.png
+      .. figure:: /_static/images/en-us_image_0000002586396315.png
          :alt: **Figure 1** Recording the URL, request method, and input parameters
 
          **Figure 1** Recording the URL, request method, and input parameters
@@ -118,7 +118,7 @@ Calling an API
 #. View the returned result. If **"errCode":"DLM.0"** is returned, the API is successfully called. If the API call fails, rectify the fault based on the error message.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269118509.png
+   .. figure:: /_static/images/en-us_image_0000002586556271.png
       :alt: **Figure 2** Using a browser to call an API
 
       **Figure 2** Using a browser to call an API

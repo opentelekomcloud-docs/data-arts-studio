@@ -50,7 +50,7 @@ This section uses the #{DateUtil.now()} expression as an example.
 
 #. Use the shell node.
 
-   -  Prerequisites: An ECS is available.
+   -  Prerequisites: You have an ECS.
 
    -  Method: Create a host connection, print the EL expression using echo, and click **Test**. Then view the log. The value of the EL expression is printed in the log.
 
@@ -66,9 +66,9 @@ This section uses the #{DateUtil.now()} expression as an example.
 
    |image6|
 
-.. |image1| image:: /_static/images/en-us_image_0000002234085024.png
-.. |image2| image:: /_static/images/en-us_image_0000002269204289.png
-.. |image3| image:: /_static/images/en-us_image_0000002234244824.png
-.. |image4| image:: /_static/images/en-us_image_0000002269204293.png
-.. |image5| image:: /_static/images/en-us_image_0000002269204277.png
-.. |image6| image:: /_static/images/en-us_image_0000002234085036.png
+.. |image1| image:: /_static/images/en-us_image_0000002586398131.png
+.. |image2| image:: /_static/images/en-us_image_0000002555878158.png
+.. |image3| image:: /_static/images/en-us_image_0000002555718528.png
+.. |image4| image:: /_static/images/en-us_image_0000002555718532.png
+.. |image5| image:: /_static/images/en-us_image_0000002555878156.png
+.. |image6| image:: /_static/images/en-us_image_0000002555878164.png

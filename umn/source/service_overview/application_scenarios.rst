@@ -25,7 +25,7 @@ You can use the one-stop data lake operations and governance platform for data c
    GUI-based orchestration and out-of-the-box availability
 
 
-.. figure:: /_static/images/en-us_image_0000002269108161.png
+.. figure:: /_static/images/en-us_image_0000002586391711.png
    :alt: **Figure 1** One-stop data operations platform
 
    **Figure 1** One-stop data operations platform
@@ -39,11 +39,11 @@ You can use DataArts Studio to migrate offline data to the cloud and integrate t
 
 -  Quick data integration
 
-   On the GUI, you can migrate offline or real-time data to cloud warehouses in just a few steps.
+   On the GUI, you can migrate offline or real-time data to Data Warehouse Service (DWS) in just a few steps.
 
 -  Multiple warehouse services
 
-   You can choose GaussDB (DWS), MRS, or any other warehouses to meet your service needs.
+   You can choose DWS, MRS, or any other warehouses to meet your service needs.
 
 -  Secure, stable, and cost-saving
 
@@ -73,7 +73,7 @@ Incorporating technological expertise in industry models and algorithms, DataArt
    Quick utilization of industry-specific subject libraries, algorithm libraries, and metric libraries
 
 
-.. figure:: /_static/images/en-us_image_0000002234068980.png
+.. figure:: /_static/images/en-us_image_0000002586391727.png
    :alt: **Figure 2** Data governance platform
 
    **Figure 2** Data governance platform

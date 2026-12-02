@@ -16,9 +16,8 @@ Requests can also be withdrawn on the **Review Center** page.
 
 .. note::
 
-   An admin, developer, or operator can be a reviewer. A viewer cannot be a reviewer.
-
-   Regardless of whether they are added as reviewers, users with the admin role of the workspace have the reviewer permissions by default.
+   -  Only workspace administrators and developers can be added as reviewers. O&M personnel and visitors cannot be added as reviewers.
+   -  By default, the workspace administrator does not have the review permission. If you want to have the review permission, you can add yourself as a reviewer.
 
 Managing a Reviewer
 -------------------
@@ -33,7 +32,7 @@ You can create and delete reviewers. The following procedure describes how to cr
 4. Choose **Operation Management** > **Review Center** from the left navigation pane. On the page displayed, choose **Reviewer Management** and click **Add**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269118965.png
+   .. figure:: /_static/images/en-us_image_0000002555717774.png
       :alt: **Figure 1** Adding reviewers
 
       **Figure 1** Adding reviewers
@@ -53,8 +52,12 @@ Reviewing API Applications
 
 4. Locate a task and click **Review** in the **Operation** column, or click an API name to access the API details page to review the API application. You can also select multiple tasks and click **Batch Review** above the task list to review them. APIs take effect immediately upon approval.
 
+   .. note::
 
-   .. figure:: /_static/images/en-us_image_0000002234244412.png
+      The list of to-be-reviewed applications displays only the applications that you are the reviewer. You cannot view the to-be-reviewed applications of other reviewers.
+
+
+   .. figure:: /_static/images/en-us_image_0000002586557871.png
       :alt: **Figure 2** Review
 
       **Figure 2** Review
@@ -67,5 +70,13 @@ DataArts DataService provides the function of canceling applications to be revie
 #. On the DataArts Studio console, locate a workspace and click **DataArts DataService**.
 
 2. In the left navigation pane, choose an edition, for example, **Exclusive Edition**. The **Overview** page is displayed.
+
 3. Choose **Operations Management** > **Review Center** in the left navigation pane and click the **Applications** tab.
+
+
+   .. figure:: /_static/images/en-us_image_0000002586397917.png
+      :alt: **Figure 3** Cancel button
+
+      **Figure 3** Cancel button
+
 4. Locate the row that contains the API to be canceled, and click **Cancel** in the **Operation** column.

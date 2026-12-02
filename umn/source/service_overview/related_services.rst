@@ -18,7 +18,7 @@ DataArts Studio uses Cloud Trace Service (CTS) to audit users' non-query operati
 ECS
 ---
 
-CDM and DataArts DataService clusters of DataArts Studio consist of Elastic Cloud Servers (ECSs). In addition, DataArts Studio can use host connections to connect to ECSs and run Shell or Python scripts.
+CDM and DataArts DataService clusters of DataArts Studio consist of ECS. In addition, DataArts Studio can use host connections to connect to ECSs and run Shell or Python scripts.
 
 VPC
 ---
@@ -50,10 +50,10 @@ MRS
 
 MapReduce Service (MRS) can be used as the data lake for DataArts Studio and enables data integration, development, and governance.
 
-GaussDB(DWS)
-------------
+DWS
+---
 
-GaussDB(DWS) can be used as the data lake for DataArts Studio and enables data integration, development, governance, and provisioning.
+Data Warehouse Service (DWS) can be used as the data lake for DataArts Studio and enables data integration, development, governance, and provisioning.
 
 RDS
 ---

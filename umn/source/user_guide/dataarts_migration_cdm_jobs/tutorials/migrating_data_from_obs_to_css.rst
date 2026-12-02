@@ -56,7 +56,7 @@ Creating an OBS Link
 #. Click **Job Management** in the **Operation** column of the CDM cluster. On the displayed page, click the **Links** tab and then **Create Link**. The **Select Connector** page is displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235252.png
+   .. figure:: /_static/images/en-us_image_0000002586554817.png
       :alt: **Figure 1** Selecting a connector type
 
       **Figure 1** Selecting a connector type
@@ -77,7 +77,7 @@ Creating an OBS Link
 
          .. _dataartsstudio_01_0088__en-us_topic_0123434187_en-us_topic_0108275445_en-us_topic_0000001129241845_en-us_topic_0183643042_fig1552229194615:
 
-         .. figure:: /_static/images/en-us_image_0000002269194761.png
+         .. figure:: /_static/images/en-us_image_0000002586394921.png
             :alt: **Figure 2** Clicking Create Access Key
 
             **Figure 2** Clicking Create Access Key
@@ -99,7 +99,7 @@ Creating a Migration Job
 #. Choose **Table/File Migration** > **Create Job** to create a job for exporting data from OBS to Cloud Search Service.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269118185.png
+   .. figure:: /_static/images/en-us_image_0000002555877004.png
       :alt: **Figure 3** Creating a job for migrating data from OBS to Cloud Search Service
 
       **Figure 3** Creating a job for migrating data from OBS to Cloud Search Service
@@ -128,7 +128,7 @@ Creating a Migration Job
 
    .. _dataartsstudio_01_0088__en-us_topic_0123434187_en-us_topic_0108275437_fig68696231445:
 
-   .. figure:: /_static/images/en-us_image_0000002269198277.png
+   .. figure:: /_static/images/en-us_image_0000002555717378.png
       :alt: **Figure 4** Field mapping of Cloud Search Service
 
       **Figure 4** Field mapping of Cloud Search Service
@@ -144,7 +144,7 @@ Creating a Migration Job
    -  **Write Dirty Data**: Specify this parameter if data that fails to be processed or filtered out during job execution needs to be written to OBS for future viewing. Before writing dirty data, create an OBS link on the CDM console. Retain the default value **No** so that dirty data is not recorded.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269114701.png
+   .. figure:: /_static/images/en-us_image_0000002586554865.png
       :alt: **Figure 5** Configuring the task
 
       **Figure 5** Configuring the task

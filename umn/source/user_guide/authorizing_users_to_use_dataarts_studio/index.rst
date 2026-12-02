@@ -5,7 +5,7 @@
 Authorizing Users to Use DataArts Studio
 ========================================
 
--  :ref:`Creating an IAM User and Assigning DataArts Studio Permissions <dataartsstudio_01_0004>`
+-  :ref:`Creating an IAM User and Assigning DataArts Studio Permissions <dataartsstudio_01_7588>`
 -  :ref:`(Optional) Defining a Workspace Role <dataartsstudio_01_0107>`
 -  :ref:`Adding Workspace Members and Assigning Roles <dataartsstudio_01_0117>`
 

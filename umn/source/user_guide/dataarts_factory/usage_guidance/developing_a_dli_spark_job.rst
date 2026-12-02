@@ -40,7 +40,7 @@ The Spark job code used in this example comes from the maven repository that can
    In the navigation tree on the left, choose **Configuration** > **Manage Resource**. Click **Create Resource** and create resource **spark-example** on DataArts Factory and associate it with the JAR package obtained in :ref:`1 <dataartsstudio_01_0521__en-us_topic_0127305014_li202617185718>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235780.png
+   .. figure:: /_static/images/en-us_image_0000002586554901.png
       :alt: **Figure 1** Creating a resource
 
       **Figure 1** Creating a resource
@@ -50,10 +50,10 @@ Submitting a Spark Job
 
 You need to create a job on DataArts Factory and submit the Spark job using the DLI Spark node of the job.
 
-#. Create a job named **job_DLI_Spark** for the DataArts Factory module.
+#. In the navigation pane on the left, choose **Data Development** > **Develop Job**. In the displayed job list, locate the target directory, right-click it, and select **Create Job**. In the dialog box that appears, set **Job Name** to **job_DLI_Spark** and set other parameters as needed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235784.png
+   .. figure:: /_static/images/en-us_image_0000002555715352.png
       :alt: **Figure 2** Creating a job
 
       **Figure 2** Creating a job
@@ -61,7 +61,7 @@ You need to create a job on DataArts Factory and submit the Spark job using the 
 #. Go to the job development page, drag the DLI Spark node to the canvas, and click the node to configure node properties.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269115141.png
+   .. figure:: /_static/images/en-us_image_0000002555715348.png
       :alt: **Figure 3** Configuring node properties
 
       **Figure 3** Configuring node properties
@@ -76,11 +76,11 @@ You need to create a job on DataArts Factory and submit the Spark job using the 
 #. After the job orchestration is complete, click |image1| to test the job.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269115137.png
+   .. figure:: /_static/images/en-us_image_0000002586554891.png
       :alt: **Figure 4** Job logs (for reference only)
 
       **Figure 4** Job logs (for reference only)
 
 #. If no error is recorded in logs, save and submit the job.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269195221.png
+.. |image1| image:: /_static/images/en-us_image_0000002555715346.png

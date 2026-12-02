@@ -38,7 +38,7 @@ If the destination link of a job is a :ref:`Hive link <dataartsstudio_01_0026>`,
    | Source side null value conversion value              | Value to which the source null value is converted                                                                                                                                                                                                                                                                    | TO_NULL                                                                         |
    |                                                      |                                                                                                                                                                                                                                                                                                                      |                                                                                 |
    |                                                      | -  TO_NULL                                                                                                                                                                                                                                                                                                           |                                                                                 |
-   |                                                      | -  TO_EMPTY_STRRING                                                                                                                                                                                                                                                                                                  |                                                                                 |
+   |                                                      | -  TO_EMPTY_STRING                                                                                                                                                                                                                                                                                                   |                                                                                 |
    |                                                      | -  TO_NULL_STRING                                                                                                                                                                                                                                                                                                    |                                                                                 |
    +------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------+
    | Clear Data Before Import                             | Whether the data in the destination table is cleared before data import. The options are as follows:                                                                                                                                                                                                                 | Yes                                                                             |
@@ -69,7 +69,7 @@ If the destination link of a job is a :ref:`Hive link <dataartsstudio_01_0026>`,
    |                                                      |                                                                                                                                                                                                                                                                                                                      |                                                                                 |
    |                                                      | TEXTFILE data is stored in plaintext. If data contains special characters, data may be written incorrectly. Exercise caution when using this format. The ORC format is recommended.                                                                                                                                  |                                                                                 |
    +------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------+
-   | ClearDataMode                                        | This parameter is available when **Clear Data Before Import** is set to **Yes**.                                                                                                                                                                                                                                     | TRUCATE                                                                         |
+   | ClearDataMode                                        | This parameter is available when **Clear Data Before Import** is set to **Yes**.                                                                                                                                                                                                                                     | TRUNCATE                                                                        |
    |                                                      |                                                                                                                                                                                                                                                                                                                      |                                                                                 |
    |                                                      | It specifies the mode for clearing data in the Hive table.                                                                                                                                                                                                                                                           |                                                                                 |
    |                                                      |                                                                                                                                                                                                                                                                                                                      |                                                                                 |
@@ -82,11 +82,11 @@ If the destination link of a job is a :ref:`Hive link <dataartsstudio_01_0026>`,
    +------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------+
    | Partitions info                                      | This parameter is available when **Clear Data Before Import** is set to **Yes**. If the destination is a partitioned table, you must specify partitions.                                                                                                                                                             | Single partition: **year=2020,location=sun**                                    |
    |                                                      |                                                                                                                                                                                                                                                                                                                      |                                                                                 |
-   |                                                      | -  If you select the **TRUCATE** mode, only the data files in the partitions are deleted.                                                                                                                                                                                                                            | Multiple partitions: **['year=2020,location=sun', 'year=2021,location=earth']** |
-   |                                                      | -  If you select the **LOAD_OVERWRITE** mode, data is written to a specified partition and overwrites the existing data.                                                                                                                                                                                             |                                                                                 |
-   |                                                      |                                                                                                                                                                                                                                                                                                                      | Partitions of the previous day:                                                 |
+   |                                                      | -  If you select the **TRUNCATE** mode, only the data files in the partitions are deleted.                                                                                                                                                                                                                           | Multiple partitions: **['year=2020,location=sun', 'year=2021,location=earth']** |
    |                                                      |                                                                                                                                                                                                                                                                                                                      |                                                                                 |
-   |                                                      |                                                                                                                                                                                                                                                                                                                      | day='${dateformat(yyyy-MM-dd HH:mm:ss, -1, DAY)}',                              |
+   |                                                      | -  If you select the **LOAD_OVERWRITE** mode, data is written to a specified partition and overwrites the existing data.                                                                                                                                                                                             | Partitions of the previous day:                                                 |
+   |                                                      |                                                                                                                                                                                                                                                                                                                      |                                                                                 |
+   |                                                      |    If you select the **LOAD_OVERWRITE** mode, data can be written to only one partition. For details, see :ref:`how to write data in a dynamic partition to a static partition <dataartsstudio_01_0066__en-us_topic_0108275481_li15216557125519>`.                                                                   | day='${dateformat(yyyy-MM-dd HH:mm:ss, -1, DAY)}',                              |
    +------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------+
    | Executing Analyze Statements                         | After all data is written, the ANALYZE TABLE statement is asynchronously executed to accelerate query of data from Hive tables.                                                                                                                                                                                      | Yes                                                                             |
    |                                                      |                                                                                                                                                                                                                                                                                                                      |                                                                                 |
@@ -112,6 +112,61 @@ If the destination link of a job is a :ref:`Hive link <dataartsstudio_01_0026>`,
 
 .. note::
 
+   -  .. _dataartsstudio_01_0066__en-us_topic_0108275481_li15216557125519:
+
+      How data is written to a dynamic partition and a static partition using Hive LoadOverwrite:
+
+      CDM Hive LoadOverwrite depends on the native Hive syntax 'LOAD DATA [LOCAL] INPATH 'filepath' [OVERWRITE] INTO TABLE tablename [PARTITION (partcol1=val1, partcol2=val2 ...)]'. For details about Hive syntax, see the `official Hive website <https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DML>`__.
+
+      During data writing, temporary data files are generated. After data is written, the LOAD DATA OVERWRITE SQL statement is executed to write the temporary data files to the destination table.
+
+      Example:
+
+      #. The source table is a MySQL table with **dt** as the partition date. The table creation statement is as follows:
+
+         .. code-block::
+
+            CREATE TABLE `demo`
+            (
+              `id` varchar(10) DEFAULT NULL,
+              `dt` date DEFAULT NULL
+            )
+            ENGINE=InnoDB DEFAULT CHARSET=utf8
+
+      #. The destination table is a Hive partitioned table with **dt** as the partition date. The table creation statement is as follows:
+
+         .. code-block::
+
+            CREATE TABLE `demo`
+            (
+            `id` varchar(10)
+            )
+            PARTITIONED BY (`dt` date)
+
+      #. Write data.
+
+         To write data to a single partition, that is, a static partition, you can configure the partition information.
+
+
+         .. figure:: /_static/images/en-us_image_0000002586395841.png
+            :alt: **Figure 1** Configuring partition information
+
+            **Figure 1** Configuring partition information
+
+         To write data from multiple partitions at the source to multiple destination partitions (dynamic partitioning), you do not need to configure partition information. Instead, you can select the partition fields to be migrated in field mapping to write data from the partition fields at the source to the corresponding partitions at the destination.
+
+
+         .. figure:: /_static/images/en-us_image_0000002586555797.png
+            :alt: **Figure 2** Configuring partition information
+
+            **Figure 2** Configuring partition information
+
+
+         .. figure:: /_static/images/en-us_image_0000002586555795.png
+            :alt: **Figure 3** Selecting the partition fields to be migrated
+
+            **Figure 3** Selecting the partition fields to be migrated
+
    -  If the source Hive contains both the array and map types of data, the destination table format can only be the ORC or parquet complex type. If the destination table format is RC or TEXT, the source data will be processed and can be successfully written.
 
    -  As the map type is an unordered data structure, the data type may change after a migration.
@@ -128,7 +183,7 @@ If the destination link of a job is a :ref:`Hive link <dataartsstudio_01_0026>`,
          float_value float,
          double_value double,
          decimal_value decimal(9, 7),
-         timestmamp_value timestamp,
+         timestamp_value timestamp,
          date_value date,
          varchar_value varchar(100),
          string_value string,

@@ -54,7 +54,7 @@ Restoring Assets
       -  Before restoring assets, you can modify the **backup.json** file in the backup path. You can change the connection name (connectionName), database name (database), and cluster name (clusterName).
 
 
-   .. figure:: /_static/images/en-us_image_0000002269199621.png
+   .. figure:: /_static/images/en-us_image_0000002586397393.png
       :alt: **Figure 1** Restoring assets
 
       **Figure 1** Restoring assets

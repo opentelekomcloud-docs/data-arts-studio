@@ -20,7 +20,7 @@ Prerequisites
 
 -  You have subscribed to Cloud Search Service and obtained the IP address and port number of the Cloud Search Service cluster.
 -  You have obtained the IP address, name, username, and password of the Oracle database.
--  If the Oracle database is deployed on an on-premises data center or a third-party cloud, ensure that an IP address that can be accessed from the public network has been configured for the Oracle database, or the VPN or Direct Connect between the on-premises data center and has been established.
+-  If the Oracle database is deployed on an on-premises data center or a third-party cloud, ensure that an IP address that can be accessed from the public network has been configured for the Oracle database, or the VPN or Direct Connect between the on-premises data center and cloud has been established.
 -  You have uploaded the Oracle database driver on the **Job Management** > **Links** > **Driver Management** page.
 
 .. _dataartsstudio_01_0091__en-us_topic_0108275437_section2178135115010:
@@ -79,7 +79,7 @@ Creating a Migration Job
 #. Choose **Table/File Migration** > **Create Job** to create a job for exporting data from the Oracle database to Cloud Search Service.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269114889.png
+   .. figure:: /_static/images/en-us_image_0000002555874950.png
       :alt: **Figure 1** Creating a job for migrating data from Oracle to Cloud Search Service
 
       **Figure 1** Creating a job for migrating data from Oracle to Cloud Search Service
@@ -107,7 +107,7 @@ Creating a Migration Job
 
    .. _dataartsstudio_01_0091__en-us_topic_0108275437_fig68696231445:
 
-   .. figure:: /_static/images/en-us_image_0000002269114877.png
+   .. figure:: /_static/images/en-us_image_0000002586554863.png
       :alt: **Figure 2** Field mapping of Cloud Search Service
 
       **Figure 2** Field mapping of Cloud Search Service
@@ -123,7 +123,7 @@ Creating a Migration Job
    -  **Write Dirty Data**: Specify this parameter if data that fails to be processed or filtered out during job execution needs to be written to OBS for future viewing. Before writing dirty data, create an OBS link on the CDM console. Retain the default value **No** so that dirty data is not recorded.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269114701.png
+   .. figure:: /_static/images/en-us_image_0000002586554865.png
       :alt: **Figure 3** Configuring the task
 
       **Figure 3** Configuring the task

@@ -35,7 +35,7 @@ Notes and Constraints
       duration: 60491ms //Total duration
       url_duration: 0ms //URL matching duration
       auth_duration: 70ms //Authentication duration
-      befor_sql_duration: 402ms //Preprocessing duration before SQL execution
+      before_sql_duration: 402ms //Preprocessing duration before SQL execution
       sql_duration: 60001ms //SQL execution duration
       after_sql_duration:18ms //Postprocessing duration after SQL execution
 
@@ -57,7 +57,7 @@ Obtaining App and API Information
    In the navigation pane on the left, choose **Apps**. Locate the app to which the API has been authorized, click the app name to access its details page, and record the AppKey and AppSecret.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269197741.png
+   .. figure:: /_static/images/en-us_image_0000002555717314.png
       :alt: **Figure 1** Recording the AppKey and AppSecret
 
       **Figure 1** Recording the AppKey and AppSecret
@@ -66,14 +66,14 @@ Obtaining App and API Information
 
    Obtain the URL, request method, and input parameters of the API to be called.
 
-   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters of the API.
+   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters.
 
-   -  URL for calling the API: The exclusive edition supports both private and public IP addresses. To use the public IP address, you need to bind an EIP to the cluster during cluster creation. If you want to call an API in DataArts DataService Exclusive locally, you need to use a public IP address to ensure network connectivity.
+   -  URL for calling the API: The exclusive edition supports both private and public IP addresses. To use the public IP address, you need to bind an EIP to the cluster during cluster creation. If you want to call an API in DataArts DataService Exclusive locally, you need to use a public IP address to ensure network connectivity
 
    -  Input parameters: In this example, an API with various input parameter locations is created to describe how to enter various input parameters during an API call. Static is a static parameter that does not change with the value transferred by the API caller. Therefore, you do not need to set Static when calling an API.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234238292.png
+      .. figure:: /_static/images/en-us_image_0000002586396909.png
          :alt: **Figure 2** Recording the URL, request method, and input parameters
 
          **Figure 2** Recording the URL, request method, and input parameters
@@ -88,7 +88,7 @@ Obtaining the SDK Package
    On the DataArts DataService console, choose **SDKs** in the navigation pane. On the displayed page, download the Java SDK.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234238300.png
+   .. figure:: /_static/images/en-us_image_0000002586556871.png
       :alt: **Figure 3** Downloading the SDK
 
       **Figure 3** Downloading the SDK
@@ -143,7 +143,7 @@ Calling an API Using an SDK
 #. After the SDK is successfully imported, open the **main.java** file, and modify the content shown in the red box in the following figure.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234238288.png
+   .. figure:: /_static/images/en-us_image_0000002586556865.png
       :alt: **Figure 4** Modifying the main.java file
 
       **Figure 4** Modifying the main.java file
@@ -208,9 +208,15 @@ Calling an API Using an SDK
    On Eclipse, choose **Run** > **Run Configurations**. In the displayed dialog box, select **Environment** and add variables **SDK_AK** and **SDK_SK**, whose values correspond to the AppKey and AppSecret obtained in :ref:`4 <dataartsstudio_01_0355__li29496402366>`, respectively. Then click **Apply** and **Run** to run the program.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269197737.png
+   .. figure:: /_static/images/en-us_image_0000002555876938.png
       :alt: **Figure 5** Configuring the AppKey and AppSecret
 
       **Figure 5** Configuring the AppKey and AppSecret
 
 #. After running the program, view the API calling result. **"errCode":"DLM.0"** in the 200 message indicates that the API call is successful. If the API call fails, rectify the fault based on the error message.
+
+
+   .. figure:: /_static/images/en-us_image_0000002586396915.png
+      :alt: **Figure 6** Running the program
+
+      **Figure 6** Running the program

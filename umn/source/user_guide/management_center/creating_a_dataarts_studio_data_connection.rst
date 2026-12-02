@@ -38,16 +38,16 @@ Prerequisites
    -  If the data lake is a cloud service (such as DWS and MRS), the following requirements must be met for network interconnection:
 
       -  If the CDM cluster and the cloud service are in different regions, a public network or a dedicated connection is required for enabling communication between the CDM cluster and the cloud service.
-      -  If the CDM cluster and the cloud service are in the same region, VPC, subnet, and security group, they can communicate with each other by default. If they are in the same VPC but in different subnets or security groups, you must configure routing rules and security group rules. For details about how to configure routing rules, see "Adding Routes to a Route Table" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*. For details about how to configure security group rules, see "Security Group" > "Adding a Security Group Rule" in Virtual Private Cloud (VPC) x.x.x User Guide in Virtual Private Cloud (VPC) x.x.x Usage Guide.
+      -  If the CDM cluster and the cloud service are in the same region, VPC, subnet, and security group, they can communicate with each other by default. If they are in the same VPC but in different subnets or security groups, you must configure routing rules and security group rules. For details about how to configure routing rules, see "Adding Routes to a Route Table" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*. For details about how to configure security group rules, see "Security Group" > "Adding a Security Group Rule" in *Virtual Private Cloud (VPC) x.x.x User Guide* in *Virtual Private Cloud (VPC) x.x.x Usage Guide*.
       -  The cloud service instance and the DataArts Studio workspace belong to the same enterprise project. If they do not, you can modify the enterprise project of the workspace.
 
 -  If the enterprise mode is used, pay attention to the following points:
 
    In enterprise mode, the development environment and production environment need to be distinguished. Therefore, you need to prepare two sets of data lake services for the production environment and development environment to isolate the development environment from the production environment.
 
-   -  **If two clusters are used** for clustered data sources, such as MRS, GaussDB(DWS), RDS, MySQL, Oracle, and ECS, you can create data connections in Management Center to distinguish data lake services in the development environment from those in the production environment. The data lake is automatically switched during development and production. Therefore, you need to prepare two sets of data lake services. The versions, specifications, components, regions, VPCs, subnets, and related configurations of the two sets of data lake services must be the same. For details on how to create data connections, see :ref:`Creating a DataArts Studio Data Connection <dataartsstudio_01_1299>`.
+   -  **If two clusters are used** for clustered data sources, such as MRS, RDS, MySQL, Oracle, ECS, and DWS, you can create data connections in Management Center to distinguish data lake services in the development environment from those in the production environment. The data lake is automatically switched during development and production. Therefore, you need to prepare two sets of data lake services. The versions, specifications, components, regions, VPCs, subnets, and related configurations of the two sets of data lake services must be the same. For details on how to create data connections, see :ref:`Creating a DataArts Studio Data Connection <dataartsstudio_01_1299>`.
    -  For serverless services (such as DLI), DataArts Studio configures the mapping between data lake services in the production environment and development environment through environment isolation in the management center. The corresponding data lake is automatically switched during the development and production processes. Therefore, you need to prepare two sets of queues and database resources in the serverless data lake service and distinguish them by name suffix. For details, see :ref:`Configuring Environment Isolation for a DataArts Studio Workspace in Enterprise Mode <dataartsstudio_01_5105>`.
-   -  For GaussDB(DWS), MRS Hive, and MRS Spark, if you **select the same cluster** when creating a data connection, you must configure database mapping on the **Configure Data Source Resource Mapping** page to isolate the development and production environments. For details, see :ref:`DB configuration <dataartsstudio_01_5105__section20609134272018>`.
+   -  For DWS, MRS Hive, and MRS Spark, if you **select the same cluster** when creating a data connection, you must configure database mapping on the **Configure Data Source Resource Mapping** page to isolate the development and production environments. For details, see :ref:`DB configuration <dataartsstudio_01_5105__section20609134272018>`.
    -  Offline processing migration jobs are not supported in enterprise mode.
 
    For example, if your data lake service is an MRS cluster, you need to prepare two MRS clusters with the same version, specifications, components, region, VPC, and subnet. If some configurations of an MRS cluster are modified, you also need to synchronize the modifications to the other MRS cluster.
@@ -62,7 +62,7 @@ Creating a Data Connection
 #. On the displayed **Manage Data Connections** page, click **Create Data Connection**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195981.png
+   .. figure:: /_static/images/en-us_image_0000002586395291.png
       :alt: **Figure 1** Creating a data connection
 
       **Figure 1** Creating a data connection
@@ -71,37 +71,48 @@ Creating a Data Connection
 
    .. note::
 
-      -  **If two clusters are used** for clustered data sources, such as MRS, GaussDB(DWS), RDS, MySQL, Oracle, and ECS, you can create data connections in Management Center to distinguish data lake services in the development environment from those in the production environment. The data lake is automatically switched during development and production. Therefore, you need to prepare two sets of data lake services. The versions, specifications, components, regions, VPCs, subnets, and related configurations of the two sets of data lake services must be the same. For details on how to create data connections, see :ref:`Creating a DataArts Studio Data Connection <dataartsstudio_01_1299>`.
+      -  **If two clusters are used** for clustered data sources, such as MRS, RDS, MySQL, Oracle, ECS, and DWS, you can create data connections in Management Center to distinguish data lake services in the development environment from those in the production environment. The data lake is automatically switched during development and production. Therefore, you need to prepare two sets of data lake services. The versions, specifications, components, regions, VPCs, subnets, and related configurations of the two sets of data lake services must be the same. For details on how to create data connections, see :ref:`Creating a DataArts Studio Data Connection <dataartsstudio_01_1299>`.
       -  For serverless services (such as DLI), DataArts Studio configures the mapping between data lake services in the production environment and development environment through environment isolation in the management center. The corresponding data lake is automatically switched during the development and production processes. Therefore, you need to prepare two sets of queues and database resources in the serverless data lake service and distinguish them by name suffix. For details, see :ref:`Configuring Environment Isolation for a DataArts Studio Workspace in Enterprise Mode <dataartsstudio_01_5105>`.
-      -  For GaussDB(DWS), MRS Hive, and MRS Spark, if you **select the same cluster** when creating a data connection, you must configure database mapping on the **Configure Data Source Resource Mapping** page to isolate the development and production environments. For details, see :ref:`DB configuration <dataartsstudio_01_5105__section20609134272018>`.
+      -  For DWS, MRS Hive, and MRS Spark, if you **select the same cluster** when creating a data connection, you must configure database mapping on the **Configure Data Source Resource Mapping** page to isolate the development and production environments. For details, see :ref:`DB configuration <dataartsstudio_01_5105__section20609134272018>`.
+      -  Offline processing migration jobs are not supported in enterprise mode.
+
+      -  For MRS data sources, you are advised to select **Proxy connection** or **MRS tenant plane connection** for **Connection Type**.
 
    .. _dataartsstudio_01_1299__table11826143220444:
 
    .. table:: **Table 1** Data connection parameters
 
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Data Connection Type              | Description                                                                                                                                                                 |
-      +===================================+=============================================================================================================================================================================+
-      | GaussDB(DWS)                      | See :ref:`DWS Connection Parameters <dataartsstudio_01_1300>`.                                                                                                              |
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | DLI                               | See :ref:`DLI Connection Parameters <dataartsstudio_01_1301>`.                                                                                                              |
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | MRS Hive                          | See :ref:`MRS Hive Connection Parameters <dataartsstudio_01_1306>`.                                                                                                         |
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | MRS HBase                         | See :ref:`MRS HBase Connection Parameters <dataartsstudio_01_1307>`.                                                                                                        |
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | MRS Kafka                         | See :ref:`MRS Kafka Connection Parameters <dataartsstudio_01_1308>`.                                                                                                        |
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | MRS Spark                         | See :ref:`MRS Spark Connection Parameters <dataartsstudio_01_1314>`.                                                                                                        |
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | RDS                               | See :ref:`RDS Connection Parameters <dataartsstudio_01_1303>`.                                                                                                              |
-      |                                   |                                                                                                                                                                             |
-      |                                   | The RDS connection can connect to relational databases such as RDS for MySQL, PostgreSQL, DM, SQL Server, and SAP HANA.                                                     |
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | MySQL (pending offline)           | You are not advised to select this connection type. Instead, You are advised to select **RDS**. For details, see :ref:`RDS Connection Parameters <dataartsstudio_01_1303>`. |
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Host Connection                   | See :ref:`Host Connection Parameters <dataartsstudio_01_1305>`.                                                                                                             |
-      +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | Data Connection Type              | Description                                                                                                             |
+      +===================================+=========================================================================================================================+
+      | DWS                               | See :ref:`DWS Connection Parameters <dataartsstudio_01_1300>`.                                                          |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | DLI                               | See :ref:`DLI Connection Parameters <dataartsstudio_01_1301>`.                                                          |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | MRS Hive                          | See :ref:`MRS Hive Connection Parameters <dataartsstudio_01_1306>`.                                                     |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | MRS HBase                         | See :ref:`MRS HBase Connection Parameters <dataartsstudio_01_1307>`.                                                    |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | MRS Spark                         | See :ref:`MRS Spark Connection Parameters <dataartsstudio_01_1314>`.                                                    |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | MRS Kafka                         | See :ref:`MRS Kafka Connection Parameters <dataartsstudio_01_1308>`.                                                    |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | MRS Ranger                        | See :ref:`MRS Ranger Connection Parameters <dataartsstudio_01_1312>`.                                                   |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | RDS                               | -  See :ref:`RDS(MySQL) Connection Parameters <dataartsstudio_01_1303>`.                                                |
+      |                                   | -  See :ref:`RDS(PostgreSQL) Connection Parameters <dataartsstudio_01_1316>`.                                           |
+      |                                   | -  See :ref:`RDS(SQL Server) Connection Parameters <dataartsstudio_01_1513>`.                                           |
+      |                                   | -  See :ref:`RDS(DM) Connection Parameters <dataartsstudio_01_1512>`.                                                   |
+      |                                   | -  See :ref:`RDS(SAP HANA) Connection Parameters <dataartsstudio_01_1510>`.                                             |
+      |                                   |                                                                                                                         |
+      |                                   | The RDS connection can connect to relational databases such as RDS for MySQL, PostgreSQL, SQL Server, DM, and SAP HANA. |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | Host Connection                   | See :ref:`Host Connection Parameters <dataartsstudio_01_1305>`.                                                         |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | Apache Kafka                      | See :ref:`Apache Kafka Connection Parameters <dataartsstudio_01_7814>`.                                                 |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
+      | Redis                             | See :ref:`Redis Connection Parameters <dataartsstudio_01_1509>`.                                                        |
+      +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------+
 
 #. Click **Test** to test connectivity of the data connection. If the test fails, the data connection cannot be created.
 
@@ -110,7 +121,9 @@ Creating a Data Connection
 Related Operations
 ------------------
 
--  Edit a data connection: In the data connection list, locate a connection and click **Edit** in the **Operation** column. On the displayed page, modify the parameters listed in :ref:`Table 1 <dataartsstudio_01_1299__table11826143220444>` as needed.
+-  .. _dataartsstudio_01_1299__en-us_topic_0000001629752664_li85469173513:
+
+   Edit a data connection: In the data connection list, locate a connection and click **Edit** in the **Operation** column. On the displayed page, modify the parameters listed in :ref:`Table 1 <dataartsstudio_01_1299__table11826143220444>` as needed.
 
    .. note::
 

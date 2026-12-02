@@ -57,7 +57,7 @@ Procedure
    b. The **Technical Reports** page is displayed by default.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269200681.png
+      .. figure:: /_static/images/en-us_image_0000002586397243.png
          :alt: **Figure 1** Technical report
 
          **Figure 1** Technical report
@@ -65,14 +65,14 @@ Procedure
    c. Click the **Business Reports** tab and view the business reports.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269200673.png
+      .. figure:: /_static/images/en-us_image_0000002555877264.png
          :alt: **Figure 2** Business report
 
          **Figure 2** Business report
 
-.. |image1| image:: /_static/images/en-us_image_0000002269200665.png
-.. |image2| image:: /_static/images/en-us_image_0000002234241244.png
-.. |image3| image:: /_static/images/en-us_image_0000002234241260.png
-.. |image4| image:: /_static/images/en-us_image_0000002234241252.png
-.. |image5| image:: /_static/images/en-us_image_0000002269200685.png
-.. |image6| image:: /_static/images/en-us_image_0000002269200677.png
+.. |image1| image:: /_static/images/en-us_image_0000002555717634.png
+.. |image2| image:: /_static/images/en-us_image_0000002586397237.png
+.. |image3| image:: /_static/images/en-us_image_0000002586557201.png
+.. |image4| image:: /_static/images/en-us_image_0000002555717638.png
+.. |image5| image:: /_static/images/en-us_image_0000002555877270.png
+.. |image6| image:: /_static/images/en-us_image_0000002555877266.png

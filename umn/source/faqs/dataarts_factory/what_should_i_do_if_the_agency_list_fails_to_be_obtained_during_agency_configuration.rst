@@ -26,7 +26,7 @@ You can create a custom policy (query the agency list based on specified conditi
 #. Enter a policy name.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195661.png
+   .. figure:: /_static/images/en-us_image_0000002555712726.png
       :alt: **Figure 1** Policy name
 
       **Figure 1** Policy name

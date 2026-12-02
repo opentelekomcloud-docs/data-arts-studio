@@ -33,9 +33,9 @@ To view the references of a connection, perform the following steps:
 #. In the displayed **Reference List** dialog box, view the jobs or scripts that use the connection.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269120705.png
+   .. figure:: /_static/images/en-us_image_0000002586557297.png
       :alt: **Figure 1** Reference List
 
       **Figure 1** Reference List
 
-.. |image1| image:: /_static/images/en-us_image_0000002269120701.png
+.. |image1| image:: /_static/images/en-us_image_0000002586397341.png

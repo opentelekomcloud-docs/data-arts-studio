@@ -19,7 +19,7 @@ If you are a reviewer, use the reviewer account with caution.
    You can also select multiple objects to be reviewed and click **Review** in the upper left corner to review them in batches.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234238252.png
+   .. figure:: /_static/images/en-us_image_0000002586396191.png
       :alt: **Figure 1** Pending Review tab page
 
       **Figure 1** Pending Review tab page
@@ -29,7 +29,7 @@ If you are a reviewer, use the reviewer account with caution.
    If the information is incorrect, click **Reject**. In the dialog box displayed, enter the reasons for rejecting the application and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234078388.png
+   .. figure:: /_static/images/en-us_image_0000002586396179.png
       :alt: **Figure 2** Review Information area
 
       **Figure 2** Review Information area
@@ -55,7 +55,7 @@ Pending Review
 #. On the DataArts Architecture console, choose **Metrics** > **Review Center** in the left navigation pane. The **Pending Review** tab page is displayed by default.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269117581.png
+   .. figure:: /_static/images/en-us_image_0000002586556131.png
       :alt: **Figure 3** Pending Review tab page
 
       **Figure 3** Pending Review tab page
@@ -90,7 +90,7 @@ My Applications
 #. Click **My Applications**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002516627416.png
+   .. figure:: /_static/images/en-us_image_0000002586556153.png
       :alt: **Figure 4** My Applications tab page
 
       **Figure 4** My Applications tab page
@@ -108,7 +108,7 @@ Notification
 #. On the displayed page, click the **Notifications** tab.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234078420.png
+   .. figure:: /_static/images/en-us_image_0000002555716600.png
       :alt: **Figure 5** Notification page
 
       **Figure 5** Notification page
@@ -118,7 +118,7 @@ Notification
    -  Click **Confirm** in the **Operation** column to confirm a notification. You can also confirm multiple notifications at a time. When a data standard changes, the owner of the object (logical model, physical model, dimension table, fact table, or summary table) associated with the data standard will receive a notification of the change.
    -  You can filter notifications by attribute or query notifications using a keyword.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234078416.png
-.. |image2| image:: /_static/images/en-us_image_0000002269117577.png
-.. |image3| image:: /_static/images/en-us_image_0000002269117609.png
-.. |image4| image:: /_static/images/en-us_image_0000002269117589.png
+.. |image1| image:: /_static/images/en-us_image_0000002586556147.png
+.. |image2| image:: /_static/images/en-us_image_0000002555716578.png
+.. |image3| image:: /_static/images/en-us_image_0000002586556143.png
+.. |image4| image:: /_static/images/en-us_image_0000002555716582.png

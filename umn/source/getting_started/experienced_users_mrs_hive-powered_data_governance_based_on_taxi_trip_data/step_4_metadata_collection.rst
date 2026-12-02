@@ -17,7 +17,7 @@ Collecting and Monitoring Metadata
 #. Choose **Metadata Collection** > **Collection Tasks** in the left navigation pane, right-click a directory in the directory tree, and choose **Create Directory** from the shortcut menu. In the dialog box displayed, enter the directory name, for example, **transport**, select a parent directory, and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111409.png
+   .. figure:: /_static/images/en-us_image_0000002555714064.png
       :alt: **Figure 1** Collection Tasks
 
       **Figure 1** Collection Tasks
@@ -27,13 +27,13 @@ Collecting and Monitoring Metadata
 #. Create a collection task named **transport_all**, configure parameters shown in the following figure, and click **Next**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072204.png
+   .. figure:: /_static/images/en-us_image_0000002555873698.png
       :alt: **Figure 2** Creating a collection task (basic settings)
 
       **Figure 2** Creating a collection task (basic settings)
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072216.png
+   .. figure:: /_static/images/en-us_image_0000002555873708.png
       :alt: **Figure 3** Creating a metadata collection task
 
       **Figure 3** Creating a metadata collection task
@@ -41,7 +41,7 @@ Collecting and Monitoring Metadata
 #. Configure the scheduling mode and click **Submit**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111457.png
+   .. figure:: /_static/images/en-us_image_0000002555714080.png
       :alt: **Figure 4** Configuring the scheduling mode
 
       **Figure 4** Configuring the scheduling mode
@@ -49,7 +49,7 @@ Collecting and Monitoring Metadata
 #. In the collection task list, locate the new collection task and click **Start Scheduling** in the row that contains the task.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232068.png
+   .. figure:: /_static/images/en-us_image_0000002586553619.png
       :alt: **Figure 5** Starting scheduling
 
       **Figure 5** Starting scheduling
@@ -57,7 +57,7 @@ Collecting and Monitoring Metadata
 #. Choose **Metadata Collection** > **Task Monitoring** in the left navigation pane, and check whether the collection task is successful.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072192.png
+   .. figure:: /_static/images/en-us_image_0000002555873694.png
       :alt: **Figure 6** Viewing a monitoring task
 
       **Figure 6** Viewing a monitoring task
@@ -65,7 +65,7 @@ Collecting and Monitoring Metadata
 #. After the collection task is successful, choose **Data Map** > **Data Catalog** in the left navigation pane, click the **Technical Assets** tab, and set filter criteria. For example, select **mrs_hive_link** for **Data Connections** and **Table** for **Types**. All tables that meet the filter criteria are displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191517.png
+   .. figure:: /_static/images/en-us_image_0000002555873714.png
       :alt: **Figure 7** Technical assets
 
       **Figure 7** Technical assets
@@ -73,7 +73,7 @@ Collecting and Monitoring Metadata
 #. Click the target metadata name to view its details.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072248.png
+   .. figure:: /_static/images/en-us_image_0000002586553633.png
       :alt: **Figure 8** Metadata details
 
       **Figure 8** Metadata details

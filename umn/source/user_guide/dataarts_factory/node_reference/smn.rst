@@ -72,7 +72,7 @@ Parameters
    |                       |                       |                                                                                                                                                                                         |
    |                       |                       |    In the preceding information, **message_template_name** indicates the template name, and **tags** indicates all tags in the template.                                                |
    |                       |                       |                                                                                                                                                                                         |
-   |                       |                       | For details about how to configure SMN, see section the *Simple Message Notification User Guide*.                                                                                       |
+   |                       |                       | To learn more about SMN configuration, see "Publishing a Message" in the *Simple Message Notification User Guide*.                                                                      |
    +-----------------------+-----------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_01_0468__en-us_topic_0121505665_table58040457102411:

@@ -53,7 +53,7 @@ KMS Encryption
 
 CDM supports KMS encryption if tables, files, or a whole database is migrated to OBS. In the **Advanced Attributes** area of the **Destination Job Configuration** page, set the parameters.
 
-A key must be created in KMS of DEW in advance. For details, see the *Data Encryption Workshop User Guide*.
+You can create a KMS key in Data Encryption Workshop (DEW). For details, see the *Data Encryption Workshop User Guide*.
 
 After KMS encryption is enabled, objects to be uploaded will be encrypted and stored on OBS. When you download the encrypted objects, the encrypted data will be decrypted on the server and displayed in plaintext to users.
 

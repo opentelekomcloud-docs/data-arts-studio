@@ -38,7 +38,7 @@ Applying for Table or Column Permissions
       After selecting multiple tables, select the table or column permissions to be used in the **Permission Details** area.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242828.png
+   .. figure:: /_static/images/en-us_image_0000002555877692.png
       :alt: **Figure 1** Applying for permissions on tables and columns
 
       **Figure 1** Applying for permissions on tables and columns
@@ -61,7 +61,7 @@ You can manage the table or field permissions you already have, including viewin
    -  Click **Return** in the **Operation** column to return table permissions as needed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202289.png
+   .. figure:: /_static/images/en-us_image_0000002555877694.png
       :alt: **Figure 2** Managing table permissions
 
       **Figure 2** Managing table permissions
@@ -80,7 +80,7 @@ On the **User Permissions** tab page, administrators can view the accounts that 
    Choose **Data Table Permissions** > **User Permissions** to view the accounts with applied permissions in the same workspace.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234083008.jpg
+   .. figure:: /_static/images/en-us_image_0000002586397671.jpg
       :alt: **Figure 3** Viewing accounts with table permissions
 
       **Figure 3** Viewing accounts with table permissions
@@ -91,7 +91,7 @@ On the **User Permissions** tab page, administrators can view the accounts that 
    -  On the **User Permissions** tab page, select the check boxes to the left of one or more usernames, and click **Reclaim** in the upper left corner to revoke their permissions in batches.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202301.jpg
+   .. figure:: /_static/images/en-us_image_0000002555718072.jpg
       :alt: **Figure 4** Reclaiming user permissions
 
       **Figure 4** Reclaiming user permissions
@@ -99,7 +99,7 @@ On the **User Permissions** tab page, administrators can view the accounts that 
 -  Granting permissions to users
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242840.jpg
+   .. figure:: /_static/images/en-us_image_0000002586557625.jpg
       :alt: **Figure 5** Authorization
 
       **Figure 5** Authorization
@@ -109,7 +109,7 @@ On the **User Permissions** tab page, administrators can view the accounts that 
    Choose **Data Table Permissions** > **User Permissions**, and click the drop-down arrow to the utmost left of an account to display the assets of the user. Click **View**, **Edit**, and **Return** in the **Operation** column to the right of a specific resource as required.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082984.png
+   .. figure:: /_static/images/en-us_image_0000002586397665.png
       :alt: **Figure 6** Managing user permissions
 
       **Figure 6** Managing user permissions

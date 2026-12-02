@@ -40,6 +40,10 @@ DataArts Migration (CDM Jobs)
 -  :ref:`What Should I Do If Message "CDM Does Not Support Auto Creation of an Empty Table with No Column" Is Displayed When I Enable Auto Table Creation? <dataartsstudio_03_0167>`
 -  :ref:`What Should I Do If I Cannot Obtain the Schema Name When Creating an Oracle Relational Database Migration Job? <dataartsstudio_03_0334>`
 -  :ref:`What Should I Do If invalid input syntax for integer: "true" Is Displayed During MySQL Database Migration? <dataartsstudio_03_0341>`
+-  :ref:`What Should I Do If Error Message "query has reached the maximum query timeout" Is Displayed During Migration from OceanBase? <dataartsstudio_03_0356>`
+-  :ref:`How Do I Interconnect CDM with LakeFormation? <dataartsstudio_03_0357>`
+-  :ref:`What Should I Do If the Mapping Between a Domain Name in DNS and an IP Address Has Changed but Does Not Take Effect in CDN? <dataartsstudio_03_0358>`
+-  :ref:`How Do I Select an Appropriate Driver When Configuring a Connection to a Dameng Database? <dataartsstudio_03_0359>`
 
 .. toctree::
    :maxdepth: 1
@@ -80,3 +84,7 @@ DataArts Migration (CDM Jobs)
    what_should_i_do_if_message_cdm_does_not_support_auto_creation_of_an_empty_table_with_no_column_is_displayed_when_i_enable_auto_table_creation
    what_should_i_do_if_i_cannot_obtain_the_schema_name_when_creating_an_oracle_relational_database_migration_job
    what_should_i_do_if_invalid_input_syntax_for_integer_true_is_displayed_during_mysql_database_migration
+   what_should_i_do_if_error_message_query_has_reached_the_maximum_query_timeout_is_displayed_during_migration_from_oceanbase
+   how_do_i_interconnect_cdm_with_lakeformation
+   what_should_i_do_if_the_mapping_between_a_domain_name_in_dns_and_an_ip_address_has_changed_but_does_not_take_effect_in_cdn
+   how_do_i_select_an_appropriate_driver_when_configuring_a_connection_to_a_dameng_database

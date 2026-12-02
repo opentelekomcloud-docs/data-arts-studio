@@ -35,9 +35,9 @@ You can query the scores of databases, tables, and table-associated rules. For d
    |                                   |                                                                                                                                                                                                                                                             |
    |                                   |    Rules that contain the unique value percentage, duplicate value percentage, and valid percentage are positive rules, and rules that contain the null value percentage are negative rules.                                                                |
    |                                   |                                                                                                                                                                                                                                                             |
-   |                                   | -  Positive rule score = Number of data rows that meet the rule/Total number of data rows x 5.                                                                                                                                                              |
+   |                                   | -  Positive rule score = Number of data rows that meet the rule/Total number of data rows x Full score (5, 10, or 100 points).                                                                                                                              |
    |                                   |                                                                                                                                                                                                                                                             |
-   |                                   | -  Negative rule score = (1 - Number of data rows that meet the rule/Total number of data rows) x 5.                                                                                                                                                        |
+   |                                   | -  Negative rule score = (1 - Number of data rows that meet the rule/Total number of data rows) x Full score (5, 10, or 100 points).                                                                                                                        |
    +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Table                             | The table score is calculated as follows: ∑(Scores of all rules associated with the table x Rule weight)/∑Rule weight.                                                                                                                                      |
    +-----------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -53,7 +53,7 @@ You can query the scores of databases, tables, and table-associated rules. For d
 #. On the **Technical Reports** page, select a data connection and set a time range (a maximum of 30 days).
 
 
-   .. figure:: /_static/images/en-us_image_0000002234079760.png
+   .. figure:: /_static/images/en-us_image_0000002555876934.png
       :alt: **Figure 1** Selecting a data connection
 
       **Figure 1** Selecting a data connection
@@ -68,7 +68,7 @@ You can query the scores of databases, tables, and table-associated rules. For d
 #. Click the score link in the **Table Score** column to expand the scores of the rules associated with the table.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234079756.png
+   .. figure:: /_static/images/en-us_image_0000002555876930.png
       :alt: **Figure 2** Viewing the rule score
 
       **Figure 2** Viewing the rule score
@@ -80,7 +80,7 @@ You can query the scores of databases, tables, and table-associated rules. For d
 #. Click the score link in the **Rule Score** column to expand the scores of the fields associated with the rule.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269199013.png
+   .. figure:: /_static/images/en-us_image_0000002586556811.png
       :alt: **Figure 3** Table-associated rule scores
 
       **Figure 3** Table-associated rule scores
@@ -124,11 +124,10 @@ You can query the quality scores of subject area groups, subject areas, business
 
 #. Choose **Quality Monitoring** > **Quality Job** in the left navigation bar.
 
-#. Click the **Business Reports** tab, and select a subject and an end date to query the quality scores of the end date and the previous seven days, as shown in :ref:`Figure 4 <dataartsstudio_01_4505__fig216416433485>`.
+#. Click the **Business Reports** tab, and select a subject and an end date to query the quality scores of the end date and the previous seven days.
 
-   .. _dataartsstudio_01_4505__fig216416433485:
 
-   .. figure:: /_static/images/en-us_image_0000002269199041.png
+   .. figure:: /_static/images/en-us_image_0000002555717248.png
       :alt: **Figure 4** Business object
 
       **Figure 4** Business object
@@ -139,16 +138,17 @@ You can query the quality scores of subject area groups, subject areas, business
       -  The quality score data of a day is generated in the early morning of the next day.
       -  In the **Quality Scoring Changes** area, the solid line consists of the quality scores of the end date and the previous seven days, and the dashed line indicates the average quality score of these days.
       -  If the job is executed multiple times on a day, the last score is used as the quality score of the day.
+      -  You can use the toggle to switch between the business score report and catalog score report.
 
 #. Click the score link in the **Table Score** column to expand the scores of the rules associated with the table.
 
 #. Click the score link in the **Rule Score** column to expand the scores of the fields associated with the rule.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234239580.png
-      :alt: **Figure 5** Table-associated rule scores
+   .. figure:: /_static/images/en-us_image_0000002586556853.png
+      :alt: **Figure 5** Table-associated rule field scores
 
-      **Figure 5** Table-associated rule scores
+      **Figure 5** Table-associated rule field scores
 
 Exporting Quality Reports
 -------------------------
@@ -169,7 +169,7 @@ You can export a quality report in either of the following ways:
 #. Choose **Quality Monitoring** > **Quality Job** in the left navigation bar.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234079768.png
+   .. figure:: /_static/images/en-us_image_0000002586396905.png
       :alt: **Figure 6** Quality Reports page
 
       **Figure 6** Quality Reports page
@@ -177,13 +177,13 @@ You can export a quality report in either of the following ways:
 #. In the upper right corner of the page, click **Export**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234079724.png
+   .. figure:: /_static/images/en-us_image_0000002586396883.png
       :alt: **Figure 7** Export
 
       **Figure 7** Export
 
 
-   .. figure:: /_static/images/en-us_image_0000002234239564.png
+   .. figure:: /_static/images/en-us_image_0000002586396851.png
       :alt: **Figure 8** Export to OBS
 
       **Figure 8** Export to OBS
@@ -191,7 +191,7 @@ You can export a quality report in either of the following ways:
 #. Click the **Export Records** tab to view the export result. You can click **Download** to download a report. If the exported report file is too large, you can directly download the file.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234239556.png
+   .. figure:: /_static/images/en-us_image_0000002555876868.png
       :alt: **Figure 9** Export Records
 
       **Figure 9** Export Records
@@ -208,7 +208,7 @@ After a quality job and a comparison job are complete, you can refresh data imme
 #. Click **Refresh Now** in the upper right corner. The page displays the temporary data generated from 00:00 to the current time. You can immediately obtain the data quality report of the current day.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234079748.png
+   .. figure:: /_static/images/en-us_image_0000002555876898.png
       :alt: **Figure 10** Refresh Now
 
       **Figure 10** Refresh Now

@@ -50,7 +50,7 @@ Variables and constants can be defined in environment variables. Environment var
 -  The value of a constant in different workspaces is the same. When importing a constant to another workspace, you do not need to reconfigure its value.
 
 
-.. figure:: /_static/images/en-us_image_0000002234236216.png
+.. figure:: /_static/images/en-us_image_0000002555715852.png
    :alt: **Figure 1** Environment Variable
 
    **Figure 1** Environment Variable
@@ -64,7 +64,7 @@ An environment variable has been added. The parameter name is **sdqw** and the p
 #. On the **Node Properties** tab page, configure the node properties.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195693.png
+   .. figure:: /_static/images/en-us_image_0000002586555427.png
       :alt: **Figure 2** Create OBS
 
       **Figure 2** Create OBS
@@ -83,7 +83,7 @@ Variables and constants can be defined in job parameters. Job parameters take ef
 -  The value of a constant in different jobs is the same. When importing a constant to another job, you do not need to reconfigure its value.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076400.png
+   .. figure:: /_static/images/en-us_image_0000002555875502.png
       :alt: **Figure 3** Job parameter.
 
       **Figure 3** Job parameter.
@@ -91,7 +91,7 @@ Variables and constants can be defined in job parameters. Job parameters take ef
    After a job parameter is defined, it can be referenced by a job node.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269115597.png
+   .. figure:: /_static/images/en-us_image_0000002555875494.png
       :alt: **Figure 4** Using a Job Parameter Configuration
 
       **Figure 4** Using a Job Parameter Configuration
@@ -113,7 +113,7 @@ Script Parameter
 
       .. _dataartsstudio_01_7524__fig35061784103:
 
-      .. figure:: /_static/images/en-us_image_0000002269195641.png
+      .. figure:: /_static/images/en-us_image_0000002555875458.png
          :alt: **Figure 5** Configuring script parameters when executing a script independently
 
          **Figure 5** Configuring script parameters when executing a script independently
@@ -127,7 +127,7 @@ Script Parameter
       INSERT INTO B FROM (SELECT * FROM A WHERE DATE = ${DATE})
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195669.png
+   .. figure:: /_static/images/en-us_image_0000002586555415.png
       :alt: **Figure 6** Developing a script
 
       **Figure 6** Developing a script
@@ -141,14 +141,14 @@ Script Parameter
    In the left navigation pane of DataArts Factory, choose **Data Development** > **Develop Job**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269115569.png
+   .. figure:: /_static/images/en-us_image_0000002586555389.png
       :alt: **Figure 7** Configuring script parameters when the script is executed by job scheduling
 
       **Figure 7** Configuring script parameters when the script is executed by job scheduling
 
    .. note::
 
-      -  If the associated SQL script uses a parameter, the parameter name is displayed (**DATA** for example). Set the parameter value in the text box next to the parameter name. The parameter value can be :ref:`an EL expression <dataartsstudio_01_0494>`.
+      -  If the job-associated SQL script uses a parameter, the parameter name (such as **DATA**) is displayed. Set the parameter value in the text box next to the parameter name. The parameter value can be :ref:`an EL expression <dataartsstudio_01_0494>`.
       -  If the associated SQL script or script parameters change, you can click |image1| to synchronize the changes or click |image2| to edit the changes.
       -  All nodes involving scripts, such as SQL scripts, shell scripts, and Python scripts, can use this method to reference script variables.
 
@@ -157,5 +157,5 @@ Simple Variable Set
 
 The simple variable set provides a series of customized variables. Customized parameters are automatically replaced with specific values based on the service date, plan time, and parameter value format of task scheduling. In this way, parameters can be dynamically replaced during task scheduling. For details about the simple variable set, see :ref:`Simple Variable Set <dataartsstudio_01_0556>`.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234076364.png
-.. |image2| image:: /_static/images/en-us_image_0000002269115617.png
+.. |image1| image:: /_static/images/en-us_image_0000002586555393.png
+.. |image2| image:: /_static/images/en-us_image_0000002586555433.png

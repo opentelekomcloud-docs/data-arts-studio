@@ -31,7 +31,7 @@ Yes. The procedure is as follows.
    If any module has resources, delete the resources as prompted and try again.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076600.png
+   .. figure:: /_static/images/en-us_image_0000002586552475.png
       :alt: **Figure 1** Message indicating that the workspace cannot be deleted
 
       **Figure 1** Message indicating that the workspace cannot be deleted

@@ -16,12 +16,18 @@ DataArts DataService has the following advantages over other data sharing and ex
 
 DataArts DataService encapsulates data logic into RESTful APIs of a unified standard that can be used to access data. DataArts DataService applies to quick response to the requests for accessing a small amount of data. To open a large amount of data, you are advised to adopt data sharing and exchange or other solutions.
 
+
+.. figure:: /_static/images/en-us_image_0000002586397405.png
+   :alt: **Figure 1** DataArts DataService architecture
+
+   **Figure 1** DataArts DataService architecture
+
 Publishing an API
 -----------------
 
 To publish an API or a group of APIs, do as follows:
 
-#. :ref:`Creating and Managing an Exclusive Cluster <dataartsstudio_01_0314>`
+#. :ref:`Managing Exclusive Clusters <dataartsstudio_01_0314>`
 
    If you want to use DataArts DataService, you must create a DataArts DataService Exclusive cluster.
 
@@ -80,10 +86,10 @@ Overview Page
 On the **Overview** page, you can view various monitoring data views. The **Overview** page displays information about APIs and apps.
 
 
-.. figure:: /_static/images/en-us_image_0000002234080376.png
-   :alt: **Figure 1** API-based data statistics
+.. figure:: /_static/images/en-us_image_0000002586557359.png
+   :alt: **Figure 2** API-based data statistics
 
-   **Figure 1** API-based data statistics
+   **Figure 2** API-based data statistics
 
 .. table:: **Table 1** API-based data statistics
 
@@ -142,10 +148,10 @@ On the **Overview** page, you can view various monitoring data views. The **Over
    +-----------------------+-----------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 
-.. figure:: /_static/images/en-us_image_0000002234240200.png
-   :alt: **Figure 2** App-based data statistics
+.. figure:: /_static/images/en-us_image_0000002555717800.png
+   :alt: **Figure 3** App-based data statistics
 
-   **Figure 2** App-based data statistics
+   **Figure 3** App-based data statistics
 
 .. table:: **Table 2** App-based data statistics
 

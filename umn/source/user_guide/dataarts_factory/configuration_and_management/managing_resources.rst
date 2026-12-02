@@ -34,7 +34,7 @@ If a directory exists, you do not need to create one.
       +------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Parameter        | Description                                                                                                                                           |
       +==================+=======================================================================================================================================================+
-      | Directory Name   | Name of the resource directory. The name must contain 1 to 32 characters, including only letters, numbers, underscores (**\_**), and hyphens (**-**). |
+      | Directory Name   | Name of the resource directory. The name must contain 1 to 64 characters, including only letters, numbers, underscores (**\_**), and hyphens (**-**). |
       +------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Select Directory | Parent directory of the resource directory. The parent directory is the root directory by default.                                                    |
       +------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -133,6 +133,6 @@ To view the references of a resource, perform the following operations:
 #. Right-click a resource in the list and select **View Reference**.
 #. In the displayed **Reference List** dialog box, view the references of the resource.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234235724.png
-.. |image2| image:: /_static/images/en-us_image_0000002234235716.png
-.. |image3| image:: /_static/images/en-us_image_0000002234075884.png
+.. |image1| image:: /_static/images/en-us_image_0000002586394917.png
+.. |image2| image:: /_static/images/en-us_image_0000002555715316.png
+.. |image3| image:: /_static/images/en-us_image_0000002555715318.png

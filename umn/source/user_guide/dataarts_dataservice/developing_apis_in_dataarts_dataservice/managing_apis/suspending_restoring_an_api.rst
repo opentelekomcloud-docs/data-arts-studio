@@ -31,6 +31,7 @@ Suspending an API
 3. Choose **API Development** > **APIs**.
 4. Locate the row that contains the API to be suspended, click **More** in the **Operation** column, and select **Suspend**.
 5. In the displayed dialog box, select the time period when the API needs to be suspended and click **OK**.
+6. Wait for the approval of the API suspension request.
 
    .. note::
 
@@ -43,3 +44,4 @@ Restoring an API
 
 2. In the left navigation pane, choose an edition, for example, **Exclusive Edition**. The **Overview** page is displayed.
 3. Locate the row that contains the API to be restored, click **More** in the **Operation** column, and select **Restore**.
+4. Wait for the approval of the API restoration request.

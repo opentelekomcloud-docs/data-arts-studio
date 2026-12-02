@@ -5,7 +5,7 @@
 API Calling Methods
 ===================
 
-Three authentication modes are available during API creation. The method for calling APIs varies depending on the API authentication mode. For details, see :ref:`Table 1 <dataartsstudio_01_0309__table1196445593713>`.
+Multiple authentication modes are available during API creation. The method for calling APIs varies depending on the API authentication mode. For details, see :ref:`Table 1 <dataartsstudio_01_0309__table1196445593713>`.
 
 .. _dataartsstudio_01_0309__table1196445593713:
 

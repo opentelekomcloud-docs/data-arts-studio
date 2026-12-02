@@ -25,7 +25,7 @@ In the advanced attributes of the MySQL link, add either of the following parame
 -  Parameter **mysql.bool.type.transform**, with its value set to **false**
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196149.png
+   .. figure:: /_static/images/en-us_image_0000002555713250.png
       :alt: **Figure 1** Adding link attributes
 
       **Figure 1** Adding link attributes

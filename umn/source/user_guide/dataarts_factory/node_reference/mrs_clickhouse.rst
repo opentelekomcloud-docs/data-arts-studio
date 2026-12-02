@@ -10,6 +10,8 @@ Functions
 
 The MRS ClickHouse node is used to execute the ClickHouse SQL script predefined in DataArts Factory.
 
+ClickHouse is an open-source columnar database oriented to online analysis and processing. It is independent of the Hadoop big data system and features compression rate and fast query performance. In addition, ClickHouse supports SQL query and provides good query performance, especially the aggregation analysis and query performance based on large and wide tables. The query speed is one order of magnitude faster than that of other analytical databases.
+
 Parameters
 ----------
 
@@ -120,16 +122,16 @@ Parameters
    | View Details | Click |image13| to view details about the table created based on the output lineage.                                                                        |
    +--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-.. |image1| image:: /_static/images/en-us_image_0000002269119309.png
-.. |image2| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image3| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image4| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image5| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image6| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image7| image:: /_static/images/en-us_image_0000002269118733.png
-.. |image8| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image9| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image10| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image11| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image12| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image13| image:: /_static/images/en-us_image_0000002269118733.png
+.. |image1| image:: /_static/images/en-us_image_0000002586557149.png
+.. |image2| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image3| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image4| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image5| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image6| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image7| image:: /_static/images/en-us_image_0000002555877222.png
+.. |image8| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image9| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image10| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image11| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image12| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image13| image:: /_static/images/en-us_image_0000002555877222.png

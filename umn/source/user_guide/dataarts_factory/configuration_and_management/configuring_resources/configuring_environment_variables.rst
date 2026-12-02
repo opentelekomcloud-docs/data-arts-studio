@@ -36,7 +36,7 @@ This function is available only if the OBS service is available. If OBS is unava
 #. In the **Import Environment Variable** dialog box, select an environment variable file from OBS or a local path and the duplicate name policy.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234075804.png
+   .. figure:: /_static/images/en-us_image_0000002555715332.png
       :alt: **Figure 1** Importing Environment Variables
 
       **Figure 1** Importing Environment Variables
@@ -70,7 +70,7 @@ Configuration Method
       -  The value of a constant in different workspaces is the same. When importing a constant to another workspace, you do not need to reconfigure its value.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235624.png
+   .. figure:: /_static/images/en-us_image_0000002555715324.png
       :alt: **Figure 2** Configuring environment variables
 
       **Figure 2** Configuring environment variables
@@ -96,7 +96,7 @@ Configuration Method
    You can add, modify, delete, and reset environment variables.
 
    -  Add an environment variable: Click **Add**. After an environment variable is added, **Add** is displayed for it.
-   -  Edit an environment variable: If the parameter value is a constant, change the parameter value in the text box. If the parameter value is an EL expression, click |image1| next to the text box to edit the EL expression. Click **Save**. After an environment variable is modified, **Modify** is displayed for it.
+   -  Edit an environment variable: If the parameter value is a constant, change the parameter value in the text box. If the parameter value is an EL expression, click |image1| next to the text box to edit the EL expression. After the modification is complete, click **Save**. The environment variable is modified successfully.
    -  Delete an environment variable: Click **Delete** next to the parameter value text box. After an environment variable is deleted, **Delete** is displayed for it.
    -  Reset an environment variable: When modifying or deleting an environment variable, you can click **Reset** in the **Operation** column to reset the variable value to the original value.
 
@@ -121,11 +121,11 @@ Context:
 #. On the **Node Properties** tab page, configure the node properties.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269114989.png
+   .. figure:: /_static/images/en-us_image_0000002586394923.png
       :alt: **Figure 3** Configuring parameters for the Create OBS node
 
       **Figure 3** Configuring parameters for the Create OBS node
 
 #. Click **Save** and then **Monitor** to monitor the running status of the job.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234075784.png
+.. |image1| image:: /_static/images/en-us_image_0000002586554879.png

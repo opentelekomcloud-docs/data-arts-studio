@@ -37,7 +37,7 @@ You can export all APIs based on the current filter criteria. You must have the 
    In the displayed dialog box, click **Yes** to export all the APIs to an Excel file.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234079032.png
+   .. figure:: /_static/images/en-us_image_0000002586556235.png
       :alt: **Figure 1** Exporting all APIs
 
       **Figure 1** Exporting all APIs
@@ -58,7 +58,7 @@ Exporting APIs
 #. In the displayed dialog box, confirm the APIs to export and click **Yes** to export the APIs to an Excel file.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269198301.png
+   .. figure:: /_static/images/en-us_image_0000002555716678.png
       :alt: **Figure 2** Exporting APIs
 
       **Figure 2** Exporting APIs
@@ -92,7 +92,7 @@ Importing APIs
       +-----------------------------------+---------------------------------------------------------------------------------------------------------------------+
 
 
-   .. figure:: /_static/images/en-us_image_0000002234079020.png
+   .. figure:: /_static/images/en-us_image_0000002555876302.png
       :alt: **Figure 3** Importing APIs
 
       **Figure 3** Importing APIs

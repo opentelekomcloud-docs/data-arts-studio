@@ -11,7 +11,7 @@ Symptom
 Error message "The throttling threshold has been reached: policy user over ratelimit,limit:60,time:1 minute" is displayed when I schedule an MRS Spark job.
 
 
-.. figure:: /_static/images/en-us_image_0000002269116429.png
+.. figure:: /_static/images/en-us_image_0000002586552971.png
    :alt: **Figure 1** Error message
 
    **Figure 1** Error message

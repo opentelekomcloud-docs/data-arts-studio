@@ -22,7 +22,7 @@ Data security diagnosis supports three diagnosis items: sensitive data protectio
 
 .. _dataartsstudio_01_1182__fig19526102655018:
 
-.. figure:: /_static/images/en-us_image_0000002269203853.png
+.. figure:: /_static/images/en-us_image_0000002555877956.png
    :alt: **Figure 1** Data security diagnosis
 
    **Figure 1** Data security diagnosis
@@ -31,10 +31,10 @@ You are advised to scan data at least once a month to ensure data security and r
 
 #. On the DataArts Studio console, locate a workspace and click **DataArts Security**.
 
-#. In the navigation pane on the left, choose **Data Security Diagnosis**.
+#. In the navigation pane on the left, choose **Data Security Operations** > **Data Security Diagnosis**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234244404.png
+   .. figure:: /_static/images/en-us_image_0000002586557887.png
       :alt: **Figure 2** Data Security Diagnosis
 
       **Figure 2** Data Security Diagnosis
@@ -46,7 +46,7 @@ You are advised to scan data at least once a month to ensure data security and r
    You are advised to handle medium and high security risks as soon as possible. The following figure shows the risk level and diagnosis result of a check item on the **Sensitive Data Protection** page.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234084572.png
+   .. figure:: /_static/images/en-us_image_0000002555718332.png
       :alt: **Figure 3** Security diagnosis result
 
       **Figure 3** Security diagnosis result

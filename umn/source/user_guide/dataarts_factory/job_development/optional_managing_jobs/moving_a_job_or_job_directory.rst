@@ -28,7 +28,7 @@ Procedure
    a. In the job directory, right-click a job or job folder and select **Move**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269197233.png
+      .. figure:: /_static/images/en-us_image_0000002555875908.png
          :alt: **Figure 1** Selecting a job to be moved
 
          **Figure 1** Selecting a job to be moved
@@ -36,13 +36,13 @@ Procedure
    b. In the displayed dialog box, configure the target directory.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269197229.png
+      .. figure:: /_static/images/en-us_image_0000002586395875.png
          :alt: **Figure 2** Moving a job
 
          **Figure 2** Moving a job
 
 
-      .. figure:: /_static/images/en-us_image_0000002234237788.png
+      .. figure:: /_static/images/en-us_image_0000002555716282.png
          :alt: **Figure 3** Move a directory
 
          **Figure 3** Move a directory

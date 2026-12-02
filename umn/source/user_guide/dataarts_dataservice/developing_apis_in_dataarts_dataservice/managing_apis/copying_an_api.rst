@@ -29,7 +29,7 @@ Procedure
 5. In the displayed dialog box, enter the new API name and request path, and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234084676.png
+   .. figure:: /_static/images/en-us_image_0000002555878166.png
       :alt: **Figure 1** Copying an API
 
       **Figure 1** Copying an API

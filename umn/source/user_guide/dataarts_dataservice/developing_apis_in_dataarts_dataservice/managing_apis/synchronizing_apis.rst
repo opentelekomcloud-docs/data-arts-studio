@@ -29,15 +29,15 @@ Synchronizing APIs to Data Map
 #. Select the target APIs, click **More** above the API list, and select **Synchronize to Data Maps**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269197833.png
-      :alt: **Figure 1** Synchronize to Data Maps
+   .. figure:: /_static/images/en-us_image_0000002586396531.png
+      :alt: **Figure 1** More operations
 
-      **Figure 1** Synchronize to Data Maps
+      **Figure 1** More operations
 
 #. On the **Synch Result** page, check the API synchronization status and details.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269197853.png
+   .. figure:: /_static/images/en-us_image_0000002586556493.png
       :alt: **Figure 2** Synchronization result
 
       **Figure 2** Synchronization result

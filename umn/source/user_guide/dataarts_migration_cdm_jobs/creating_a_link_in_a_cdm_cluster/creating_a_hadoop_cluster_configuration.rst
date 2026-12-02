@@ -11,7 +11,7 @@ When creating a Hadoop link, the Hadoop cluster configurations can simplify the 
 
 .. _dataartsstudio_01_1096__en-us_topic_0000001101126424_fig298025592212:
 
-.. figure:: /_static/images/en-us_image_0000002234237808.png
+.. figure:: /_static/images/en-us_image_0000002555876306.png
    :alt: **Figure 1** Comparison before and after using the cluster configurations
 
    **Figure 1** Comparison before and after using the cluster configurations
@@ -115,7 +115,7 @@ Procedure
 #. On the **Cluster Configurations** page, click **Create Cluster Configuration** and set the parameters as prompt.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234237800.png
+   .. figure:: /_static/images/en-us_image_0000002586396275.png
       :alt: **Figure 2** Creating cluster configurations
 
       **Figure 2** Creating cluster configurations
@@ -129,7 +129,7 @@ Procedure
 #. Click **OK**. When creating a Hadoop link, set **Authentication Method** as required, **Use Cluster Config** to **Yes**, and then select the corresponding cluster configuration name to quickly create a Hadoop link.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269197245.png
+   .. figure:: /_static/images/en-us_image_0000002586556231.png
       :alt: **Figure 3** **Use Cluster Config**
 
       **Figure 3** **Use Cluster Config**

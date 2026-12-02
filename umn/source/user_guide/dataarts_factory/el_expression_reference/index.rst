@@ -16,7 +16,7 @@ EL Expression Reference
 -  :ref:`Loop Embedded Objects <dataartsstudio_01_0534>`
 -  :ref:`OBSUtil Embedded Objects <dataartsstudio_01_0553>`
 -  :ref:`Examples of Common EL Expressions <dataartsstudio_01_4803>`
--  :ref:`EL Expression Use Examples <dataartsstudio_01_0502>`
+-  :ref:`EL Expression Use Example <dataartsstudio_01_0502>`
 
 .. toctree::
    :maxdepth: 1
@@ -33,4 +33,4 @@ EL Expression Reference
    loop_embedded_objects
    obsutil_embedded_objects
    examples_of_common_el_expressions
-   el_expression_use_examples
+   el_expression_use_example

@@ -9,11 +9,11 @@ The DataArts Catalog module collects metadata and displays a data asset map in a
 
 -  Metadata management
 
-   The metadata management module is the cornerstone of data lake governance. It allows users to create tasks with custom policies for collecting technical metadata from data sources. and customize a business metamodel to batch import business metadata, associate business metadata with the technical metadata, and manage and apply linkages throughout the entire chain.
+   The metadata management module is the cornerstone of data lake governance. It allows users to create tasks with custom policies for collecting technical metadata from data sources. You can customize a business metamodel to batch import business metadata, manage and apply linkages throughout the entire chain, and associate business metadata with technical metadata.
 
 -  Data map
 
-   Data maps facilitate data search, analysis, development, mining, and operations. They provide lineage information and impact analysis. Data maps make data search easier and faster than before.
+   Data map facilitates data search and powers data analysis, development, mining, and operations. With data map, you can search for data quickly and analyze lineages and impact with ease.
 
    -  Keyword search and fuzzy search are supported, helping you quickly locate the data you need.
    -  Data maps can be also used to query table details by table names, helping users quickly master usage rules. After obtaining the detailed data information, users can add additional description.

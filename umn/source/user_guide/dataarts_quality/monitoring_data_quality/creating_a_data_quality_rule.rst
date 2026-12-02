@@ -111,7 +111,7 @@ This section describes how to create a rule using a custom template. For details
    Click |image1| and enter a directory name in the displayed dialog box. In this way, you can create a maximum of seven layers of directories.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269115301.png
+   .. figure:: /_static/images/en-us_image_0000002586555171.png
       :alt: **Figure 1** Creating a directory
 
       **Figure 1** Creating a directory
@@ -132,7 +132,7 @@ This section describes how to create a rule using a custom template. For details
       c. After the synchronization is complete, the system automatically displays the synchronization result details. You can view the names of the subjects that fail to be synchronized.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269115429.png
+   .. figure:: /_static/images/en-us_image_0000002586395281.png
       :alt: **Figure 2** Synchronizing subjects from DataArts Architecture
 
       **Figure 2** Synchronizing subjects from DataArts Architecture
@@ -140,7 +140,7 @@ This section describes how to create a rule using a custom template. For details
 #. On the **Rule Templates** page, click **Create**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241568.png
+   .. figure:: /_static/images/en-us_image_0000002555717934.png
       :alt: **Figure 3** Rule Template page
 
       **Figure 3** Rule Template page
@@ -190,7 +190,7 @@ This section describes how to create a rule using a custom template. For details
 
       For example,, you can enter **${1}/${2}**, where **${1}** indicates the output of the first column and **${2}** indicates that of the second column. The return value of the formula ranges from 0 to 1.
 
-   -  **Abnormal Table Template**: You need to enter a complete SQL statement to specify the abnormal data to be exported. You can click **Add Database/Table Parameter** to generate **${Schema_Table1}** which indicates the name of the anomaly table. You can click **Add Field Parameter** to generate **${Column1}** which indicates a field in the anomaly table. You can click **Add Output Parameter** to generate **${Output_Columns}** which indicates the abnormal data to be output from the anomaly table. The system can verify the semantics of the abnormal table template.
+   -  **Abnormal Table Template**: You need to enter a complete SQL statement to specify the abnormal data to be exported. You can click **Add Database/Table Parameter** to generate **${Schema_Table1}** which indicates the name of the source table. You can click **Add Field Parameter** to generate **${Column1}** which indicates a field in the source table. You can click **Add Output Parameter** to generate **${Output_Columns}** which indicates the field exported from the source table to the anomaly table. The system can verify the semantics of the abnormal table template.
 
       .. note::
 
@@ -225,7 +225,7 @@ This section describes how to create a rule using a custom template. For details
          select ${Output_Columns} from ${Schema_Table1} where ${Column1}<10 and is_test='0'
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241524.png
+   .. figure:: /_static/images/en-us_image_0000002555717930.png
       :alt: **Figure 4** Key parameters for a custom rule template
 
       **Figure 4** Key parameters for a custom rule template
@@ -248,7 +248,7 @@ You can edit and publish rule templates. You can take a historical version offli
 #. On the DataArts Quality console, choose **Quality Monitoring** > **Rule Templates** in the left navigation pane. Locate the target rule template in the displayed list and click **Edit** in the **Operation** column to enter the rule template editing page.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200985.png
+   .. figure:: /_static/images/en-us_image_0000002586557487.png
       :alt: **Figure 5** Editing a rule template
 
       **Figure 5** Editing a rule template
@@ -263,7 +263,7 @@ You can edit and publish rule templates. You can take a historical version offli
       -  When publishing the current version, you do not have to change the version name. The earlier version automatically becomes a historical version.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269120937.png
+   .. figure:: /_static/images/en-us_image_0000002586397535.png
       :alt: **Figure 6** Publishing a new version
 
       **Figure 6** Publishing a new version
@@ -271,7 +271,7 @@ You can edit and publish rule templates. You can take a historical version offli
 #. After the rule template is submitted for publishing, you can click **View Publish History** in the **Operation** column. You can view the changes of versions, change version names, and suspend versions.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234081672.png
+   .. figure:: /_static/images/en-us_image_0000002555717928.png
       :alt: **Figure 7** Publish History page
 
       **Figure 7** Publish History page
@@ -283,7 +283,7 @@ You can edit and publish rule templates. You can take a historical version offli
    -  If the version has associated jobs, select a new version, associate the jobs with the new version, and click **OK**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269120897.png
+      .. figure:: /_static/images/en-us_image_0000002586557485.png
          :alt: **Figure 8** Migrating and suspending a version
 
          **Figure 8** Migrating and suspending a version
@@ -291,7 +291,7 @@ You can edit and publish rule templates. You can take a historical version offli
 #. On the **Version Comparison** tab page, you can compare the versions to see their differences.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269120885.jpg
+   .. figure:: /_static/images/en-us_image_0000002555877552.jpg
       :alt: **Figure 9** Version comparison
 
       **Figure 9** Version comparison
@@ -314,7 +314,7 @@ You can import a file containing a maximum of 4 MB data.
 #. In the left navigation pane, choose **Quality Monitoring** > **Rule Templates**. In the right pane, click **Import**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241512.png
+   .. figure:: /_static/images/en-us_image_0000002555717926.png
       :alt: **Figure 10** Importing rule templates
 
       **Figure 10** Importing rule templates
@@ -336,7 +336,7 @@ You can import a file containing a maximum of 4 MB data.
 #. Configure the mapped resource for the catalog and select the directory where rule template has been imported. If you do not configure the resource mapping, the original mapping is used by default.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269120961.png
+   .. figure:: /_static/images/en-us_image_0000002586397539.png
       :alt: **Figure 11** Configuring the resource mapping
 
       **Figure 11** Configuring the resource mapping
@@ -345,11 +345,11 @@ You can import a file containing a maximum of 4 MB data.
 
 #. Click the **Import Records** tab to view the import records.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234076184.png
-.. |image2| image:: /_static/images/en-us_image_0000002234236024.png
-.. |image3| image:: /_static/images/en-us_image_0000002269115357.png
-.. |image4| image:: /_static/images/en-us_image_0000002269115421.png
-.. |image5| image:: /_static/images/en-us_image_0000002269115305.png
-.. |image6| image:: /_static/images/en-us_image_0000002269115401.png
-.. |image7| image:: /_static/images/en-us_image_0000002234076080.png
-.. |image8| image:: /_static/images/en-us_image_0000002269120949.png
+.. |image1| image:: /_static/images/en-us_image_0000002586555217.png
+.. |image2| image:: /_static/images/en-us_image_0000002586395261.png
+.. |image3| image:: /_static/images/en-us_image_0000002586555199.png
+.. |image4| image:: /_static/images/en-us_image_0000002555715678.png
+.. |image5| image:: /_static/images/en-us_image_0000002555715622.png
+.. |image6| image:: /_static/images/en-us_image_0000002586395265.png
+.. |image7| image:: /_static/images/en-us_image_0000002555875244.png
+.. |image8| image:: /_static/images/en-us_image_0000002555877562.png

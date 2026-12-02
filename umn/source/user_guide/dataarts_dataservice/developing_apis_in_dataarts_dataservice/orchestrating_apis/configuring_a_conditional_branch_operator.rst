@@ -58,7 +58,7 @@ When defining the expression of a conditional branch, you need to configure a va
 -  **Node code**: It is dynamically allocated by the system and cannot be changed. You can click a node in the API orchestration canvas to view the node code and click |image1| to copy the node code.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236412.png
+   .. figure:: /_static/images/en-us_image_0000002586395351.png
       :alt: **Figure 1** Viewing the node code
 
       **Figure 1** Viewing the node code
@@ -103,4 +103,4 @@ For example, if there are three sequential nodes, A (entry API), B (common API),
 
    **${NormalApi_4246f|payload.data[0].name}**
 
-.. |image1| image:: /_static/images/en-us_image_0000002234084344.png
+.. |image1| image:: /_static/images/en-us_image_0000002555877776.png

@@ -20,7 +20,7 @@ Check whether the user has been added to the workspace. If not, perform the foll
 #. On the **Workspaces** page, locate a workspace and click **Edit** in the **Operation** column.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269116513.png
+   .. figure:: /_static/images/en-us_image_0000002555713384.png
       :alt: **Figure 1** Workspace Information dialog box
 
       **Figure 1** Workspace Information dialog box
@@ -28,7 +28,7 @@ Check whether the user has been added to the workspace. If not, perform the foll
 #. Click **Add** under **Workspace Members**. In the displayed **Add Member** dialog box, select **Add User** or **Add Group**, select a member account from the drop-down list, and select a role for it.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077296.png
+   .. figure:: /_static/images/en-us_image_0000002586392981.png
       :alt: **Figure 2** Adding a member
 
       **Figure 2** Adding a member

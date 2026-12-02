@@ -34,6 +34,7 @@ Unpublishing an API
 3. Choose **API Development** > **APIs**.
 4. Locate the row that contains the target API, choose **More** > **Unpublish**.
 5. In the displayed dialog box, select the time period where the API needs to be unpublished and click **OK**.
+6. Wait for the approval of the API suspension request.
 
    .. note::
 
@@ -59,10 +60,10 @@ Deleting APIs
 Related Operations
 ------------------
 
-Suspending APIs in batches: On the **APIs** page, select APIs, click **Batch Operation** above the list, and select **Suspend**.
+Suspending APIs in batches: On the **APIs** page on the Exclusive Edition console, select APIs, click **Batch Operation** above the list, and select **Suspend**.
 
 
-.. figure:: /_static/images/en-us_image_0000002269195549.png
+.. figure:: /_static/images/en-us_image_0000002555715470.png
    :alt: **Figure 1** Batch operation
 
    **Figure 1** Batch operation

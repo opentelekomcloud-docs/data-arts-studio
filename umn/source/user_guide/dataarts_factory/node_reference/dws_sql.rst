@@ -8,7 +8,7 @@ DWS SQL
 Functions
 ---------
 
-The DWS SQL node is used to transfer SQL statements to DWS.
+The DWS SQL node is used to transfer SQL statements to DWS. Data Warehouse Service (DWS) is an online data processing database that runs on the cloud architecture and platform.
 
 For details about how to use the DWS SQL operator, see :ref:`Developing a DWS SQL Job <dataartsstudio_01_0524>`.
 
@@ -35,13 +35,13 @@ Parameters
    |                        |                       |                                                                                                                                                                                                                                                                      |
    |                        |                       |    Click the text box under **SQL statement** and enter the SQL statement to be executed.                                                                                                                                                                            |
    |                        |                       |                                                                                                                                                                                                                                                                      |
-   |                        |                       | -  SQL Script                                                                                                                                                                                                                                                        |
+   |                        |                       | -  SQL script                                                                                                                                                                                                                                                        |
    |                        |                       |                                                                                                                                                                                                                                                                      |
-   |                        |                       |    Select a script to be executed. If the script is not created, create and develop the script by repeating steps :ref:`Creating a Script <dataartsstudio_01_0423>` and :ref:`Developing an SQL Script <dataartsstudio_01_0424>`.                                    |
+   |                        |                       |    Select a script to be executed. If no script is available, create and develop a script by referring to :ref:`Creating a Script <dataartsstudio_01_0423>` and :ref:`Developing an SQL Script <dataartsstudio_01_0424>`.                                            |
    |                        |                       |                                                                                                                                                                                                                                                                      |
    |                        |                       |    .. note::                                                                                                                                                                                                                                                         |
    |                        |                       |                                                                                                                                                                                                                                                                      |
-   |                        |                       |       If you select the SQL statement mode, the DataArts Factory module cannot parse the parameters contained in the SQL statement.                                                                                                                                  |
+   |                        |                       |       If you select **SQL Statement**, DataArts Factory cannot parse the parameters contained in the SQL statement you enter.                                                                                                                                        |
    +------------------------+-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Data Connection        | Yes                   | Data connection that is configured in the SQL script. The value can be changed.                                                                                                                                                                                      |
    +------------------------+-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -145,16 +145,16 @@ Parameters
    | View Details | Click |image13| to view details about the table created based on the output lineage.                                                                        |
    +--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-.. |image1| image:: /_static/images/en-us_image_0000002269204937.png
-.. |image2| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image3| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image4| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image5| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image6| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image7| image:: /_static/images/en-us_image_0000002269118733.png
-.. |image8| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image9| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image10| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image11| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image12| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image13| image:: /_static/images/en-us_image_0000002269118733.png
+.. |image1| image:: /_static/images/en-us_image_0000002555878210.png
+.. |image2| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image3| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image4| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image5| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image6| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image7| image:: /_static/images/en-us_image_0000002555877222.png
+.. |image8| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image9| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image10| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image11| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image12| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image13| image:: /_static/images/en-us_image_0000002555877222.png

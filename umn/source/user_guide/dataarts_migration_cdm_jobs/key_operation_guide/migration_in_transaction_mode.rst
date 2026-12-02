@@ -12,7 +12,7 @@ When a CDM job fails to be executed, CDM rolls back the data to the state before
 -  Parameter principle: If you set this parameter to **Yes**, CDM automatically creates a temporary table and imports the data to the temporary table. After the data is imported successfully, CDM migrates the data to the destination table in transaction mode of the database. If the import fails, the destination table is rolled back to the state before the job starts.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076628.png
+   .. figure:: /_static/images/en-us_image_0000002555875180.png
       :alt: **Figure 1** Migration in transaction mode
 
       **Figure 1** Migration in transaction mode

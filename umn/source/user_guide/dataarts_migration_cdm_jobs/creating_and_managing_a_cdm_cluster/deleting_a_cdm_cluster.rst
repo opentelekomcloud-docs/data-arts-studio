@@ -37,7 +37,7 @@ Deleting a Cluster
 3. Enter **DELETE** and click **Yes**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077736.png
+   .. figure:: /_static/images/en-us_image_0000002586555603.png
       :alt: **Figure 1** Deleting a cluster
 
       **Figure 1** Deleting a cluster

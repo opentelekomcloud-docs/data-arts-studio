@@ -36,7 +36,7 @@ WHERE Clause
 
    .. _dataartsstudio_01_0113__en-us_topic_0000001151779454_en-us_topic_0000001151619238_en-us_topic_0108275332_fig14550053112127:
 
-   .. figure:: /_static/images/en-us_image_0000002234240460.png
+   .. figure:: /_static/images/en-us_image_0000002586557493.png
       :alt: **Figure 1** Table data
 
       **Figure 1** Table data

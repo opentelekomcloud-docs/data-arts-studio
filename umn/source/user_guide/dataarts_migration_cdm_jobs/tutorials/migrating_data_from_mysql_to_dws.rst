@@ -130,7 +130,7 @@ Creating a Migration Job
 #. Choose **Table/File Migration** > **Create Job** to create a job for exporting data from the MySQL database to DWS.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234245436.jpg
+   .. figure:: /_static/images/en-us_image_0000002586558547.jpg
       :alt: **Figure 1** Creating a job for migrating data from MySQL to DWS
 
       **Figure 1** Creating a job for migrating data from MySQL to DWS
@@ -162,7 +162,7 @@ Creating a Migration Job
 
    .. _dataartsstudio_01_0101__en-us_topic_0284710798_fig1534811262293:
 
-   .. figure:: /_static/images/en-us_image_0000002269204877.png
+   .. figure:: /_static/images/en-us_image_0000002555878618.png
       :alt: **Figure 2** Table-to-table field mapping
 
       **Figure 2** Table-to-table field mapping

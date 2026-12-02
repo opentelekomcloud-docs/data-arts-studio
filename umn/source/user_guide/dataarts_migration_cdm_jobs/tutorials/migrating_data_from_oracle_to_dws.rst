@@ -52,7 +52,7 @@ Creating an Oracle Link
 #. Select **Oracle** and click **Next** to configure parameters for the link.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269203933.png
+   .. figure:: /_static/images/en-us_image_0000002555878060.png
       :alt: **Figure 1** Creating an Oracle link
 
       **Figure 1** Creating an Oracle link
@@ -138,7 +138,7 @@ Creating a Migration Job
 #. Choose **Table/File Migration** > **Create Job** to create a job for exporting data from the Oracle database to DWS.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269203941.jpg
+   .. figure:: /_static/images/en-us_image_0000002586557989.jpg
       :alt: **Figure 2** Creating a job for migrating data from Oracle to DWS
 
       **Figure 2** Creating a job for migrating data from Oracle to DWS
@@ -168,7 +168,7 @@ Creating a Migration Job
 
    .. _dataartsstudio_01_0133__en-us_topic_0000001193296031_fig1534811262293:
 
-   .. figure:: /_static/images/en-us_image_0000002234244496.png
+   .. figure:: /_static/images/en-us_image_0000002555718438.png
       :alt: **Figure 3** Table-to-table field mapping
 
       **Figure 3** Table-to-table field mapping

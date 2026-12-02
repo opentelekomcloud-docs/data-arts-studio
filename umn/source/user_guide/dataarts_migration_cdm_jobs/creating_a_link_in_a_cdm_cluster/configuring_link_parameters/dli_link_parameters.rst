@@ -32,7 +32,7 @@ When connecting CDM to DLI, configure the parameters as described in :ref:`Table
    |                       |                                                                                                                                                                                                                                                      |                       |
    |                       |    .. _dataartsstudio_01_0036__en-us_topic_0108275410_en-us_topic_0000001129241845_en-us_topic_0183643042_fig1552229194615:                                                                                                                          |                       |
    |                       |                                                                                                                                                                                                                                                      |                       |
-   |                       |    .. figure:: /_static/images/en-us_image_0000002269194761.png                                                                                                                                                                                      |                       |
+   |                       |    .. figure:: /_static/images/en-us_image_0000002586394921.png                                                                                                                                                                                      |                       |
    |                       |       :alt: **Figure 1** Clicking Create Access Key                                                                                                                                                                                                  |                       |
    |                       |                                                                                                                                                                                                                                                      |                       |
    |                       |       **Figure 1** Clicking Create Access Key                                                                                                                                                                                                        |                       |
@@ -56,6 +56,10 @@ When connecting CDM to DLI, configure the parameters as described in :ref:`Table
    +-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------+
    | Batch Size            | Number of rows written each time. When the number of rows written reaches the value of **Commit Size**, the rows will be committed to the database.                                                                                                  | 50000                 |
    +-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------+
+   | Link Attributes       | This parameter is optional. You can click **Add** to add attributes for the link to multiple specified data sources.                                                                                                                                 | ``-``                 |
+   |                       |                                                                                                                                                                                                                                                      |                       |
+   |                       | **jobTimeout**: DLI link timeout interval, in seconds                                                                                                                                                                                                |                       |
+   +-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------+
 
 .. _dataartsstudio_01_0036__en-us_topic_0108275410_section103343291605:
 
@@ -67,7 +71,7 @@ Adding an Authorization Policy for the *dli-trans\** Temporary Bucket
 #. In the navigation pane, choose **Permissions** > **Policies/Roles** and click **Create Custom Policy** in the upper right corner.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269114785.png
+   .. figure:: /_static/images/en-us_image_0000002555874978.png
       :alt: **Figure 2** Creating a custom policy
 
       **Figure 2** Creating a custom policy
@@ -148,7 +152,7 @@ Adding an Authorization Policy for the *dli-trans\** Temporary Bucket
       }
 
 
-   .. figure:: /_static/images/en-us_image_0000002234075564.png
+   .. figure:: /_static/images/en-us_image_0000002555715340.png
       :alt: **Figure 3** Creating custom policy **obs\_dli-trans**
 
       **Figure 3** Creating custom policy **obs\_dli-trans**
@@ -158,7 +162,7 @@ Adding an Authorization Policy for the *dli-trans\** Temporary Bucket
 #. In the navigation pane, choose **User Groups**, locate the user group to which the DLI link user using the AK/SK belongs, and click **Authorize** to assign the custom **obs\_dli-trans** policy to the user.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269114801.png
+   .. figure:: /_static/images/en-us_image_0000002586394949.png
       :alt: **Figure 4** Assigning the custom **obs\_dli-trans** policy to a user group
 
       **Figure 4** Assigning the custom **obs\_dli-trans** policy to a user group

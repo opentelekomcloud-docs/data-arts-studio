@@ -18,10 +18,10 @@ During this process, a relationship is formed between the data, and these relati
 
 .. _dataartsstudio_03_0011__en-us_topic_0000001119943056_fig1261773062414:
 
-.. figure:: /_static/images/en-us_image_0000002234076780.png
+.. figure:: /_static/images/en-us_image_0000002586392617.png
    :alt: **Figure 1** Data lineage example
 
    **Figure 1** Data lineage example
 
-.. |image1| image:: /_static/images/en-us_image_0000002269115993.png
-.. |image2| image:: /_static/images/en-us_image_0000002234236624.png
+.. |image1| image:: /_static/images/en-us_image_0000002586552571.png
+.. |image2| image:: /_static/images/en-us_image_0000002555872646.png

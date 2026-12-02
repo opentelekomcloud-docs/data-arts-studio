@@ -42,7 +42,7 @@ API orchestration supports five types of drag-and-drop operators: Entry API, Com
 -  An API workflow cannot have a ring structure or isolated operators. A maximum of 20 layers are supported.
 
 
-.. figure:: /_static/images/en-us_image_0000002269122033.png
+.. figure:: /_static/images/en-us_image_0000002555877504.png
    :alt: **Figure 1** API workflow orchestration page
 
    **Figure 1** API workflow orchestration page

@@ -62,7 +62,7 @@ Changing Concurrent Extractors
       =========== ================ =============================
 
 
-   .. figure:: /_static/images/en-us_image_0000002269116797.png
+   .. figure:: /_static/images/en-us_image_0000002586555827.png
       :alt: **Figure 1** Setting Maximum Concurrent Extractors for a CDM cluster
 
       **Figure 1** Setting Maximum Concurrent Extractors for a CDM cluster
@@ -75,7 +75,7 @@ Changing Concurrent Extractors
    d. If the destination is DLI, you are advised to set the number of concurrent extractors to 1. Otherwise, data may fail to be written.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077588.png
+   .. figure:: /_static/images/en-us_image_0000002555716278.png
       :alt: **Figure 2** Setting Concurrent Extractors for a job
 
       **Figure 2** Setting Concurrent Extractors for a job

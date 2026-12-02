@@ -38,7 +38,7 @@ Notes and Constraints
       duration: 60491ms //Total duration
       url_duration: 0ms //URL matching duration
       auth_duration: 70ms //Authentication duration
-      befor_sql_duration: 402ms //Preprocessing duration before SQL execution
+      before_sql_duration: 402ms //Preprocessing duration before SQL execution
       sql_duration: 60001ms //SQL execution duration
       after_sql_duration:18ms //Postprocessing duration after SQL execution
 
@@ -55,14 +55,14 @@ Obtaining API Information
 
 #. Obtain the URL, request method, and input parameters of the API to be called.
 
-   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters of the API.
+   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters.
 
    -  URL for calling the API: The exclusive edition supports both private and public IP addresses. To use the public IP address, you need to bind an EIP to the cluster during cluster creation. If you want to call an API in DataArts DataService Exclusive locally, you need to use a public IP address to ensure network connectivity.
 
    -  Input parameters: In this example, an API with various input parameter locations is created to describe how to enter various input parameters during an API call.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269123865.png
+      .. figure:: /_static/images/en-us_image_0000002586558215.png
          :alt: **Figure 1** Recording the URL, request method, and input parameters
 
          **Figure 1** Recording the URL, request method, and input parameters
@@ -86,7 +86,7 @@ Obtaining a Token
 
       -  **IAM endpoint** indicates the endpoint of IAM.
 
-         An endpoint is the **request address** for calling an API. Endpoints vary depending on services and regions. You can obtain endpoints from `Regions and Endpoints <https://docs.otc.t-systems.com/en-us/endpoint/index.html>`__.
+         An endpoint is the **request address** for calling an API. Endpoints vary depending on services and regions. You can obtain the endpoints of the service from `Regions and Endpoints <https://docs.otc.t-systems.com/en-us/endpoint/index.html>`__.
 
       -  **username** indicates the username, **domainname** indicates the account to which the user belongs, **\*******\*** indicates the login password, and **xxxxxxxxxxxxxxxxxx** indicates the project ID. To obtain the username, account name, and project ID, perform the following steps:
 
@@ -126,7 +126,7 @@ Obtaining a Token
       }
 
 
-   .. figure:: /_static/images/en-us_image_0000002234084656.png
+   .. figure:: /_static/images/en-us_image_0000002555718656.png
       :alt: **Figure 2** Obtaining a token by calling
 
       **Figure 2** Obtaining a token by calling
@@ -134,7 +134,7 @@ Obtaining a Token
 #. Obtain the value of **x-subject-token** in the response header, which is the user token. When calling an API, you can add the token to the request header to obtain the permission to call the API through identity authentication.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234084648.png
+   .. figure:: /_static/images/en-us_image_0000002555718652.png
       :alt: **Figure 3** Obtaining a token
 
       **Figure 3** Obtaining a token
@@ -151,7 +151,7 @@ Calling an API
    -  Request method and calling URL: Obtain them by referring to :ref:`Obtaining API Information <dataartsstudio_01_0357__section1922472723314>`. If input parameters include Path and Query parameters, you need to change the **{path}** variable in the API calling URL to the value of the Path parameter, and add the value of the Query parameter to the end of the API calling URL in the following format: ?\ **Query** **parameter name**\ =\ **Query parameter value**, for example, **?query=1** in this example.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269203925.png
+      .. figure:: /_static/images/en-us_image_0000002586558213.png
          :alt: **Figure 4** Request method and calling URL
 
          **Figure 4** Request method and calling URL
@@ -159,7 +159,7 @@ Calling an API
    -  **Params**: If the Query parameter has been added to the end of the calling URL in the ?\ **Query** **parameter name**\ =\ **Query parameter value** format, the value of **Query Params** is automatically generated. Otherwise, you need to enter a value.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269123857.png
+      .. figure:: /_static/images/en-us_image_0000002555878286.png
          :alt: **Figure 5** Params
 
          **Figure 5** Params
@@ -169,7 +169,7 @@ Calling an API
       -  (Optional) Pagination configuration: By default, the system assigns pagination data to the APIs created using configuration or a script/MyBatis. If you want to obtain specified pagination data, modify the following parameters. **pageSize** indicates the page size, and **pageNum** indicates the page number.
 
 
-         .. figure:: /_static/images/en-us_image_0000002234236796.png
+         .. figure:: /_static/images/en-us_image_0000002555875370.png
             :alt: **Figure 6** Pagination parameters
 
             **Figure 6** Pagination parameters
@@ -181,7 +181,7 @@ Calling an API
       -  (Optional) Sorting configuration: By default, the system provides the default sorting based on the ranking parameters. By default, the custom ranking mode is ascending. To change the sorting, modify the **pre_order_by** parameter. The value of **pre_order_by** is in either of the following formats: **Ranking parameter name**:ASC (ascending order) or **Ranking parameter name**:DESC (descending order). Separate multiple ranking parameter descriptions by semicolons (;).
 
 
-         .. figure:: /_static/images/en-us_image_0000002234076968.png
+         .. figure:: /_static/images/en-us_image_0000002555875376.png
             :alt: **Figure 7** Ranking parameters
 
             **Figure 7** Ranking parameters
@@ -202,7 +202,7 @@ Calling an API
       -  (Optional) Number of returned records: If **Return Total Records** is enabled during API creation, it takes a long time to obtain the total number of data records if the data table corresponding to the API contains a large amount of data. In this case, if you do not want the system to calculate and return the total number of data records during an API call, you can modify the **use_total_num** parameter. The **use_total_num** parameter specifies whether to calculate and return the total number of data records. If its value is **1**, the total number of data records is returned. If its value is not **1**, the total number of data records is not returned.
 
 
-         .. figure:: /_static/images/en-us_image_0000002269196241.png
+         .. figure:: /_static/images/en-us_image_0000002555715738.png
             :alt: **Figure 8** Number of returned records
 
             **Figure 8** Number of returned records
@@ -214,7 +214,7 @@ Calling an API
          By default, Postman automatically selects **Host** and generates a host value from the URI.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234084664.png
+      .. figure:: /_static/images/en-us_image_0000002555878288.png
          :alt: **Figure 9** Headers
 
          **Figure 9** Headers
@@ -222,7 +222,7 @@ Calling an API
    -  **Body**: Select the **raw** format and use braces (**{}**) to enclose a string in "**Body parameter name**":**Body parameter value** format, for example, **{"body":4}** in this example.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234244480.png
+      .. figure:: /_static/images/en-us_image_0000002586398255.png
          :alt: **Figure 10** Body
 
          **Figure 10** Body
@@ -234,7 +234,7 @@ Calling an API
       If the API call fails and message "Could not get any response" is displayed, disable **SSL certificate verification** or proxy as prompted, and try again.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196237.png
+   .. figure:: /_static/images/en-us_image_0000002555715736.png
       :alt: **Figure 11** Calling an API
 
       **Figure 11** Calling an API

@@ -1,20 +1,20 @@
-:original_name: dataartsstudio_07_012.html
+:original_name: dataartsstudio_07_029.html
 
-.. _dataartsstudio_07_012:
+.. _dataartsstudio_07_029:
 
 Permission Management
 =====================
 
-If you need to assign different permissions to employees in your enterprise to access your DataArts Studio resources, IAM is a good choice for fine-grained permissions management. IAM provides identity authentication, permissions management, and access control, helping you secure access to your resources.
+If you need to assign different permissions to employees in your enterprise to access your DataArts Studio resources, IAM is a good choice for fine-grained permissions management. IAM provides identity authentication, permissions management, and access control, helping you secure access to cloud resources.
 
-With IAM, you can use your account to create IAM users for your employees, and assign permissions to the users to control their access to specific resource types. For example, if you want to allow some software developers in your enterprise to use DataArts Studio resources but disallow them to delete workspaces or perform any high-risk operations, you can create IAM users for the software developers and grant them only the permissions required for using DataArts Studio resources.
+With IAM, you can use your cloud account to create IAM users for your employees, and assign permissions to the users to control their access to cloud resource types. For example, if you want to allow some software developers in your enterprise to use DataArts Studio resources but disallow them to delete workspaces or perform any high-risk operations, you can create IAM users for the software developers and grant them only the permissions required for using DataArts Studio resources.
 
 DataArts Studio Permissions
 ---------------------------
 
 New IAM users do not have any permissions assigned by default. You need to first add them to one or more groups and then attach policies or roles to these groups. After authorization, the users can perform specified operations.
 
-DataArts Studio is a project-level service deployed in specific physical regions. To assign permissions to a user group, specify the scope as region-specific projects and select projects for the permissions to take effect. If **All projects** is selected, the permissions will take effect for the user group in all region-specific projects. When accessing DataArts Studio, users need to switch to a region where they are authorized to use cloud services.
+DataArts Studio is a project-level service deployed in specific physical regions. To assign permissions to a user group, specify the scope as region-specific projects and select projects for the permissions to take effect. If the **All projects** option is selected, the permissions will take effect for the user group in all region-specific projects. When accessing DataArts Studio, users need to switch to a region where they are authorized to use cloud services.
 
 DataArts Studio **supports only system role-based authorization and does not support policy-based authorization.** To implement fine-grained permission control, DataArts Studio provides the capability of granting permissions to **system roles and workspace roles**. Specific operation permissions are granted to workspace roles, and workspace roles with different permissions can be customized.
 
@@ -25,16 +25,16 @@ DataArts Studio **supports only system role-based authorization and does not sup
    -  **IAM Roles**: IAM initially provides a coarse-grained authorization mechanism to define permissions based on users' job responsibilities. Only a limited number of service-level roles are available. However, traditional IAM roles are not an ideal choice for fine-grained authorization and secure access control.
    -  **IAM Policies**: A type of fine-grained authorization mechanism that defines permissions required to perform operations on specific cloud resources under certain conditions. This type of authorization is more flexible and is ideal for least privilege access.
 
-As shown in :ref:`Figure 1 <dataartsstudio_07_012__fig168744210348>` and :ref:`Table 1 <dataartsstudio_07_012__en-us_topic_0216589782_table12328929121518>` and :ref:`Table 1 <dataartsstudio_07_012__en-us_topic_0216589782_table12328929121518>`, the system-defined roles supported by DataArts Studio include DARTS Administrator and DARTS User. Workspace roles are based on the DARTS User. :ref:`Permissions <dataartsstudio_07_013>` lists the common operations supported by DataArts Studio and the permissions granted to each role. You can select roles as required.
+As shown in :ref:`Figure 1 <dataartsstudio_07_029__en-us_topic_0000001170850030_fig44221519122316>` and :ref:`Table 1 <dataartsstudio_07_029__en-us_topic_0216589782_table12328929121518>`, the system-defined roles supported by DataArts Studio include DARTS Administrator and DARTS User. Workspace roles are based on the DARTS User. :ref:`Permissions <dataartsstudio_07_013>` lists the common operations supported by DataArts Studio and the permissions granted to each role. You can select roles as required.
 
-.. _dataartsstudio_07_012__fig168744210348:
+.. _dataartsstudio_07_029__en-us_topic_0000001170850030_fig44221519122316:
 
-.. figure:: /_static/images/en-us_image_0000002390854012.png
+.. figure:: /_static/images/en-us_image_0000002555871710.png
    :alt: **Figure 1** Permission system
 
    **Figure 1** Permission system
 
-.. _dataartsstudio_07_012__en-us_topic_0216589782_table12328929121518:
+.. _dataartsstudio_07_029__en-us_topic_0216589782_table12328929121518:
 
 .. table:: **Table 1** DataArts Studio system-defined roles
 
@@ -62,13 +62,13 @@ As shown in :ref:`Figure 1 <dataartsstudio_07_012__fig168744210348>` and :ref:`T
 Roles or Policies for DataArts Studio Console
 ---------------------------------------------
 
-:ref:`Table 2 <dataartsstudio_07_012__table144002293016>` lists the permissions for the services on which DataArts Studio modules depend. You are advised to configure the minimum DataArts Studio-level permissions of dependent services for developers. :ref:`Table 3 <dataartsstudio_07_012__table11634122416156>` lists the minimum permissions for developers on the services on which DataArts Studio depends.
+:ref:`Table 2 <dataartsstudio_07_029__table144002293016>` lists the permissions for the services on which DataArts Studio modules depend. You are advised to configure the minimum DataArts Studio-level permissions of dependent services for developers. :ref:`Table 3 <dataartsstudio_07_029__table11634122416156>` lists the minimum permissions for developers on the services on which DataArts Studio depends.
 
 .. note::
 
    The DARTS Administrator and DARTS User already have the administrator permissions of dependent services. If the DARTS User role is assigned to a common user or user group, the common user or user group may have more permissions of dependent services than required. To prevent this risk, you can manually delete the permissions of dependent services from the user group after assigning the DARTS User role to the user group, and then assign the minimum permissions of dependent services to the user group.
 
-.. _dataartsstudio_07_012__table144002293016:
+.. _dataartsstudio_07_029__table144002293016:
 
 .. table:: **Table 2** Roles or policies for the services on which the DataArts Studio console depends on
 
@@ -580,7 +580,7 @@ Roles or Policies for DataArts Studio Console
    |                    | CDM               | Any CDM permission, for example, cdm:cluster:get | Manage DWS and MRS permissions.                                                                                                                                                                       |
    +--------------------+-------------------+--------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-.. _dataartsstudio_07_012__table11634122416156:
+.. _dataartsstudio_07_029__table11634122416156:
 
 .. table:: **Table 3** Minimum permissions for developers on the services on which DataArts Studio depends
 

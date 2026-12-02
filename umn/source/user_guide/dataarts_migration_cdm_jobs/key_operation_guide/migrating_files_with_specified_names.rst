@@ -13,6 +13,6 @@ When creating a table/file migration job, if the migration source is FTP, OBS, o
 
    #. CDM supports incremental file migration (by skipping repeated files), but does not support resumable transfer.
 
-      For example, if three files are to be migrated and the second file fails to be migrated due to the network fault. When the migration task is started again, the first file is skipped. The second file, however, cannot be migrated from the point where the fault occurs, but can only be migrated again.
+      For example, during the migration of three files, the second file fails to be migrated due to a network fault. When the migration task is started again, the first file is skipped. The second file, however, cannot be migrated from the point where the fault occurs, but can only be migrated again.
 
    #. During file migration, a single task supports millions of files. If there are too many files in the directory to be migrated, you are advised to split the files into different directories and create multiple tasks.

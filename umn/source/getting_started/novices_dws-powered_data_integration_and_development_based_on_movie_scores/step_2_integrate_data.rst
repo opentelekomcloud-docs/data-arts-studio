@@ -15,7 +15,7 @@ Migrating Data from OBS to DWS
 #. On the displayed **Cluster Management** page, click **Job Management** in the **Operation** column.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269129981.png
+   .. figure:: /_static/images/en-us_image_0000002586393505.png
       :alt: **Figure 1** Job Management
 
       **Figure 1** Job Management
@@ -26,64 +26,68 @@ Migrating Data from OBS to DWS
 
    .. table:: **Table 1** Parameter description
 
-      +-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
-      | Parameter             | Description                                                                                                                                                                                                                            | Example Value            |
-      +=======================+========================================================================================================================================================================================================================================+==========================+
-      | Name                  | Link name, which should be defined based on the data source type, so it is easier to remember what the link is for                                                                                                                     | obs_link                 |
-      +-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
-      | OBS Endpoint          | An endpoint is the **request address** for calling an API. Endpoints vary depending on services and regions. You can obtain the OBS bucket endpoint by either of the following means:                                                  | obs.myregion.mycloud.com |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | To obtain the endpoint of an OBS bucket, go to the OBS console and click the bucket name to go to its details page.                                                                                                                    |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | .. note::                                                                                                                                                                                                                              |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       |    -  If the CDM cluster and OBS bucket are not in the same region, the CDM cluster cannot access the OBS bucket.                                                                                                                      |                          |
-      |                       |    -  Do not change the password or user when the job is running. If you do so, the password will not take effect immediately and the job will fail.                                                                                   |                          |
-      +-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
-      | Port                  | Data transmission port. The HTTPS port number is 443 and the HTTP port number is 80.                                                                                                                                                   | 443                      |
-      +-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
-      | OBS Bucket Type       | Select a value from the drop-down list, generally, **Object Storage**.                                                                                                                                                                 | Object Storage           |
-      +-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
-      | AK                    | AK and SK are used to log in to the OBS server.                                                                                                                                                                                        | ``-``                    |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | You need to create an access key for the current account and obtain an AK/SK pair.                                                                                                                                                     |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | To obtain an access key, perform the following steps:                                                                                                                                                                                  |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | a. Log in to the management console, move the cursor to the username in the upper right corner, and select **My Credentials** from the drop-down list.                                                                                 |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | b. On the **My Credentials** page, choose **Access Keys**, and click **Create Access Key**. See :ref:`Figure 2 <dataartsstudio_04_0033__en-us_topic_0108275368_en-us_topic_0000001129241845_en-us_topic_0183643042_fig1552229194615>`. |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       |    .. _dataartsstudio_04_0033__en-us_topic_0108275368_en-us_topic_0000001129241845_en-us_topic_0183643042_fig1552229194615:                                                                                                            |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       |    .. figure:: /_static/images/en-us_image_0000002269129949.png                                                                                                                                                                        |                          |
-      |                       |       :alt: **Figure 2** Clicking Create Access Key                                                                                                                                                                                    |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       |       **Figure 2** Clicking Create Access Key                                                                                                                                                                                          |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | c. Click **OK** and save the access key file as prompted. The access key file will be saved to your browser's configured download location. Open the **credentials.csv** file to view **Access Key Id** and **Secret Access Key**.     |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       |    .. note::                                                                                                                                                                                                                           |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       |       -  Only two access keys can be added for each user.                                                                                                                                                                              |                          |
-      |                       |       -  To ensure access key security, the access key is automatically downloaded only when it is generated for the first time and cannot be obtained from the management console later. Keep them properly.                          |                          |
-      +-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
-      | SK                    |                                                                                                                                                                                                                                        | ``-``                    |
-      +-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
-      | Link Attributes       | (Optional) Displayed when you click **Show Advanced Attributes**.                                                                                                                                                                      | ``-``                    |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | You can click **Add** to add custom attributes for the link.                                                                                                                                                                           |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | Only **connectionTimeout**, **socketTimeout**, and **idleConnectionTime** are supported.                                                                                                                                               |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | The following are some examples:                                                                                                                                                                                                       |                          |
-      |                       |                                                                                                                                                                                                                                        |                          |
-      |                       | -  **socketTimeout**: timeout interval for data transmission at the socket layer, in milliseconds                                                                                                                                      |                          |
-      |                       | -  **connectionTimeout**: timeout interval for establishing an HTTP/HTTPS connection, in milliseconds                                                                                                                                  |                          |
-      +-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
+      +-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
+      | Parameter             | Description                                                                                                                                                                                                                                             | Example Value            |
+      +=======================+=========================================================================================================================================================================================================================================================+==========================+
+      | Name                  | Link name, which should be defined based on the data source type, so it is easier to remember what the link is for                                                                                                                                      | obs_link                 |
+      +-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
+      | OBS Endpoint          | An endpoint is the **request address** for calling an API. Endpoints vary depending on services and regions. You can obtain the OBS bucket endpoint by either of the following means:                                                                   | obs.myregion.mycloud.com |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | To obtain the endpoint of an OBS bucket, go to the OBS console and click the bucket name to go to its details page.                                                                                                                                     |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | .. note::                                                                                                                                                                                                                                               |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       |    -  If the CDM cluster and OBS bucket are not in the same region, the CDM cluster cannot access the OBS bucket.                                                                                                                                       |                          |
+      |                       |    -  Do not change the password or user when the job is running. If you do so, the password will not take effect immediately and the job will fail.                                                                                                    |                          |
+      +-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
+      | Port                  | Data transmission port. The HTTPS port number is 443 and the HTTP port number is 80.                                                                                                                                                                    | 443                      |
+      +-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
+      | OBS Bucket Type       | Select a value from the drop-down list, generally, **Object Storage**.                                                                                                                                                                                  | Object Storage           |
+      +-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
+      | AK                    | AK and SK are used to log in to the OBS server.                                                                                                                                                                                                         | ``-``                    |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | You need to create an access key for the current account and obtain an AK/SK pair.                                                                                                                                                                      |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | To obtain an access key, perform the following steps:                                                                                                                                                                                                   |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | a. Log in to the management console, move the cursor to the username in the upper right corner, and select **My Credentials** from the drop-down list.                                                                                                  |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | b. On the **My Credentials** page, choose **Access Keys**, and click **Create Access Key**. See :ref:`Figure 2 <dataartsstudio_04_0033__en-us_topic_0108275368_en-us_topic_0000001129241845_en-us_topic_0183643042_fig1552229194615>`.                  |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       |    .. _dataartsstudio_04_0033__en-us_topic_0108275368_en-us_topic_0000001129241845_en-us_topic_0183643042_fig1552229194615:                                                                                                                             |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       |    .. figure:: /_static/images/en-us_image_0000002555873516.png                                                                                                                                                                                         |                          |
+      |                       |       :alt: **Figure 2** Clicking Create Access Key                                                                                                                                                                                                     |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       |       **Figure 2** Clicking Create Access Key                                                                                                                                                                                                           |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | c. Click **OK** and save the access key file as prompted. The access key file will be saved to your browser's configured download location. Open the **credentials.csv** file to view **Access Key Id** and **Secret Access Key**.                      |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       |    .. note::                                                                                                                                                                                                                                            |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       |       -  Only two access keys can be added for each user.                                                                                                                                                                                               |                          |
+      |                       |       -  To ensure access key security, the access key is automatically downloaded only when it is generated for the first time and cannot be obtained from the management console later. Keep them properly.                                           |                          |
+      +-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
+      | SK                    |                                                                                                                                                                                                                                                         | ``-``                    |
+      +-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
+      | Link Attributes       | (Optional) Displayed when you click **Show Advanced Attributes**.                                                                                                                                                                                       | ``-``                    |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | You can click **Add** to add custom attributes for the link.                                                                                                                                                                                            |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | Currently, only the **file.gen.identifier.only.when.data.migrate** attribute can be configured. This attribute is used together with the **Job Success Marker File** parameter at the destination to specify whether to generate a success marker file. |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | The following are some examples:                                                                                                                                                                                                                        |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | -  If the value of this attribute is **true**, and the **Job Success Marker File** parameter is configured at the destination, the system checks whether data has been generated.                                                                       |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       |    -  If there is data, a marker file will be generated.                                                                                                                                                                                                |                          |
+      |                       |    -  If there is no data, no marker file will be generated.                                                                                                                                                                                            |                          |
+      |                       |                                                                                                                                                                                                                                                         |                          |
+      |                       | -  If the value of this attribute is **false**, and the **Job Success Marker File** parameter is configured at the destination, the system generates a marker file without checking whether there is data.                                              |                          |
+      +-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+
 
 
-   .. figure:: /_static/images/en-us_image_0000002269210081.png
+   .. figure:: /_static/images/en-us_image_0000002555713908.png
       :alt: **Figure 3** Creating an OBS link
 
       **Figure 3** Creating an OBS link
@@ -111,7 +115,7 @@ Migrating Data from OBS to DWS
       +-----------------+------------------------------------------------------------------------------------------------------------------------------+---------------+
 
 
-   .. figure:: /_static/images/en-us_image_0000002269129989.png
+   .. figure:: /_static/images/en-us_image_0000002555873544.png
       :alt: **Figure 4** Creating a DWS link
 
       **Figure 4** Creating a DWS link
@@ -121,7 +125,7 @@ Migrating Data from OBS to DWS
    After the links are created, click the **Table/File Migration** tab and then **Create Job**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234250600.png
+   .. figure:: /_static/images/en-us_image_0000002586393479.png
       :alt: **Figure 5** Creating a job
 
       **Figure 5** Creating a job
@@ -136,7 +140,7 @@ Migrating Data from OBS to DWS
 
       .. _dataartsstudio_04_0033__fig1596484125520:
 
-      .. figure:: /_static/images/en-us_image_0000002234090772.png
+      .. figure:: /_static/images/en-us_image_0000002555713880.png
          :alt: **Figure 6** Configuring job parameters
 
          **Figure 6** Configuring job parameters
@@ -150,7 +154,7 @@ Migrating Data from OBS to DWS
       -  **First N Rows As Header**: The default value is **No**. In this section, set this parameter to **Yes** and set **The Number of Header Rows** to **1**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234090800.png
+      .. figure:: /_static/images/en-us_image_0000002555713904.png
          :alt: **Figure 7** Source job advanced attributes
 
          **Figure 7** Source job advanced attributes
@@ -162,16 +166,16 @@ Migrating Data from OBS to DWS
       If they are different, you need to map the source fields with the destination fields by meaning. To map a field with another, move the cursor to the arrow start point of the source field. When **+** is displayed, hold down the mouse left button, move the cursor to the field with the same meaning as the source field, and release the mouse button.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269129973.png
+      .. figure:: /_static/images/en-us_image_0000002586553451.png
          :alt: **Figure 8** Field mapping
 
          **Figure 8** Field mapping
 
-   d. Configure **Retry upon Failure** , **Schedule Execution**, and advanced attributes. In this example, set **Write Dirty Data** to **Yes** and retain the default values for other parameters.
+   d. Configure **Retry upon Failure**, **Schedule Execution**, and advanced attributes. In this example, set **Write Dirty Data** to **Yes** and retain the default values for other parameters.
 
       .. _dataartsstudio_04_0033__fig11722466438:
 
-      .. figure:: /_static/images/en-us_image_0000002234250588.png
+      .. figure:: /_static/images/en-us_image_0000002586393469.png
          :alt: **Figure 9** Configuring the task
 
          **Figure 9** Configuring the task
@@ -196,7 +200,7 @@ Migrating Data from OBS to DWS
    On the **Table/File Migration** page, you can view the created job.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234250608.png
+   .. figure:: /_static/images/en-us_image_0000002586553439.png
       :alt: **Figure 10** Execution result of the migration job
 
       **Figure 10** Execution result of the migration job
@@ -204,7 +208,7 @@ Migrating Data from OBS to DWS
 #. Repeat :ref:`Step 6 <dataartsstudio_04_0033__li177321367537>` to :ref:`Step 8 <dataartsstudio_04_0033__li496910371143>` to create another migration job named **ratings_obs2dws** for migrating data in the **ratings.csv** file to the **ratings_item** table of DWS. After the job is successfully executed, the data migration is complete.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234250612.png
+   .. figure:: /_static/images/en-us_image_0000002586393491.png
       :alt: **Figure 11** Data migration result
 
       **Figure 11** Data migration result
@@ -226,7 +230,7 @@ Migrating Data from OBS to DWS
          SELECT * FROM ratings_item;
 
 
-   .. figure:: /_static/images/en-us_image_0000002234090760.png
+   .. figure:: /_static/images/en-us_image_0000002586553419.png
       :alt: **Figure 12** Viewing data in DWS tables
 
       **Figure 12** Viewing data in DWS tables

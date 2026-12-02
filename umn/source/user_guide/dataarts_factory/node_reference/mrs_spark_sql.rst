@@ -8,7 +8,9 @@ MRS Spark SQL
 Functions
 ---------
 
-The MRS Spark SQL node is used to execute a predefined SparkSQL statement on MRS.
+The MRS Spark SQL node is used to execute a predefined Spark SQL script in DataArts Factory.
+
+Spark is an open-source parallel data processing framework. It helps you easily and quickly develop big data applications and perform offline processing, stream processing, and interactive analysis on data.
 
 Parameters
 ----------
@@ -34,11 +36,9 @@ Parameters
    +-----------------------+-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | MRS Resource Queue    | No                    | Select a created MRS resource queue.                                                                                                                                                                                                                                 |
    |                       |                       |                                                                                                                                                                                                                                                                      |
-   |                       |                       | This parameter is mandatory if :ref:`Whether MRS Resource Queue Is Mandatory <dataartsstudio_01_04501__section146531751579>` is set to **Yes**.                                                                                                                      |
-   |                       |                       |                                                                                                                                                                                                                                                                      |
    |                       |                       | .. note::                                                                                                                                                                                                                                                            |
    |                       |                       |                                                                                                                                                                                                                                                                      |
-   |                       |                       |    -  If you have selected an MRS API connection, you can configure resources (such as threads, memory, CPUs, and MRS resource queues) specially for the Spark SQL job. However, you cannot do so if you have selected a proxy connection.                           |
+   |                       |                       |    -  If the data connection is a proxy connection, resources (such as threads, memory, and vCPUs) required by Spark SQL jobs cannot be configured independently. If the MRS API connection is used, resources can be configured independently..                     |
    |                       |                       |    -  Select a queue you configured based on :ref:`Configuring Queue Permissions <dataartsstudio_01_1162>` in DataArts Security. If you set multiple resource queues for this node, the resource queue you select here has the highest priority.                     |
    +-----------------------+-----------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Database              | Yes                   | Database that is configured in the SQL script. The value can be changed.                                                                                                                                                                                             |
@@ -53,7 +53,7 @@ Parameters
    |                       |                       |                                                                                                                                                                                                                                                                      |
    |                       |                       | .. note::                                                                                                                                                                                                                                                            |
    |                       |                       |                                                                                                                                                                                                                                                                      |
-   |                       |                       |    -  If you have selected an MRS API connection, you can configure resources (such as threads, memory, CPUs, and MRS resource queues) specially for the Spark SQL job. However, you cannot do so if you have selected a proxy connection.                           |
+   |                       |                       |    -  If the data connection is a proxy connection, resources (such as threads, memory, and vCPUs) required by Spark SQL jobs cannot be configured independently. If the MRS API connection is used, resources can be configured independently..                     |
    |                       |                       |    -  This parameter is mandatory if the cluster version is MRS 1.8.7 or later than MRS 2.0.1.                                                                                                                                                                       |
    |                       |                       |                                                                                                                                                                                                                                                                      |
    |                       |                       | For details about the program parameters of MRS SparkSQL jobs, see **Managing an Existing Cluster** > **Job Management** > **Running a SparkSQL Job** in the *MapReduce Service User Guide*.                                                                         |
@@ -146,16 +146,16 @@ Parameters
    | View Details | Click |image13| to view details about the table created based on the output lineage.                                                                        |
    +--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-.. |image1| image:: /_static/images/en-us_image_0000002269204937.png
-.. |image2| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image3| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image4| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image5| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image6| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image7| image:: /_static/images/en-us_image_0000002269118733.png
-.. |image8| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image9| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image10| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image11| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image12| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image13| image:: /_static/images/en-us_image_0000002269118733.png
+.. |image1| image:: /_static/images/en-us_image_0000002555878210.png
+.. |image2| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image3| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image4| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image5| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image6| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image7| image:: /_static/images/en-us_image_0000002555877222.png
+.. |image8| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image9| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image10| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image11| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image12| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image13| image:: /_static/images/en-us_image_0000002555877222.png

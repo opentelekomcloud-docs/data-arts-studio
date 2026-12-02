@@ -92,7 +92,7 @@ Creating an OBS Link
 #. Click **Job Management** in the **Operation** column of the CDM cluster. On the displayed page, click the **Links** tab and then **Create Link**. The **Select Connector** page is displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235252.png
+   .. figure:: /_static/images/en-us_image_0000002586554817.png
       :alt: **Figure 1** Selecting a connector type
 
       **Figure 1** Selecting a connector type
@@ -113,7 +113,7 @@ Creating an OBS Link
 
          .. _dataartsstudio_01_0100__en-us_topic_0284710796_en-us_topic_0123434187_en-us_topic_0108275445_en-us_topic_0000001129241845_en-us_topic_0183643042_fig1552229194615:
 
-         .. figure:: /_static/images/en-us_image_0000002269194761.png
+         .. figure:: /_static/images/en-us_image_0000002586394921.png
             :alt: **Figure 2** Clicking Create Access Key
 
             **Figure 2** Clicking Create Access Key
@@ -135,7 +135,7 @@ Creating a Migration Job
 #. Choose **Table/File Migration** > **Create Job** to create a job for exporting data from the MySQL database to OBS.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234237944.jpg
+   .. figure:: /_static/images/en-us_image_0000002586396503.jpg
       :alt: **Figure 3** Creating a job for migrating data from MySQL to OBS
 
       **Figure 3** Creating a job for migrating data from MySQL to OBS
@@ -164,7 +164,7 @@ Creating a Migration Job
 
    .. _dataartsstudio_01_0100__en-us_topic_0284710796_fig231883016327:
 
-   .. figure:: /_static/images/en-us_image_0000002269117305.jpg
+   .. figure:: /_static/images/en-us_image_0000002555716904.jpg
       :alt: **Figure 4** Table-to-file field mapping
 
       **Figure 4** Table-to-file field mapping

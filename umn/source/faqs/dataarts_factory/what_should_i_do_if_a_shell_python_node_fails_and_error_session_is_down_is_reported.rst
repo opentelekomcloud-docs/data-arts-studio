@@ -96,6 +96,6 @@ Solution
 
    |image3|
 
-.. |image1| image:: /_static/images/en-us_image_0000002269195801.png
-.. |image2| image:: /_static/images/en-us_image_0000002234236364.png
-.. |image3| image:: /_static/images/en-us_image_0000002269195813.png
+.. |image1| image:: /_static/images/en-us_image_0000002586552547.png
+.. |image2| image:: /_static/images/en-us_image_0000002555872628.png
+.. |image3| image:: /_static/images/en-us_image_0000002555713002.png

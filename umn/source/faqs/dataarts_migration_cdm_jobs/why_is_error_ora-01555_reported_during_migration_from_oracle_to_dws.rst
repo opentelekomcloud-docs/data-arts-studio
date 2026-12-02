@@ -12,7 +12,7 @@ When CDM is used to migrate Oracle data to DWS, an error is reported, as shown i
 
 .. _dataartsstudio_03_0071__en-us_topic_0000001163136563_fig1847421211579:
 
-.. figure:: /_static/images/en-us_image_0000002234240788.jpg
+.. figure:: /_static/images/en-us_image_0000002586394875.jpg
    :alt: **Figure 1** Symptom
 
    **Figure 1** Symptom

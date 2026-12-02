@@ -5,7 +5,7 @@
 (Optional) Defining a Workspace Role
 ====================================
 
-For IAM users with **DARTS User** account permissions, DataArts Studio workspace roles determine their permissions in workspaces. Preset roles include admin, developer, deployer, operator, and viewer. For details about the permissions of each role, see "Permissions" in *Service Overview*.
+For IAM users with non-**DARTS** **Administrator** or **Tenant Administrator** account permissions, DataArts Studio workspace roles determine their permissions in workspaces. Preset roles include admin, developer, deployer, operator, and viewer. For details about the permissions of each role, see "Permissions" in *Service Overview*.
 
 If the preset roles meet your needs, skip this section. Otherwise, create custom roles by following the instructions in this section.
 
@@ -17,7 +17,7 @@ Context
 Notes and Constraints
 ---------------------
 
--  Due to the constraints of the authentication cache mechanism, when the permissions of a custom role change, permissions of the members of the workspace that this role has been associated with will not be updated immediately. Instead, the updated permissions take effect six minutes after the workspace members with this role stop accessing the DataArts Studio console.
+-  Due to the constraints of the authentication cache mechanism, when the permissions of a custom role change, permissions of the members of the workspace that this role has been associated with will not be updated immediately. Instead, the updated permissions take effect 10 minutes after the workspace members with this role stop accessing the DataArts Studio console.
 -  A custom role with the same permissions as the workspace admin cannot perform some operations that can only be performed by the admin, for example, exporting all APIs in DataArts DataService.
 
 Procedure
@@ -29,7 +29,7 @@ Procedure
 
    -  **Role Name**: unique identifier of a custom role. You are advised to name the role to fit its application scenario and avoid any meaningless description.
    -  **Role Description**: description of the role, for example, the key permission differences between the role and preset roles
-   -  **Role Type**: Select a proper type based on where this role will be used. Role permissions differ in the simple and enterprise mode. For details about the enterprise mode, see :ref:`DataArts Studio Enterprise Mode Overview <dataartsstudio_01_5099>`.
+   -  **Role Type**: The permissions of roles in the simple mode are different from those in the enterprise mode. You need to select a role type based on the application scenario. For details about the enterprise mode, see :ref:`Enterprise Mode Overview <dataartsstudio_01_5099>`.
 
       -  If you want to use this role in a workspace in simple mode, select **DEV&PROD_CUSTOM**.
       -  If you want to use this role in the development environment of a workspace in enterprise mode, select **DEV_CUSTOM**.
@@ -42,7 +42,7 @@ Procedure
          When you create or edit a role, an error message indicating insufficient permissions may be displayed even if you have the **DARTS** **Administrator** or **Tenant Administrator** permissions. This may be caused by network constraints. You can change another network and try again.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234240220.png
+   .. figure:: /_static/images/en-us_image_0000002586396987.png
       :alt: **Figure 1** Creating a custom role
 
       **Figure 1** Creating a custom role
@@ -60,7 +60,7 @@ To address this issue, the administrator can create a custom role **Developer_Da
 
 #. Log in to the DataArts Studio console as user **DARTS** **Administrator** or **Tenant Administrator**. For details, see :ref:`Accessing the DataArts Studio Instance Console <dataartsstudio_01_0001>`.
 
-#. Click **Create**. In the displayed dialog box, set the following parameters:
+#. Go to the **Roles** page and click **Create**. In the displayed dialog box, set the following parameters:
 
    -  **Role Name**: Enter **Developer_DataService** (unique ID of the custom role).
    -  **Role Description**: Enter **This role is based on the developer role, and only the DataArts DataService permissions are retained.**
@@ -68,7 +68,7 @@ To address this issue, the administrator can create a custom role **Developer_Da
    -  **Reuse**: Select **developer**, deselect the **CREATE**, **DELETE**, **OPERATE**, and **EDIT** permissions of other modules, and retain all permissions of DataArts DataService and view permissions of other modules.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234080392.png
+   .. figure:: /_static/images/en-us_image_0000002586556941.png
       :alt: **Figure 2** Creating custom role Developer_DataService
 
       **Figure 2** Creating custom role Developer_DataService
@@ -94,7 +94,7 @@ To address this issue, the administrator can create a custom role **Developer_DD
    -  **Reuse**: Select **developer** and select **EDIT** in **DataArts Architecture** > **configuration**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269199661.png
+   .. figure:: /_static/images/en-us_image_0000002586396983.png
       :alt: **Figure 3** Creating custom role Developer_DDL
 
       **Figure 3** Creating custom role Developer_DDL

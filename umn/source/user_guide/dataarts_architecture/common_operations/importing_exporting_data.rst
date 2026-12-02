@@ -26,7 +26,7 @@ Importing a Table to a Logical Model
 #. In the dialog box displayed, click **ER Modeling Template**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234237920.png
+   .. figure:: /_static/images/en-us_image_0000002586396345.png
       :alt: **Figure 1** Import Table dialog box
 
       **Figure 1** Import Table dialog box
@@ -107,7 +107,7 @@ Importing a Table to a Logical Model
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Associate Data Standard           | The code of the data standard to be associated. If no data standard is available, create one. See :ref:`Creating Data Standards <dataartsstudio_01_0605>` for details.                                                                                          |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Field Tags                        | Tags to add to the field. Enter an existing tag or a new tag. You can add a tag on the **Tags** page of DataArts Catalog and go back to this page to select the tag. For details on how to add a tag, see :ref:`Managing Asset Tags <dataartsstudio_01_0810>`.  |
+      | Field Tags                        | Tags to add to the field. Enter an existing tag or a new tag.. You can add a tag on the **Tags** page of DataArts Catalog and go back to this page to select the tag. For details on how to add a tag, see :ref:`Managing Asset Tags <dataartsstudio_01_0810>`. |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | configs                           | Enter the name and value of the custom item in **Advanced Settings**.                                                                                                                                                                                           |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -173,7 +173,7 @@ Importing a Table to a Logical Model
 #. View the result on the **Last Import** tab page. If the import is successful, click **Close**. If the import fails, you can view the failure cause, correct the template file, and upload it again.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269117273.png
+   .. figure:: /_static/images/en-us_image_0000002555716746.png
       :alt: **Figure 2** Last Import tab page
 
       **Figure 2** Last Import tab page
@@ -193,7 +193,7 @@ Importing a Table to a Physical Model
 #. In the dialog box displayed, click **ER Modeling Template**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234237920.png
+   .. figure:: /_static/images/en-us_image_0000002586396345.png
       :alt: **Figure 3** Import Table dialog box
 
       **Figure 3** Import Table dialog box
@@ -302,29 +302,26 @@ Importing a Table to a Physical Model
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Associate Data Standard           | The code of the data standard to be associated. This field can be left blank. If no data standard is available, create one. For details, see :ref:`Creating Data Standards <dataartsstudio_01_0605>`.                                                           |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Field Tags                        | Tags to add to the field. Enter an existing tag or a new tag. You can add a tag on the **Tags** page of DataArts Catalog and go back to this page to select the tag. For details on how to add a tag, see :ref:`Managing Asset Tags <dataartsstudio_01_0810>`.  |
+      | Field Tags                        | Tags to add to the field. Enter an existing tag or a new tag.. You can add a tag on the **Tags** page of DataArts Catalog and go back to this page to select the tag. For details on how to add a tag, see :ref:`Managing Asset Tags <dataartsstudio_01_0810>`. |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | configs                           | Additional table configuration details stored in JSON format. The format is as follows:                                                                                                                                                                         |
       |                                   |                                                                                                                                                                                                                                                                 |
-      |                                   | {                                                                                                                                                                                                                                                               |
+      |                                   | .. code:: text                                                                                                                                                                                                                                                  |
       |                                   |                                                                                                                                                                                                                                                                 |
-      |                                   | "option_name1": "value",                                                                                                                                                                                                                                        |
-      |                                   |                                                                                                                                                                                                                                                                 |
-      |                                   | "option_name2": "value"                                                                                                                                                                                                                                         |
-      |                                   |                                                                                                                                                                                                                                                                 |
-      |                                   | \...                                                                                                                                                                                                                                                            |
-      |                                   |                                                                                                                                                                                                                                                                 |
-      |                                   | }                                                                                                                                                                                                                                                               |
+      |                                   |    {                                                                                                                                                                                                                                                            |
+      |                                   |    "option_name1": "value",                                                                                                                                                                                                                                     |
+      |                                   |    "option_name2": "value"                                                                                                                                                                                                                                      |
+      |                                   |    ......                                                                                                                                                                                                                                                       |
+      |                                   |    }                                                                                                                                                                                                                                                            |
       |                                   |                                                                                                                                                                                                                                                                 |
       |                                   | Example:                                                                                                                                                                                                                                                        |
       |                                   |                                                                                                                                                                                                                                                                 |
-      |                                   | {                                                                                                                                                                                                                                                               |
+      |                                   | .. code:: text                                                                                                                                                                                                                                                  |
       |                                   |                                                                                                                                                                                                                                                                 |
-      |                                   | "a1": "100",                                                                                                                                                                                                                                                    |
-      |                                   |                                                                                                                                                                                                                                                                 |
-      |                                   | "a2": "30"                                                                                                                                                                                                                                                      |
-      |                                   |                                                                                                                                                                                                                                                                 |
-      |                                   | }                                                                                                                                                                                                                                                               |
+      |                                   |    {                                                                                                                                                                                                                                                            |
+      |                                   |    "a1": "100",                                                                                                                                                                                                                                                 |
+      |                                   |    "a2": "30"                                                                                                                                                                                                                                                   |
+      |                                   |    }                                                                                                                                                                                                                                                            |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Version                           | This parameter is optional.                                                                                                                                                                                                                                     |
       +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -410,7 +407,7 @@ Exporting a Table or DDL
 #. On the displayed page, click the card of the target logical model, select an object in the subject directory, and choose **More** > **Import**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269117257.png
+   .. figure:: /_static/images/en-us_image_0000002555876366.png
       :alt: **Figure 4** Exporting a table or DDL
 
       **Figure 4** Exporting a table or DDL
@@ -420,7 +417,7 @@ Exporting a Table or DDL
    The exported Excel file can be imported.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269197361.png
+   .. figure:: /_static/images/en-us_image_0000002555716748.png
       :alt: **Figure 5** Exporting a table
 
       **Figure 5** Exporting a table
@@ -428,7 +425,7 @@ Exporting a Table or DDL
    When a DDL is exported, the DDL statements of the selected table are exported to TXT files.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234237908.png
+   .. figure:: /_static/images/en-us_image_0000002586396341.png
       :alt: **Figure 6** Exporting a DDL
 
       **Figure 6** Exporting a DDL
@@ -445,7 +442,7 @@ Importing/Exporting Dimensions
    #. Above the dimension list, choose **More** > **Import**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269197341.png
+      .. figure:: /_static/images/en-us_image_0000002586396337.png
          :alt: **Figure 7** Import Table dialog box
 
          **Figure 7** Import Table dialog box
@@ -490,7 +487,7 @@ Importing/Exporting Fact Tables
    #. Above the fact table list, choose **More** > **Import**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234078064.png
+      .. figure:: /_static/images/en-us_image_0000002555876370.png
          :alt: **Figure 8** Import Table dialog box
 
          **Figure 8** Import Table dialog box

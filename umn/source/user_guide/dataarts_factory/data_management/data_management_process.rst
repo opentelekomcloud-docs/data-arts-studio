@@ -23,7 +23,7 @@ The data management function helps you quickly establish data models and provide
 The following figure shows the process for using the data management function.
 
 
-.. figure:: /_static/images/en-us_image_0000002269200857.png
+.. figure:: /_static/images/en-us_image_0000002586397421.png
    :alt: **Figure 1** Data management process
 
    **Figure 1** Data management process
@@ -33,4 +33,4 @@ The following figure shows the process for using the data management function.
 #. If the connection type is DWS, create a database schema and a table. If the connection type is not DWS, create a table. For details, see :ref:`(Optional) Creating a Database Schema <dataartsstudio_01_0412>`.
 #. Create a table. For details, see :ref:`Creating a Table <dataartsstudio_01_0416>`.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234241420.png
+.. |image1| image:: /_static/images/en-us_image_0000002586557375.png

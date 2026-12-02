@@ -49,7 +49,7 @@ After you create or edit a dimension, you can manually synchronize the dimension
       In enterprise mode, you can choose to synchronize the table to the production or development environment. By default, they are synchronized to the production environment. If you do not choose an environment, the tables cannot be synchronized.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121417.png
+   .. figure:: /_static/images/en-us_image_0000002586557381.png
       :alt: **Figure 1** Synchronizing dimension tables
 
       **Figure 1** Synchronizing dimension tables
@@ -68,12 +68,12 @@ Associating a Dimension Table with a Quality Rule
 #. In the dimension table list, select the target dimension table, and click **Associate Rule**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242052.png
+   .. figure:: /_static/images/en-us_image_0000002586557383.png
       :alt: **Figure 2** Associating a dimension table with a quality rule
 
       **Figure 2** Associating a dimension table with a quality rule
 
-#. On the page displayed, set the parameters. After the configuration is complete, click **OK**.
+#. On the page displayed, set the parameters. Click **OK**.
 
    -  **Update Existing Rule**: If this option is selected, the newly added rule will overwrite the old rule.
    -  **Table Field**: This parameter applies to all fields by default. You can enter a regular expression to filter fields as required.
@@ -97,7 +97,7 @@ Associating a Single Field with a Quality Rule
 #. In the field list on the dimension table details page, click |image2| in the row of the target field to associate the field with a quality rule.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201465.png
+   .. figure:: /_static/images/en-us_image_0000002555717818.png
       :alt: **Figure 3** Associating a single field with a quality rule
 
       **Figure 3** Associating a single field with a quality rule
@@ -109,7 +109,7 @@ Associating a Single Field with a Quality Rule
    -  An alarm condition expression consists of alarm parameters and logical operators. When a quality job is running, the system calculates the result of the alarm condition expression and determines whether to trigger the alarm based on the result of the expression. If the expression result is **true**, the alarm will be triggered. Otherwise, no quality alarm will be triggered. In the **Associate Quality Rule** dialog box, the alarm parameters of each quality rule are displayed as buttons.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082168.png
+   .. figure:: /_static/images/en-us_image_0000002586557371.png
       :alt: **Figure 4** Adding a rule
 
       **Figure 4** Adding a rule
@@ -126,7 +126,7 @@ Associating Table Fields with a Quality Rule in Batches
 #. In the table field list on the dimension table details page, select the target table fields and click **Associate Rule**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121397.png
+   .. figure:: /_static/images/en-us_image_0000002555877446.png
       :alt: **Figure 5** Associating table fields with a quality rule
 
       **Figure 5** Associating table fields with a quality rule
@@ -138,7 +138,7 @@ Associating Table Fields with a Quality Rule in Batches
    -  An alarm condition expression consists of alarm parameters and logical operators. When a quality job is running, the system calculates the result of the alarm condition expression and determines whether to trigger the alarm based on the result of the expression. If the expression result is **true**, the alarm will be triggered. Otherwise, no quality alarm will be triggered. In the **Associate Quality Rule** dialog box, the alarm parameters of each quality rule are displayed as buttons.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241988.png
+   .. figure:: /_static/images/en-us_image_0000002555717808.png
       :alt: **Figure 6** Associating table fields with a quality rule
 
       **Figure 6** Associating table fields with a quality rule
@@ -146,7 +146,7 @@ Associating Table Fields with a Quality Rule in Batches
 #. (Optional) If you want to store anomaly data that does not comply with the preset rules in the exception table, enable **Anomaly Data Output Settings**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002548201495.png
+   .. figure:: /_static/images/en-us_image_0000002586557385.png
       :alt: **Figure 7** Enabling Anomaly Data Output Settings
 
       **Figure 7** Enabling Anomaly Data Output Settings
@@ -154,7 +154,7 @@ Associating Table Fields with a Quality Rule in Batches
    Click the pen icon next to **Anomaly Data Output Settings** and enable **Generate Anomaly Data**. The anomaly data will be stored in the specified database based on the settings.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242032.png
+   .. figure:: /_static/images/en-us_image_0000002586397423.png
       :alt: **Figure 8** Anomaly Data Output Settings
 
       **Figure 8** Anomaly Data Output Settings
@@ -170,7 +170,7 @@ Associating Table Fields with a Quality Rule in Batches
 #. (Optional) By default, the quality rule applies to the entire table. If you want to query data in specified partitions, set the where condition.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201489.png
+   .. figure:: /_static/images/en-us_image_0000002555877448.png
       :alt: **Figure 9** Where condition
 
       **Figure 9** Where condition
@@ -189,7 +189,7 @@ Dimensions in publishing review, published, or suspension review state cannot be
 #. In the dimension table list, select the target dimension table and click **Delete** above the list.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082208.png
+   .. figure:: /_static/images/en-us_image_0000002555717820.png
       :alt: **Figure 10** Deleting a dimension table
 
       **Figure 10** Deleting a dimension table
@@ -200,23 +200,28 @@ Viewing Dimension Table Details
 -------------------------------
 
 #. On the DataArts Architecture page, choose **Models** > **Dimensional Modeling** in the left navigation pane.
-#. Click the **Dimension Tables** tab.
-#. Click the name of a dimension table to go to its details page.
-#. View the basic information and fields of the dimension table. You can also configure anomaly data output settings.
 
-   a. Click **Modify** and enable **Generate Anomaly Data**. Anomaly data will be stored in the specified database based on the configured parameters.
-   b. **Database/Schema**: Enter the database or schema to which anomaly data will be stored.
-   c. Set **Table Prefix** and **Table Suffix**, which indicate the prefix and suffix of the table to which anomaly data will be stored.
+#. Click the **Dimension Tables** tab.
+
+#. Click the name of a dimension table to go to its details page.
+
+#. View the basic information and fields of the dimension table. On the **Table Fields** tab page of the details page, you can configure anomaly data output. Click **Anomaly Data Output Settings** and enable **Generate Anomaly Data**. After that, anomaly data will be stored in the specified database based on the configured parameters.
+
+   -  **Database/Schema**: Select a database or schema from the drop-down list.
+
+   -  **Custom Anomaly Table**: You can define an anomaly table by clicking **Add Table Prefix or Suffix** or **Select Existing Table**.
+
+      If you select **Add Table Prefix or Suffix**, set the prefix and suffix of the anomaly table. If you select **Select Existing Table**, select an existing table as the anomaly table.
 
       .. note::
 
          The prefix and suffix of the table can contain only letters, digits, and underscores (_).
 
-   d. Click |image4| to save the settings.
+   Click |image4| to save the settings.
 
 #. You can configure a where condition expression to filter fields.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269201505.png
-.. |image2| image:: /_static/images/en-us_image_0000002234082228.png
-.. |image3| image:: /_static/images/en-us_image_0000002269201445.png
-.. |image4| image:: /_static/images/en-us_image_0000002234242008.png
+.. |image1| image:: /_static/images/en-us_image_0000002586397431.png
+.. |image2| image:: /_static/images/en-us_image_0000002586397429.png
+.. |image3| image:: /_static/images/en-us_image_0000002555717814.png
+.. |image4| image:: /_static/images/en-us_image_0000002586397419.png

@@ -9,43 +9,55 @@ If the destination link of a job is a :ref:`DLI link <dataartsstudio_01_0036>`, 
 
 .. caution::
 
-   When data is migrated to DLI using CDM, DLI generates data files in the *dli-trans\** temporary OBS bucket. Therefore, you need to grant the user who uses the AK/SK the permissions to read and write the *dli-trans\** bucket and create directories. Otherwise, the migration will fail. For details about how to add permission policies for temporary bucket *dli-trans\**, see :ref:`Adding an Authorization Policy for the dli-trans* Temporary Bucket <dataartsstudio_01_0072__en-us_topic_0108275441_section4208185214711>`.
+   -  When data is migrated to DLI using CDM, DLI generates data files in the *dli-trans\** temporary OBS bucket. Therefore, you need to grant the user who uses the AK/SK the permissions to read and write the *dli-trans\** bucket and create directories. Otherwise, the migration will fail. For details about how to add permission policies for temporary bucket *dli-trans\**, see :ref:`Adding an Authorization Policy for the dli-trans* Temporary Bucket <dataartsstudio_01_0072__en-us_topic_0108275441_section4208185214711>`.
+   -  The lifecycle of a DLI bucket is two days by default. If a job runs for more than 48 hours, some data may be lost.
 
 .. _dataartsstudio_01_0072__en-us_topic_0108275441_table5046103815165:
 
 .. table:: **Table 1** Parameter description
 
-   +-------------------------------+--------------------------------------------------------------------------------------------------------------------------------+------------------------+
-   | Parameter                     | Description                                                                                                                    | Example Value          |
-   +===============================+================================================================================================================================+========================+
-   | Resource Queue                | Resource queue to which the destination table belongs                                                                          | cdm                    |
-   |                               |                                                                                                                                |                        |
-   |                               | The default queue of DLI cannot be used for migration jobs. You need to create a SQL queue in DLI.                             |                        |
-   +-------------------------------+--------------------------------------------------------------------------------------------------------------------------------+------------------------+
-   | Database Name                 | Name of the database to which data will be written                                                                             | dli                    |
-   +-------------------------------+--------------------------------------------------------------------------------------------------------------------------------+------------------------+
-   | Table Name                    | Name of the table to which data will be written                                                                                | car_detail             |
-   +-------------------------------+--------------------------------------------------------------------------------------------------------------------------------+------------------------+
-   | Clear Data Before Import      | Whether to clear data in the destination table before data import                                                              | No                     |
-   |                               |                                                                                                                                |                        |
-   |                               | If this parameter is set to **Yes**, data in the destination table will be cleared before the task is started.                 |                        |
-   +-------------------------------+--------------------------------------------------------------------------------------------------------------------------------+------------------------+
-   | Convert empty strings to null | If this parameter is set to **Yes**, an empty string is regarded as null.                                                      | No                     |
-   +-------------------------------+--------------------------------------------------------------------------------------------------------------------------------+------------------------+
-   | Data Clearing Mode            | This parameter is available when **Clear Data Before Import** is set to **Yes**.                                               | TRUNCATE               |
-   |                               |                                                                                                                                |                        |
-   |                               | **TRUNCATE**: deletes standard data.                                                                                           |                        |
-   |                               |                                                                                                                                |                        |
-   |                               | **INSERT_OVERWRITE**: overwrites existing data with inserted data.                                                             |                        |
-   |                               |                                                                                                                                |                        |
-   |                               | .. note::                                                                                                                      |                        |
-   |                               |                                                                                                                                |                        |
-   |                               |    If the source link is a Kafka link and **Clear Data Before Import** is set to **Yes**, **INSERT_OVERWRITE** is unavailable. |                        |
-   +-------------------------------+--------------------------------------------------------------------------------------------------------------------------------+------------------------+
-   | Partition                     | This parameter is available when **Clear Data Before Import** is set to **Yes**.                                               | year=2020,location=sun |
-   |                               |                                                                                                                                |                        |
-   |                               | When you enter partitions, data in these partitions will be cleared.                                                           |                        |
-   +-------------------------------+--------------------------------------------------------------------------------------------------------------------------------+------------------------+
+   +-------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+------------------------+
+   | Parameter                     | Description                                                                                                                       | Example Value          |
+   +===============================+===================================================================================================================================+========================+
+   | Resource Queue                | Resource queue to which the destination table belongs                                                                             | cdm                    |
+   |                               |                                                                                                                                   |                        |
+   |                               | The default queue of DLI cannot be used for migration jobs. You need to create a SQL queue in DLI.                                |                        |
+   +-------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+------------------------+
+   | Database Name                 | Name of the database to which data will be written                                                                                | dli                    |
+   +-------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+------------------------+
+   | Table Name                    | Name of the table to which data will be written                                                                                   | car_detail             |
+   +-------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+------------------------+
+   | Auto Table Creation           | This parameter is displayed when the source is JDBC.                                                                              | Auto creation          |
+   |                               |                                                                                                                                   |                        |
+   |                               | It indicates the table creation policy at the destination.                                                                        |                        |
+   |                               |                                                                                                                                   |                        |
+   |                               | -  Auto creation                                                                                                                  |                        |
+   |                               | -  Non-auto creation                                                                                                              |                        |
+   +-------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+------------------------+
+   | Clear Data Before Import      | Whether to clear data in the destination table before data import                                                                 | No                     |
+   |                               |                                                                                                                                   |                        |
+   |                               | If this parameter is set to **Yes**, data in the destination table will be cleared before the task is started.                    |                        |
+   +-------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+------------------------+
+   | Convert empty strings to null | If this parameter is set to **Yes**, an empty string is regarded as null.                                                         | No                     |
+   +-------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+------------------------+
+   | Data Clearing Mode            | This parameter is available when **Clear Data Before Import** is set to **Yes**.                                                  | TRUNCATE               |
+   |                               |                                                                                                                                   |                        |
+   |                               | -  **TRUNCATE**: The TRUNCATE statement is executed to clear DLI table partitions.                                                |                        |
+   |                               |                                                                                                                                   |                        |
+   |                               |    .. note::                                                                                                                      |                        |
+   |                               |                                                                                                                                   |                        |
+   |                               |       DLI Hudi tables do not support multi-concurrency.                                                                           |                        |
+   |                               |                                                                                                                                   |                        |
+   |                               | -  **INSERT_OVERWRITE**: Data is written in partition overwriting mode.                                                           |                        |
+   |                               |                                                                                                                                   |                        |
+   |                               |    .. note::                                                                                                                      |                        |
+   |                               |                                                                                                                                   |                        |
+   |                               |       If the source link is a Kafka link and **Clear Data Before Import** is set to **Yes**, **INSERT_OVERWRITE** is unavailable. |                        |
+   +-------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+------------------------+
+   | Partition                     | This parameter is available when **Clear Data Before Import** is set to **Yes**.                                                  | year=2020,location=sun |
+   |                               |                                                                                                                                   |                        |
+   |                               | When you enter partitions, data in these partitions will be cleared.                                                              |                        |
+   +-------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+------------------------+
 
 .. _dataartsstudio_01_0072__en-us_topic_0108275441_section4208185214711:
 
@@ -57,7 +69,7 @@ Adding an Authorization Policy for the *dli-trans\** Temporary Bucket
 #. In the navigation pane, choose **Permissions** > **Policies/Roles** and click **Create Custom Policy** in the upper right corner.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269114785.png
+   .. figure:: /_static/images/en-us_image_0000002555874978.png
       :alt: **Figure 1** Creating a custom policy
 
       **Figure 1** Creating a custom policy
@@ -138,7 +150,7 @@ Adding an Authorization Policy for the *dli-trans\** Temporary Bucket
       }
 
 
-   .. figure:: /_static/images/en-us_image_0000002234075564.png
+   .. figure:: /_static/images/en-us_image_0000002555715340.png
       :alt: **Figure 2** Creating custom policy **obs\_dli-trans**
 
       **Figure 2** Creating custom policy **obs\_dli-trans**
@@ -148,7 +160,7 @@ Adding an Authorization Policy for the *dli-trans\** Temporary Bucket
 #. In the navigation pane, choose **User Groups**, locate the user group to which the DLI link user using the AK/SK belongs, and click **Authorize** to assign the custom **obs\_dli-trans** policy to the user.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269114801.png
+   .. figure:: /_static/images/en-us_image_0000002586394949.png
       :alt: **Figure 3** Assigning the custom **obs\_dli-trans** policy to a user group
 
       **Figure 3** Assigning the custom **obs\_dli-trans** policy to a user group

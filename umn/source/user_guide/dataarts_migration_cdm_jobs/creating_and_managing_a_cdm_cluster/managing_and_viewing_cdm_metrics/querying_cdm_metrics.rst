@@ -31,7 +31,7 @@ Procedure
 #. On the CDM monitoring page, you can view the graphs of all monitoring metrics.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234238204.png
+   .. figure:: /_static/images/en-us_image_0000002555716812.png
       :alt: **Figure 1** Querying Metrics
 
       **Figure 1** Querying Metrics
@@ -40,4 +40,4 @@ Procedure
 
 #. You can select a time period in the upper left corner to view metric changes in this time period.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234078364.png
+.. |image1| image:: /_static/images/en-us_image_0000002555716810.png

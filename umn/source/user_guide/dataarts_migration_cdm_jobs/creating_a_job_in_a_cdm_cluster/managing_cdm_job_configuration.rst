@@ -61,7 +61,7 @@ By setting appropriate values for the **Concurrent Extractors** and **Maximum Co
 Scheduled Backup/Restoration
 ----------------------------
 
-This function depends on the OBS service. Backup files cannot be automatically aged. You need to manually delete backup files on a regular basis.
+This function depends on the OBS service. Backup files cannot be automatically aged. You need to manually delete them on a regular basis.
 
 -  Prerequisites
 
@@ -87,7 +87,7 @@ This function depends on the OBS service. Backup files cannot be automatically a
       |                              | -  **Week**: The backup is performed at 00:00:00 every Monday.                                                                                                       |                       |
       |                              | -  **Month**: The backup is performed at 00:00:00 on the first day of each month.                                                                                    |                       |
       +------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------+
-      | OBS Link for Writing Backups | Link used to back up jobs to OBS buckets. Select a link you have created on the **Links** page.                                                                      | obslink               |
+      | OBS Link for Writing Backups | Link used to back up jobs to OBS. Select a link you have created on the **Links** page.                                                                              | obs_link              |
       +------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------+
       | OBS Bucket                   | OBS bucket where backup files are stored                                                                                                                             | cdm                   |
       +------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------+
@@ -96,7 +96,7 @@ This function depends on the OBS service. Backup files cannot be automatically a
 
 -  Restoring jobs
 
-   If automatic backup has been performed, the backup list is displayed on the **Configuration Management** tab page. The OBS buckets where the backup files reside, backup paths, and backup time are displayed.
+   If automatic backup has been performed, the backup list is displayed on the **Configuration Management** tab page. The OBS buckets where the backup files reside, backup paths and backup time are displayed.
 
    You can click **Restore Backup** in the **Operation** column of the backup list to restore the CDM jobs.
 

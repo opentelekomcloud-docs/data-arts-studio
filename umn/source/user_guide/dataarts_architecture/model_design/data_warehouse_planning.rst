@@ -48,7 +48,7 @@ You can create data warehouse layers that suit your business scenarios. The proc
       **Add to front** or **Add to Back** indicates that the new data warehouse layer is in front of or after the current data warehouse layer.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076168.png
+   .. figure:: /_static/images/en-us_image_0000002555875096.png
       :alt: **Figure 1** Creating a data warehouse layer
 
       **Figure 1** Creating a data warehouse layer
@@ -56,7 +56,7 @@ You can create data warehouse layers that suit your business scenarios. The proc
 #. Set parameters for the data warehouse layer.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236016.png
+   .. figure:: /_static/images/en-us_image_0000002586395059.png
       :alt: **Figure 2** Setting parameters for the data warehouse layer
 
       **Figure 2** Setting parameters for the data warehouse layer
@@ -104,7 +104,7 @@ Creating a Model
 #. In the displayed **Create Model** dialog box, set required parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234076180.png
+   .. figure:: /_static/images/en-us_image_0000002555715462.png
       :alt: **Figure 3** Creating a model
 
       **Figure 3** Creating a model
@@ -153,4 +153,4 @@ Creating a Model
       -  Click **Edit** to modify the parameters of a data warehouse model. For example, you can set **Data Warehouse Layer** of a model to **DWI**, **SDI**, or a custom data warehouse layers. **Data Connection Type** cannot be modified.
       -  Click **Delete** to delete a data warehouse model. Deleted models cannot be recovered. Exercise caution when performing this operation. The model cannot be deleted if it contains tables.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269195481.png
+.. |image1| image:: /_static/images/en-us_image_0000002555715464.png

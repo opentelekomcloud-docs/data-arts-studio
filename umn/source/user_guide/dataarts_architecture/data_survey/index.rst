@@ -7,7 +7,7 @@ Data Survey
 
 -  :ref:`Designing Processes <dataartsstudio_01_0631>`
 -  :ref:`Designing Subjects <dataartsstudio_01_0603>`
--  :ref:`Logical Models <dataartsstudio_01_0540>`
+-  :ref:`Logical Modeling <dataartsstudio_01_0664>`
 
 .. toctree::
    :maxdepth: 1
@@ -15,4 +15,4 @@ Data Survey
 
    designing_processes
    designing_subjects
-   logical_models
+   logical_modeling/index

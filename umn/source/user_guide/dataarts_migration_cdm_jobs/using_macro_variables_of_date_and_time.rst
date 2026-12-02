@@ -134,7 +134,7 @@ After the macro definition conversion, this job indicates that data in table **S
 
 .. _dataartsstudio_01_0114__en-us_topic_0000001197659211_en-us_topic_0000001197658799_en-us_topic_0108275294_fig37004875105035:
 
-.. figure:: /_static/images/en-us_image_0000002234238916.png
+.. figure:: /_static/images/en-us_image_0000002555876328.png
    :alt: **Figure 1** Setting **Table Name** and **Write Directory** to a time and date macro variable
 
    **Figure 1** Setting **Table Name** and **Write Directory** to a time and date macro variable
@@ -148,7 +148,7 @@ Time and Date Macro Variables in the Where Clause
 
 .. _dataartsstudio_01_0114__en-us_topic_0000001197659211_en-us_topic_0000001197658799_en-us_topic_0108275294_fig14550053112127:
 
-.. figure:: /_static/images/en-us_image_0000002269118281.png
+.. figure:: /_static/images/en-us_image_0000002555716704.png
    :alt: **Figure 2** Table data
 
    **Figure 2** Table data

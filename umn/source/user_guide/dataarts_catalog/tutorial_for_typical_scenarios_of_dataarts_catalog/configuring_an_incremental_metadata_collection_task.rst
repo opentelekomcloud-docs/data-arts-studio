@@ -28,7 +28,7 @@ If you only want to collect table 4 in the preceding figure, perform the followi
 #. Configure parameters for the task.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234081576.png
+   .. figure:: /_static/images/en-us_image_0000002555717706.png
       :alt: **Figure 1** Configuring task information
 
       **Figure 1** Configuring task information
@@ -36,7 +36,7 @@ If you only want to collect table 4 in the preceding figure, perform the followi
 #. Click **Next** and set scheduling parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241412.png
+   .. figure:: /_static/images/en-us_image_0000002586557265.png
       :alt: **Figure 2** Configuring scheduling parameters
 
       **Figure 2** Configuring scheduling parameters
@@ -66,7 +66,7 @@ If you want to collect all tables in the preceding figure, perform the following
 #. Configure parameters for the task.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200841.png
+   .. figure:: /_static/images/en-us_image_0000002586557267.png
       :alt: **Figure 3** Configuring task information
 
       **Figure 3** Configuring task information
@@ -74,7 +74,7 @@ If you want to collect all tables in the preceding figure, perform the following
 #. Click **Next** and set scheduling parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241436.png
+   .. figure:: /_static/images/en-us_image_0000002586397311.png
       :alt: **Figure 4** Configuring scheduling parameters
 
       **Figure 4** Configuring scheduling parameters
@@ -104,7 +104,7 @@ If you want to collect table 1, 2, and 3 in the preceding figure, perform the fo
 #. Configure parameters for the task.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269120805.png
+   .. figure:: /_static/images/en-us_image_0000002586397307.png
       :alt: **Figure 5** Configuring task information
 
       **Figure 5** Configuring task information
@@ -112,7 +112,7 @@ If you want to collect table 1, 2, and 3 in the preceding figure, perform the fo
 #. Click **Next** and set scheduling parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241428.png
+   .. figure:: /_static/images/en-us_image_0000002586397309.png
       :alt: **Figure 6** Configuring scheduling parameters
 
       **Figure 6** Configuring scheduling parameters
@@ -142,7 +142,7 @@ If you want to delete table1, perform the following steps:
 #. Configure parameters for the task.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200865.png
+   .. figure:: /_static/images/en-us_image_0000002555717710.png
       :alt: **Figure 7** Configuring task information
 
       **Figure 7** Configuring task information
@@ -150,7 +150,7 @@ If you want to delete table1, perform the following steps:
 #. Click **Next** and set scheduling parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269200849.png
+   .. figure:: /_static/images/en-us_image_0000002555877334.png
       :alt: **Figure 8** Configuring scheduling parameters
 
       **Figure 8** Configuring scheduling parameters

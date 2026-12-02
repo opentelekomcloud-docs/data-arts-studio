@@ -33,7 +33,7 @@ Changing the API Visibility Scope Using the **Display** Function
    c. On the **API Credentials** page, obtain the account name, account ID, IAM username, and IAM user ID, and obtain the project and its ID from the project list.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269204269.png
+   .. figure:: /_static/images/en-us_image_0000002586557879.png
       :alt: **Figure 1** Display API
 
       **Figure 1** Display API

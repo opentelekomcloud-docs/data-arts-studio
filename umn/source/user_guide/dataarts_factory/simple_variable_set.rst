@@ -15,7 +15,7 @@ Currently, the system supports the customization of three types of parameters: s
 
    .. important::
 
-      To use simple variable sets, you must enable this function by referring to :ref:`Configuring a Default Item > Use Simple Variable Set <dataartsstudio_01_04501__section12475339019>`.
+      To use simple variable sets, you must enable this function by referring to :ref:`Configuring a Default Item \> Use Simple Variable Set <dataartsstudio_01_04501__section12475339019>`.
 
 Service Date Parameter
 ----------------------

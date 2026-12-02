@@ -23,7 +23,7 @@ Manually create a lookup table. You can also add table records after creating a 
 #. Select a directory from the directory tree on the **Lookup Tables** page, and then click |image1| to create a directory under the selected directory. When creating a directory for the first time, you can create a directory under the root directory.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121253.png
+   .. figure:: /_static/images/en-us_image_0000002555877300.png
       :alt: **Figure 1** Lookup Tables page
 
       **Figure 1** Lookup Tables page
@@ -31,20 +31,22 @@ Manually create a lookup table. You can also add table records after creating a 
 #. In the dialog box displayed, set the parameters and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201313.png
+   .. figure:: /_static/images/en-us_image_0000002586557239.png
       :alt: **Figure 2** Create Directory dialog box
 
       **Figure 2** Create Directory dialog box
 
    .. table:: **Table 1** Directory parameters
 
-      +--------------------+-------------------------------------------------------------------+
-      | Parameter          | Description                                                       |
-      +====================+===================================================================+
-      | \*Name             | The following characters are not allowed: / \\ < > .              |
-      +--------------------+-------------------------------------------------------------------+
-      | \*Select Directory | Select an existing directory, and create a subdirectory under it. |
-      +--------------------+-------------------------------------------------------------------+
+      +----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Parameter            | Description                                                                                                                                                                                          |
+      +======================+======================================================================================================================================================================================================+
+      | \*Name               | The following characters are not allowed: / \\ < >.                                                                                                                                                  |
+      +----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | \*Directory Name(En) | Directory name in English. The system can automatically generate an English directory name based on the configured :ref:`Naming Dictionary <dataartsstudio_01_0648>` using the translation function. |
+      +----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | \*Select Directory   | Select an existing directory, and create a subdirectory under it.                                                                                                                                    |
+      +----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 #. Select the directory you created in the directory tree and click **Add** to create a lookup table.
 
@@ -53,31 +55,31 @@ Manually create a lookup table. You can also add table records after creating a 
    In the **Table Details** area, set the parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241956.png
+   .. figure:: /_static/images/en-us_image_0000002586557251.png
       :alt: **Figure 3** Table Details area
 
       **Figure 3** Table Details area
 
    .. table:: **Table 2** Parameters
 
-      +-----------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Parameter                         | Description                                                                                                                                                                                       |
-      +===================================+===================================================================================================================================================================================================+
-      | \*Table Name                      | Name of the lookup table to create.                                                                                                                                                               |
-      |                                   |                                                                                                                                                                                                   |
-      |                                   | Newline characters and the following characters are not allowed: \\ < > % " ' ;                                                                                                                   |
-      +-----------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | \*Table Code                      | The code of the lookup table to create. You can select **Auto Generate** or **Custom** (enter a custom code). It must start with a letter. Only letters, digits, and underscores (_) are allowed. |
-      |                                   |                                                                                                                                                                                                   |
-      |                                   | The system can automatically generate the table code through translation based on a configured naming dictionary.                                                                                 |
-      +-----------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-      | Description                       | A description of the lookup table. Up to 600 characters are supported.                                                                                                                            |
-      +-----------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Parameter                         | Description                                                                                                                                                                                                                              |
+      +===================================+==========================================================================================================================================================================================================================================+
+      | \*Table Name                      | Name of the lookup table to create.                                                                                                                                                                                                      |
+      |                                   |                                                                                                                                                                                                                                          |
+      |                                   | Newline characters and the following characters are not allowed: \\ < > % " ' ;                                                                                                                                                          |
+      +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | \*Table Code                      | The code of the lookup table to create. You can select **Auto Generate** or **Custom** (enter a custom code). It must start with a letter. Only letters, digits, and underscores (_) are allowed.                                        |
+      |                                   |                                                                                                                                                                                                                                          |
+      |                                   | If this parameter is set to Custom, the system automatically encodes the code based on the configured :ref:`Naming Dictionary <dataartsstudio_01_0648>` using the translation function to generate the English name of the lookup table. |
+      +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Description                       | A description of the lookup table. Up to 600 characters are supported.                                                                                                                                                                   |
+      +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
    In the **Field Inputs** area, click **Add** or |image2| to add new fields, and click |image3| to delete unnecessary fields.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201389.png
+   .. figure:: /_static/images/en-us_image_0000002555717690.png
       :alt: **Figure 4** Field Inputs area
 
       **Figure 4** Field Inputs area
@@ -104,7 +106,7 @@ Input values in the created lookup tables.
 #. On the page displayed, click **Add**. In the dialog box displayed, set the parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241932.png
+   .. figure:: /_static/images/en-us_image_0000002555877314.png
       :alt: **Figure 5** Inputting a value
 
       **Figure 5** Inputting a value
@@ -121,7 +123,7 @@ You can import a new lookup table or import lookup table records in batches to a
 #. On the page displayed, select a directory, and choose **More** > **Import**. You can also right-click the selected directory and choose **Import**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121301.png
+   .. figure:: /_static/images/en-us_image_0000002586557245.png
       :alt: **Figure 6** Lookup Tables page
 
       **Figure 6** Lookup Tables page
@@ -129,7 +131,7 @@ You can import a new lookup table or import lookup table records in batches to a
 #. In the **Import Lookup Table** dialog box displayed, set the parameters, and click **Upload**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082056.png
+   .. figure:: /_static/images/en-us_image_0000002555717676.png
       :alt: **Figure 7** Import Lookup Table dialog box
 
       **Figure 7** Import Lookup Table dialog box
@@ -245,12 +247,14 @@ With reverse databases, you can import one or more created database tables from 
       |                                   | -  **Overwrite**: If you select this option, tables are imported to the lookup table directory and table data is imported as well during database reverse.                                                                                                                                                                 |
       +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | \*Data Table                      | You can select one or more data tables to import.                                                                                                                                                                                                                                                                          |
+      |                                   |                                                                                                                                                                                                                                                                                                                            |
+      |                                   | If you select **Partial**, you can enter multiple table names and separate them with semicolons (;) to filter tables. The name can contain a maximum of 2,000 characters. A maximum of 20 records can be returned at a time.                                                                                               |
       +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 #. You can view the result on the **Last Reverse** tab page. If the reverse operation is successful, click **Close**. If the reverse operation fails, you can view the failure cause. After the fault is rectified, select the table again and click **Reverse** to retry.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241872.png
+   .. figure:: /_static/images/en-us_image_0000002555717672.png
       :alt: **Figure 8** Last Reverse tab page
 
       **Figure 8** Last Reverse tab page
@@ -268,7 +272,7 @@ When exporting a lookup table, ensure that the table name contains no more than 
       In the lookup table list, select the target lookup table and choose **More** > **Export**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234082108.png
+      .. figure:: /_static/images/en-us_image_0000002555717688.png
          :alt: **Figure 9** Lookup table list
 
          **Figure 9** Lookup table list
@@ -278,7 +282,7 @@ When exporting a lookup table, ensure that the table name contains no more than 
       Right-click a directory in the directory tree and choose **Export**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269201369.png
+      .. figure:: /_static/images/en-us_image_0000002555717686.png
          :alt: **Figure 10** Directories storing exported lookup tables
 
          **Figure 10** Directories storing exported lookup tables
@@ -302,7 +306,7 @@ A directory or its subdirectories that contain a lookup table cannot be deleted.
 #. Right-click a directory in the directory tree and choose **Delete**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082072.png
+   .. figure:: /_static/images/en-us_image_0000002586397283.png
       :alt: **Figure 11** Managing lookup table directories
 
       **Figure 11** Managing lookup table directories
@@ -324,7 +328,7 @@ On the DataArts Architecture page, choose **Standards** > **Lookup Tables** in t
    -  A common workspace has the edit permission of only the lookup tables and directories created in the same workspace, and can view indexes in the **public workspace** rather than perform any operation on the lookup tables and directories in the **public workspace**.
 
 
-.. figure:: /_static/images/en-us_image_0000002234241914.png
+.. figure:: /_static/images/en-us_image_0000002586557243.png
    :alt: **Figure 12** Managing lookup tables
 
    **Figure 12** Managing lookup tables
@@ -349,6 +353,6 @@ On the DataArts Architecture page, choose **Standards** > **Lookup Tables** in t
 
    In the lookup table list, locate a lookup table, click **More** in the **Operation** column, and select **View History** from the drop-down list. Then you can view the publish history and changes of the lookup table, and compare different versions of it.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234241896.png
-.. |image2| image:: /_static/images/en-us_image_0000002234082128.png
-.. |image3| image:: /_static/images/en-us_image_0000002269121341.png
+.. |image1| image:: /_static/images/en-us_image_0000002586397281.png
+.. |image2| image:: /_static/images/en-us_image_0000002555877320.png
+.. |image3| image:: /_static/images/en-us_image_0000002555877322.png

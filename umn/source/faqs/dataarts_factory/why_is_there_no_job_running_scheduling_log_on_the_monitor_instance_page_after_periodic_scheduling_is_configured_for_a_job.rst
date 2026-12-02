@@ -16,7 +16,7 @@ Solution
 #. On the DataArts Factory page, choose **Monitoring** > **Job Monitoring** to check whether the target job is being scheduled. A job can be scheduled only within the scheduling period.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077100.png
+   .. figure:: /_static/images/en-us_image_0000002586392685.png
       :alt: **Figure 1** Viewing the job scheduling status
 
       **Figure 1** Viewing the job scheduling status

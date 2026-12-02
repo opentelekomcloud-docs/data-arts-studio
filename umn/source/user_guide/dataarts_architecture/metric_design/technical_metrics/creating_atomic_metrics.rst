@@ -52,7 +52,7 @@ Creating and Publishing an Atomic Metric
 #. On the **Create Atomic Metric** page, set the parameters described in :ref:`Table 1 <dataartsstudio_01_0616__table1288254693916>` and click **Publish**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121141.png
+   .. figure:: /_static/images/en-us_image_0000002555877834.png
       :alt: **Figure 1** Creating an atomic metric
 
       **Figure 1** Creating an atomic metric
@@ -105,7 +105,7 @@ Managing an Atomic Metric
 #. On the DataArts Architecture page, choose **Metrics** > **Technical Metrics** in the left navigation pane. On the displayed page, click the **Atomic Metrics** tab.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241764.png
+   .. figure:: /_static/images/en-us_image_0000002586557763.png
       :alt: **Figure 2** Managing an atomic metric
 
       **Figure 2** Managing an atomic metric
@@ -185,7 +185,7 @@ Managing an Atomic Metric
    a. Above the atomic metric list, click **More** and select **Import**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269201209.png
+      .. figure:: /_static/images/en-us_image_0000002586397809.png
          :alt: **Figure 3** Importing atomic metrics
 
          **Figure 3** Importing atomic metrics
@@ -264,7 +264,7 @@ When creating an atomic metric, you need to set an expression based on functions
 You can click functions in the **Function** column next to **Set Expression** on the **Basic Settings** page on the **Create Atomic Metric** page.
 
 
-.. figure:: /_static/images/en-us_image_0000002269201193.png
+.. figure:: /_static/images/en-us_image_0000002586397807.png
    :alt: **Figure 4** Functions
 
    **Figure 4** Functions

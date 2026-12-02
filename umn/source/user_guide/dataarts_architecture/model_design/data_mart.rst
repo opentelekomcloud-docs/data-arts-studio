@@ -34,7 +34,7 @@ Creating and Publishing a Summary Table
    a. Set the parameters in the **Basic Settings** area.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234242440.png
+      .. figure:: /_static/images/en-us_image_0000002586557325.png
          :alt: **Figure 1** Basic Settings area
 
          **Figure 1** Basic Settings area
@@ -50,7 +50,13 @@ Creating and Publishing a Summary Table
          +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
          | \*Table Code                      | The code of the table to create. It can contain only letters, digits, and underscores (_), and must start with **dws\_**.                                                                                                                                                                                                                                                                                                                                                                                      |
          |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-         |                                   | The system can automatically generate the table code through translation based on a configured naming dictionary.                                                                                                                                                                                                                                                                                                                                                                                              |
+         |                                   | The system can automatically generate English table names based on the configured :ref:`Naming Dictionary <dataartsstudio_01_0648>` using the translation function.                                                                                                                                                                                                                                                                                                                                            |
+         +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+         | \*Table Alias                     | Alias of the table. This parameter is displayed only when **Table models** is selected for **Use Alias** on the :ref:`Models <dataartsstudio_01_0621__section1472013588119>` page in Configuration Center.                                                                                                                                                                                                                                                                                                     |
+         |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+         |                                   | This parameter is not displayed by default.                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+         +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+         | Statistical Dimension             | The available options are those configured on the **Derivative Metrics** page.                                                                                                                                                                                                                                                                                                                                                                                                                                 |
          +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
          | \*Owner                           | You can enter an owner name or select an existing owner.                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
          +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -126,7 +132,7 @@ Creating and Publishing a Summary Table
       Click **Delete** to delete data standards or security levels from multiple attributes.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234082508.png
+      .. figure:: /_static/images/en-us_image_0000002586397359.png
          :alt: **Figure 2** Configuring attributes
 
          **Figure 2** Configuring attributes
@@ -161,6 +167,8 @@ Creating and Publishing a Summary Table
          | Data Standard                     | If you have created data standards, click |image2| to select one to associate with the field. If **Create Data Quality Jobs** is selected for **Model Design Process** on the **Function Settings** tab page in Configuration Center and a field is associated with a data standard, a quality job is automatically generated after a table is published. A quality rule is generated for each field associated with the data standard. The quality of the field is monitored based on the data standard. You can access the **Quality Job** page of DataArts Quality to view the job details. |
          |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
          |                                   | If no data standard is available, create one. See :ref:`Creating Data Standards <dataartsstudio_01_0605>` for details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+         |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+         |                                   | A maximum of 1,000 data standards can be automatically associated at a time.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
          +-----------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
          | Security Level                    | You can click |image3| to add a security level for the logical entity attribute.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
          |                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
@@ -212,7 +220,7 @@ Managing a Summary Table
 #. On the DataArts Architecture page, choose **Models** > **Data Mart** in the left navigation pane. On the displayed page, click the **Summary Tables** tab.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082488.png
+   .. figure:: /_static/images/en-us_image_0000002555877376.png
       :alt: **Figure 3** Summary Tables page
 
       **Figure 3** Summary Tables page
@@ -321,7 +329,7 @@ Managing a Summary Table
    a. Above the summary table list, choose **More** > **Import**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234242416.png
+      .. figure:: /_static/images/en-us_image_0000002555717762.png
          :alt: **Figure 4** Import Summary Table
 
          **Figure 4** Import Summary Table
@@ -370,12 +378,12 @@ Associating a Summary Table with a Quality Rule
 #. Select the target summary table in the list, and click **Associate Rule**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121777.png
+   .. figure:: /_static/images/en-us_image_0000002586557315.png
       :alt: **Figure 5** Associating a summary table with a quality rule
 
       **Figure 5** Associating a summary table with a quality rule
 
-#. On the page displayed, set the parameters. After the configuration is complete, click **OK**.
+#. On the page displayed, set the parameters. Click **OK**.
 
    -  **Update Existing Rule**: If this option is selected, the newly added rule will overwrite the old rule.
 
@@ -398,7 +406,7 @@ Associating a Summary Table with a Quality Rule
    -  An alarm condition expression consists of alarm parameters and logical operators. When a quality job is running, the system calculates the result of the alarm condition expression and determines whether to trigger the alarm based on the result of the expression. If the expression result is **true**, the alarm will be triggered. Otherwise, no quality alarm will be triggered. In the **Associate Quality Rule** dialog box, the alarm parameters of each quality rule are displayed as buttons.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201877.png
+   .. figure:: /_static/images/en-us_image_0000002555717764.png
       :alt: **Figure 6** Associating a summary table with a quality rule
 
       **Figure 6** Associating a summary table with a quality rule
@@ -415,7 +423,7 @@ Associating a Summary Table Field with a Data Standard
 #. In the table field list on the details page of the summary table, search for the target field, click |image5| corresponding to the field to configure the association between the field and the data standard.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121861.png
+   .. figure:: /_static/images/en-us_image_0000002555717772.png
       :alt: **Figure 7** Associating a summary table field with a data standard
 
       **Figure 7** Associating a summary table field with a data standard
@@ -423,7 +431,7 @@ Associating a Summary Table Field with a Data Standard
 #. After the configuration is complete, click **OK**. For details on the sources of data standards, see :ref:`Creating a Data Standard <dataartsstudio_01_0605__en-us_topic_0189641496_section181715220144>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121705.png
+   .. figure:: /_static/images/en-us_image_0000002586397353.png
       :alt: **Figure 8** Associating a data standard
 
       **Figure 8** Associating a data standard
@@ -440,7 +448,7 @@ Associating a Single Field with a Quality Rule
 #. In the table field list on the summary table details page, locate the target field and click |image6| to associate the field with a quality rule.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082612.png
+   .. figure:: /_static/images/en-us_image_0000002586557327.png
       :alt: **Figure 9** Associating a single table field with a quality rule
 
       **Figure 9** Associating a single table field with a quality rule
@@ -452,7 +460,7 @@ Associating a Single Field with a Quality Rule
    -  An alarm condition expression consists of alarm parameters and logical operators. When a quality job is running, the system calculates the result of the alarm condition expression and determines whether to trigger the alarm based on the result of the expression. If the expression result is **true**, the alarm will be triggered. Otherwise, no quality alarm will be triggered. In the **Associate Quality Rule** dialog box, the alarm parameters of each quality rule are displayed as buttons.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234242304.png
+   .. figure:: /_static/images/en-us_image_0000002555717748.png
       :alt: **Figure 10** Associating a quality rule
 
       **Figure 10** Associating a quality rule
@@ -469,7 +477,7 @@ Associating Table Fields with a Quality Rule in Batches
 #. In the table field list on the summary table details page, select the target table fields and click **Associate Rule**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201761.png
+   .. figure:: /_static/images/en-us_image_0000002586557307.png
       :alt: **Figure 11** Associating fields with a quality rule
 
       **Figure 11** Associating fields with a quality rule
@@ -481,7 +489,7 @@ Associating Table Fields with a Quality Rule in Batches
    -  An alarm condition expression consists of alarm parameters and logical operators. When a quality job is running, the system calculates the result of the alarm condition expression and determines whether to trigger the alarm based on the result of the expression. If the expression result is **true**, the alarm will be triggered. Otherwise, no quality alarm will be triggered. In the **Associate Quality Rule** dialog box, the alarm parameters of each quality rule are displayed as buttons.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269201857.png
+   .. figure:: /_static/images/en-us_image_0000002586557317.png
       :alt: **Figure 12** Adding a rule
 
       **Figure 12** Adding a rule
@@ -492,26 +500,31 @@ Viewing Summary Table Details
 -----------------------------
 
 #. On the DataArts Architecture console, choose **Models** > **Data Mart** in the navigation pane on the left.
-#. Click the **Summary Tables** tab.
-#. Click the name of a summary table to go to its details page.
-#. View the basic information and fields of the summary table. You can also configure anomaly data output settings.
 
-   a. Click **Modify** and enable **Generate Anomaly Data**. Anomaly data will be stored in the specified database based on the configured parameters.
-   b. **Database/Schema**: Enter the database or schema that stores anomaly data.
-   c. Set **Table Prefix** and **Table Suffix**, which indicate the prefix and suffix of the table that stores anomaly data.
+#. Click the **Summary Tables** tab.
+
+#. Click the name of a summary table to go to its details page.
+
+#. View the basic information and fields of the summary table. On the **Table Fields** tab page of the details page, you can configure anomaly data output. Click **Anomaly Data Output Settings** and enable **Generate Anomaly Data**. After that, anomaly data will be stored in the specified database based on the configured parameters.
+
+   -  **Database/Schema**: Select a database or schema from the drop-down list.
+
+   -  **Custom Anomaly Table**: You can define an anomaly table by clicking **Add Table Prefix or Suffix** or **Select Existing Table**.
+
+      If you select **Add Table Prefix or Suffix**, set the prefix and suffix of the anomaly table. If you select **Select Existing Table**, select an existing table as the anomaly table.
 
       .. note::
 
          The prefix and suffix of the table can contain only letters, digits, and underscores (_).
 
-   d. Click |image7| to save the settings.
+   Click |image7| to save the settings.
 
 #. You can configure a where condition expression to filter fields.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234242432.png
-.. |image2| image:: /_static/images/en-us_image_0000002269121773.png
-.. |image3| image:: /_static/images/en-us_image_0000002234082540.png
-.. |image4| image:: /_static/images/en-us_image_0000002269121741.png
-.. |image5| image:: /_static/images/en-us_image_0000002234242388.png
-.. |image6| image:: /_static/images/en-us_image_0000002234082572.png
-.. |image7| image:: /_static/images/en-us_image_0000002269201785.png
+.. |image1| image:: /_static/images/en-us_image_0000002586397369.png
+.. |image2| image:: /_static/images/en-us_image_0000002586557311.png
+.. |image3| image:: /_static/images/en-us_image_0000002555877378.png
+.. |image4| image:: /_static/images/en-us_image_0000002586557309.png
+.. |image5| image:: /_static/images/en-us_image_0000002555717754.png
+.. |image6| image:: /_static/images/en-us_image_0000002555717760.png
+.. |image7| image:: /_static/images/en-us_image_0000002555717750.png

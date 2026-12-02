@@ -194,3 +194,13 @@ CTS provides records of operations on cloud service resources. With CTS, you can
    +------------------------------------------------------+---------------------+-------------------------------+
    | Sending an HTTP trigger message                      | sendMessage         | httpTriggerMessage            |
    +------------------------------------------------------+---------------------+-------------------------------+
+   | Updating the review enablement status                | jobApproval         | updateApprovalFlag            |
+   +------------------------------------------------------+---------------------+-------------------------------+
+   | Submitting a job version                             | jobApproval         | addNewVersion                 |
+   +------------------------------------------------------+---------------------+-------------------------------+
+   | Submitting a script version                          | jobApproval         | addNewVersion                 |
+   +------------------------------------------------------+---------------------+-------------------------------+
+   | Batch reviewing requests                             | jobApproval         | batchApproval                 |
+   +------------------------------------------------------+---------------------+-------------------------------+
+   | Canceling review                                     | jobApproval         | cancelApply                   |
+   +------------------------------------------------------+---------------------+-------------------------------+

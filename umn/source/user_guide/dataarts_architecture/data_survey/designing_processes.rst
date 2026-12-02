@@ -17,7 +17,7 @@ Design a process that consists of three to seven levels. For details about how t
 #. Choose **Data Survey** > **Processes** in the left navigation bar. Click |image1| to create a process. When creating a process for the first time, perform the operation under the root node.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234238020.png
+   .. figure:: /_static/images/en-us_image_0000002555716574.png
       :alt: **Figure 1** Process design
 
       **Figure 1** Process design
@@ -25,31 +25,33 @@ Design a process that consists of three to seven levels. For details about how t
 #. In the dialog box displayed, set the parameters and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269197457.png
+   .. figure:: /_static/images/en-us_image_0000002586556123.png
       :alt: **Figure 2** Creating a process
 
       **Figure 2** Creating a process
 
    .. table:: **Table 1** Parameters for creating a process
 
-      +----------------+-------------------------------------------------------------------------------------------------+
-      | Parameter      | Description                                                                                     |
-      +================+=================================================================================================+
-      | Process        | Process name. Newline characters and the following characters are not allowed: / \\ < > % " ' ; |
-      +----------------+-------------------------------------------------------------------------------------------------+
-      | Owner          | Process owner. You can enter the name of an owner or select an existing owner.                  |
-      +----------------+-------------------------------------------------------------------------------------------------+
-      | Parent Process | Parent process of the process                                                                   |
-      +----------------+-------------------------------------------------------------------------------------------------+
-      | Description    | A description of the process.                                                                   |
-      +----------------+-------------------------------------------------------------------------------------------------+
+      +--------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Parameter          | Description                                                                                                                                                                                          |
+      +====================+======================================================================================================================================================================================================+
+      | \*Process Name     | Process name. Newline characters and the following characters are not allowed: / \\ < > % " ' ;                                                                                                      |
+      +--------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | \*Process Name(En) | Name of the process in English. The system can automatically generate an English flow name based on the configured :ref:`Naming Dictionary <dataartsstudio_01_0648>` using the translation function. |
+      +--------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | \*Owner            | Process owner. You can enter the name of an owner or select an existing owner.                                                                                                                       |
+      +--------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Parent Process     | Parent process of the process                                                                                                                                                                        |
+      +--------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Description        | A description of the process.                                                                                                                                                                        |
+      +--------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 #. Repeat the preceding steps in sequence to create more processes or subprocesses. Generally, you must design processes from L1 to L3. The first layer is identified as L1, the second layer as L2, and the third layer as L3.
 
    The following figure shows an example.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234078172.png
+   .. figure:: /_static/images/en-us_image_0000002555876196.png
       :alt: **Figure 3** Process design example
 
       **Figure 3** Process design example
@@ -78,7 +80,7 @@ Importing a Process
 #. In the dialog box displayed, set **Update Existing Data**, click **Select File**, and click **Upload**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269117385.png
+   .. figure:: /_static/images/en-us_image_0000002555716570.png
       :alt: **Figure 4** Importing a process
 
       **Figure 4** Importing a process
@@ -123,6 +125,8 @@ Importing a Process
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | \*Name                            | Process name.                                                                                                                                                                  |
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Name_en                           | Name of the process in English.                                                                                                                                                |
+      +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | \*Owner                           | Process owner. You can enter the name of an owner or select an existing owner.                                                                                                 |
       +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
       | Description                       | A description of the process.                                                                                                                                                  |
@@ -139,4 +143,4 @@ You can delete the processes that are no longer used. Deleted processes cannot b
 #. In the process list, select the target process and click **Delete** above the process list.
 #. In the **Delete Process** dialog box displayed, confirm the process information and click **Yes**.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234238016.png
+.. |image1| image:: /_static/images/en-us_image_0000002586396165.png

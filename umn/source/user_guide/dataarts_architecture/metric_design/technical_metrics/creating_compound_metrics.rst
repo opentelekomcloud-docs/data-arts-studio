@@ -29,7 +29,7 @@ Creating a Compound Metric
 #. On the page displayed, set the parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234082008.png
+   .. figure:: /_static/images/en-us_image_0000002555877480.png
       :alt: **Figure 1** Creating a compound metric
 
       **Figure 1** Creating a compound metric
@@ -104,7 +104,7 @@ Editing a Compound Metric
 #. On the DataArts Architecture page, choose **Metrics** > **Technical Metrics** in the left navigation pane. On the displayed page, click the **Compound Metrics** tab.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269121213.png
+   .. figure:: /_static/images/en-us_image_0000002555717854.png
       :alt: **Figure 2** Compound metrics
 
       **Figure 2** Compound metrics
@@ -127,7 +127,7 @@ Publishing a Compound Metric
 After creating or editing a compound metric, it takes effect only after it is published. Compound metrics in publishing review, published, or suspension review state cannot be published.
 
 #. On the DataArts Architecture page, choose **Metrics** > **Technical Metrics** in the left navigation pane. On the displayed page, click the **Compound Metrics** tab.
-#. In the compound metric list, select the target compound metric and click **Publish**.
+#. Select a compound metric in the list and click **Publish**. The **Batch Publish** dialog box is displayed.
 #. In the dialog box displayed, click **OK**.
 
 Viewing the Publish History
@@ -147,7 +147,7 @@ Previewing an SQL Statement
 Suspending a Compound Metric
 ----------------------------
 
-You can bring a published compound metric offline if it is no longer used.
+To suspend published compound metrics, perform the following operations:
 
 .. note::
 
@@ -176,7 +176,7 @@ You can import compound metrics to the system quickly.
 #. Above the compound metric list, choose **More** > **Import**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234241848.png
+   .. figure:: /_static/images/en-us_image_0000002586557413.png
       :alt: **Figure 3** Importing Compound Metrics
 
       **Figure 3** Importing Compound Metrics

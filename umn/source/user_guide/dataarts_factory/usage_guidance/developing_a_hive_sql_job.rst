@@ -44,7 +44,7 @@ Choose **Development** > **Develop Script** and create a Hive SQL script named *
 
 .. _dataartsstudio_01_0522__en-us_topic_0127305016_fig693875618223:
 
-.. figure:: /_static/images/en-us_image_0000002269195065.png
+.. figure:: /_static/images/en-us_image_0000002555875022.png
    :alt: **Figure 1** Developing a script
 
    **Figure 1** Developing a script
@@ -60,10 +60,10 @@ Developing a Hive SQL Job
 
 After the Hive SQL script is developed, build a periodically deducted job for the Hive SQL script so that the script can be executed periodically.
 
-#. Create an empty DataArts Factory job named **job_hive_sql**.
+#. Create a batch processing job named **job_hive_sql** in DataArts Factory.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235616.png
+   .. figure:: /_static/images/en-us_image_0000002586394983.png
       :alt: **Figure 2** Creating a job named job_hive_sql
 
       **Figure 2** Creating a job named job_hive_sql
@@ -71,7 +71,7 @@ After the Hive SQL script is developed, build a periodically deducted job for th
 #. Go to the job development page, drag the MRS Hive SQL node to the canvas, and click the node to configure node properties.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269195025.png
+   .. figure:: /_static/images/en-us_image_0000002586394971.png
       :alt: **Figure 3** Configuring properties for an MRS Hive SQL node
 
       **Figure 3** Configuring properties for an MRS Hive SQL node
@@ -88,7 +88,7 @@ After the Hive SQL script is developed, build a periodically deducted job for th
 #. If the job runs successfully, click the blank area on the canvas and configure the job scheduling policy on the scheduling configuration page on the right.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235580.png
+   .. figure:: /_static/images/en-us_image_0000002586394973.png
       :alt: **Figure 4** Configuring the scheduling mode
 
       **Figure 4** Configuring the scheduling mode
@@ -99,4 +99,4 @@ After the Hive SQL script is developed, build a periodically deducted job for th
 
 #. Click **Submit** and **Execute**. The job will be automatically executed every day.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269195049.png
+.. |image1| image:: /_static/images/en-us_image_0000002555875016.png

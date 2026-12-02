@@ -32,7 +32,7 @@ In DataArts Studio, create a job that is scheduled every day and add an empty Du
 #. Set **Scheduling Frequency** to **Every day**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234243360.png
+   .. figure:: /_static/images/en-us_image_0000002586397725.png
       :alt: **Figure 1** Setting Scheduling Frequency to Every day
 
       **Figure 1** Setting Scheduling Frequency to Every day
@@ -40,7 +40,7 @@ In DataArts Studio, create a job that is scheduled every day and add an empty Du
 #. Right-click the connection line between the Dummy node and its subsequent node and select **Set Condition** to configure a condition expression that is used to determine whether to execute the subsequent node.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202797.png
+   .. figure:: /_static/images/en-us_image_0000002555718124.png
       :alt: **Figure 2** Configuring a condition expression
 
       **Figure 2** Configuring a condition expression
@@ -54,7 +54,7 @@ In DataArts Studio, create a job that is scheduled every day and add an empty Du
    The expression is used to obtain the current time and check whether the next day is 1st of a month. If yes, the current day is the last day of the current month, and the subsequent node will be executed; if no, the subsequent node will be skipped.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269202825.png
+   .. figure:: /_static/images/en-us_image_0000002586557681.png
       :alt: **Figure 3** Condition expression
 
       **Figure 3** Condition expression
@@ -81,7 +81,7 @@ Method 2
 #. Set **Scheduling Type** to **Run periodically**, **Scheduling Frequency** to **Every month**, and **Select Time** to **the last day of each month**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234243352.png
+   .. figure:: /_static/images/en-us_image_0000002586557679.png
       :alt: **Figure 4** Setting the scheduling time to the last day of each month
 
       **Figure 4** Setting the scheduling time to the last day of each month

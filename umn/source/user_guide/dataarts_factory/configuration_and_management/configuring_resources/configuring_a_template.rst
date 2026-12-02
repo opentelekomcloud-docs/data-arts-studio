@@ -16,7 +16,7 @@ This function applies to the following scenarios:
 -  During pipeline job development, use a Fink SQL script which uses a script template for the MRS Flink Job node and use a parameter template for **Program Parameter** of the MRS Flink Job node.
 -  Use a script template in a single-task Flink SQL job.
 -  Use template parameters in a single-task Flink JAR job.
--  You can use parameter templates for Spark SQL and Hive SQL scripts and single-task jobs. For details about how to use a template, see :ref:`Configuring a Default Item <dataartsstudio_01_04501>`.
+-  You can use parameter templates for Spark SQL and Hive SQL scripts and single-task jobs. For details about how to use a template, see :ref:`Configuring Default Items <dataartsstudio_01_04501>`.
 
 Procedure
 ---------
@@ -37,7 +37,7 @@ Procedure
       d. Configure the script template parameters. The parameter names cannot be changed, and the parameter values can be changed.
 
 
-         .. figure:: /_static/images/en-us_image_0000002269205393.png
+         .. figure:: /_static/images/en-us_image_0000002586398517.png
             :alt: **Figure 1** Creating a script template
 
             **Figure 1** Creating a script template

@@ -19,7 +19,7 @@ Procedure
 #. Click |image1| in the script directory and select **Show Check Box**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269114909.png
+   .. figure:: /_static/images/en-us_image_0000002555715334.png
       :alt: **Figure 1** Clicking Show Check Box
 
       **Figure 1** Clicking Show Check Box
@@ -27,10 +27,10 @@ Procedure
 #. Select the scripts to unlock, click |image2|, and select **Batch Unlock**. The message "Unlocked." is displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234235528.png
+   .. figure:: /_static/images/en-us_image_0000002586394929.png
       :alt: **Figure 2** Batch Unlock
 
       **Figure 2** Batch Unlock
 
-.. |image1| image:: /_static/images/en-us_image_0000002234235552.png
-.. |image2| image:: /_static/images/en-us_image_0000002269194989.png
+.. |image1| image:: /_static/images/en-us_image_0000002586554887.png
+.. |image2| image:: /_static/images/en-us_image_0000002586394931.png

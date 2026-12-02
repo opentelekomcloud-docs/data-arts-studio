@@ -12,7 +12,7 @@ Configuring Resources
 -  :ref:`Configuring the Number of Concurrently Running Nodes <dataartsstudio_01_1280>`
 -  :ref:`Configuring a Template <dataartsstudio_01_1282>`
 -  :ref:`Configuring a Scheduling Calendar <dataartsstudio_01_1283>`
--  :ref:`Configuring a Default Item <dataartsstudio_01_04501>`
+-  :ref:`Configuring Default Items <dataartsstudio_01_04501>`
 -  :ref:`Configuring Task Groups <dataartsstudio_01_1284>`
 
 .. toctree::
@@ -26,5 +26,5 @@ Configuring Resources
    configuring_the_number_of_concurrently_running_nodes
    configuring_a_template
    configuring_a_scheduling_calendar
-   configuring_a_default_item
+   configuring_default_items
    configuring_task_groups

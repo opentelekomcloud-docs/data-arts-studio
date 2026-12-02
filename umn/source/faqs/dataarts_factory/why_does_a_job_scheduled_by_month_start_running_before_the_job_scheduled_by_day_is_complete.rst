@@ -13,7 +13,7 @@ The monthly job depends on daily jobs of the previous month rather than the curr
 Jobs scheduled by month depend on jobs scheduled by day. Why does a job scheduled by month start running before the job scheduled by day is complete?
 
 
-.. figure:: /_static/images/en-us_image_0000002269195881.png
+.. figure:: /_static/images/en-us_image_0000002555713032.png
    :alt: **Figure 1** Viewing the job scheduling period and dependency attributes
 
    **Figure 1** Viewing the job scheduling period and dependency attributes

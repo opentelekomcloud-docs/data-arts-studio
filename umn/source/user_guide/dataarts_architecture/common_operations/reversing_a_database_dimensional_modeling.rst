@@ -22,7 +22,7 @@ Importing a Table to a Model by Reversing the Database
 #. Click the dimension or table tab, select a dimension or table from the drop-down list, and click **Reverse Database** above the list.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234244916.png
+   .. figure:: /_static/images/en-us_image_0000002586558231.png
       :alt: **Figure 1** Selecting an object
 
       **Figure 1** Selecting an object

@@ -21,7 +21,7 @@ This topic describes how to use the DataArts Studio DataArts Architecture module
 Adding Reviewers
 ----------------
 
-In the DataArts Architecture module, all modeling steps must be reviewed. Therefore, you need to add a reviewer first. **DARTS** **Administrator** or the workspace administrator has the permission to add reviewers.
+In the DataArts Architecture module, all modeling steps must be reviewed. Therefore, you need to add a reviewer first. The **DARTS Administrator** **or** **Tenant Administrator** role or the workspace administrator has the permission to add reviewers.
 
 #. On the DataArts Studio console, locate a workspace and click **DataArts Architecture**.
 
@@ -43,7 +43,7 @@ DataArts Architecture configuration center provides abundant custom options. You
 #. Click the **Functions** tab and set **Model Design Process**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111529.png
+   .. figure:: /_static/images/en-us_image_0000002586393697.png
       :alt: **Figure 1** Functions
 
       **Figure 1** Functions
@@ -87,7 +87,7 @@ This section uses the subjects listed in :ref:`Table 1 <dataartsstudio_04_0007__
    +------------------------------+------------------------------+------------------------+------------------------+---------------------------+---------------------------+
 
 
-.. figure:: /_static/images/en-us_image_0000002269191845.png
+.. figure:: /_static/images/en-us_image_0000002586553747.png
    :alt: **Figure 2** Designing a subject
 
    **Figure 2** Designing a subject
@@ -103,7 +103,7 @@ This section uses the subjects listed in :ref:`Table 1 <dataartsstudio_04_0007__
    There can be a maximum of seven subject levels, a minimum of two subject levels, and three subject levels by default. L1 to L7 are used to represent the layers. The last level is **Business Object** and cannot be customized. The names of other levels can be customized. The levels configured in **Configuration Center** take effect on the **Subjects** page.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232376.png
+   .. figure:: /_static/images/en-us_image_0000002555714184.png
       :alt: **Figure 3** Configuring the subject levels
 
       **Figure 3** Configuring the subject levels
@@ -112,7 +112,7 @@ This section uses the subjects listed in :ref:`Table 1 <dataartsstudio_04_0007__
 
    .. _dataartsstudio_04_0007__fig184368895516:
 
-   .. figure:: /_static/images/en-us_image_0000002234072240.png
+   .. figure:: /_static/images/en-us_image_0000002586553717.png
       :alt: **Figure 4** Creating an L1 subject
 
       **Figure 4** Creating an L1 subject
@@ -122,7 +122,7 @@ This section uses the subjects listed in :ref:`Table 1 <dataartsstudio_04_0007__
 #. Select the created subject area group and click **publish**. In the **Apply for Publication** dialog box, select a reviewer and click **OK**. Wait for the reviewer to review the application. If you have the reviewer permissions, select **Auto-review** and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191657.png
+   .. figure:: /_static/images/en-us_image_0000002555714124.png
       :alt: **Figure 5** Publishing a subject area group
 
       **Figure 5** Publishing a subject area group
@@ -134,17 +134,23 @@ This section uses the subjects listed in :ref:`Table 1 <dataartsstudio_04_0007__
    a. Right-click the L1 subject **City transportation** in the subject tree, and select **Create** from the shortcut menu. Alternatively, click **Create** in the right pane.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191577.png
+      .. figure:: /_static/images/en-us_image_0000002555873740.png
          :alt: **Figure 6** Creating an L2 subject
 
          **Figure 6** Creating an L2 subject
 
    b. In the dialog box displayed, set **Subject Name** and **Subject Code** to the values of **Subject Area Name** and **Subject Area Code** in :ref:`Table 1 <dataartsstudio_04_0007__table356815710199>`, set other parameters based on project requirements, and click **OK**.
 
+      .. note::
+
+         You can set whether the following fields are mandatory for a subject: **Name(En)**, **Subject Code**, **Data Owner's Department**, **Data Owner**, and **Description**. To set it, go to the **Configuration Center** page and refer to :ref:`Subject Processes <dataartsstudio_01_0621__section28291944122319>`. Either **Name(En)** or **Subject Code** must be mandatory.
+
+         In this example, **Subject Code** is mandatory.
+
    c. Select the created subject area and click **publish**. In the **Apply for Publication** dialog box, select a reviewer and click **OK**. Wait for the reviewer to review the application. If you have the reviewer permissions, select **Auto-review** and click **OK**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191889.png
+      .. figure:: /_static/images/en-us_image_0000002555873838.png
          :alt: **Figure 7** Publishing a subject area
 
          **Figure 7** Publishing a subject area
@@ -165,7 +171,7 @@ This section uses the subjects listed in :ref:`Table 1 <dataartsstudio_04_0007__
    c. Select the created business object and click **publish**. In the **Apply for Publication** dialog box, select a reviewer and click **OK**. Wait for the reviewer to review the application. If you have the reviewer permissions, select **Auto-review** and click **OK**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269111637.png
+      .. figure:: /_static/images/en-us_image_0000002555873796.png
          :alt: **Figure 8** Publishing a business object
 
          **Figure 8** Publishing a business object
@@ -175,7 +181,7 @@ This section uses the subjects listed in :ref:`Table 1 <dataartsstudio_04_0007__
 Creating and Publishing Lookup Tables
 -------------------------------------
 
-This section uses the lookup tables listed in :ref:`Table 2 <dataartsstudio_04_0007__table156812733610>` as an example.
+This section uses the three lookup tables listed in :ref:`Table 2 <dataartsstudio_04_0007__table156812733610>` as examples.
 
 .. _dataartsstudio_04_0007__table156812733610:
 
@@ -208,7 +214,7 @@ This section uses the lookup tables listed in :ref:`Table 2 <dataartsstudio_04_0
    a. On the **Lookup Tables** page, click |image1| above the directory tree to create a directory.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234232116.png
+      .. figure:: /_static/images/en-us_image_0000002586553641.png
          :alt: **Figure 9** Lookup table directory tree
 
          **Figure 9** Lookup table directory tree
@@ -216,7 +222,7 @@ This section uses the lookup tables listed in :ref:`Table 2 <dataartsstudio_04_0
    b. In the dialog box displayed, enter a directory name, select a parent directory, and click **OK**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072272.png
+      .. figure:: /_static/images/en-us_image_0000002586393773.png
          :alt: **Figure 10** Creating a directory for lookup tables
 
          **Figure 10** Creating a directory for lookup tables
@@ -230,7 +236,7 @@ This section uses the lookup tables listed in :ref:`Table 2 <dataartsstudio_04_0
       On the **Lookup Tables** page, click **payment_type** in the directory tree, and click **Create** on the page displayed.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072576.png
+      .. figure:: /_static/images/en-us_image_0000002555714196.png
          :alt: **Figure 11** Lookup Tables page
 
          **Figure 11** Lookup Tables page
@@ -240,7 +246,7 @@ This section uses the lookup tables listed in :ref:`Table 2 <dataartsstudio_04_0
       Set the parameters based on :ref:`Table 2 <dataartsstudio_04_0007__table156812733610>` and click **Save**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072328.png
+      .. figure:: /_static/images/en-us_image_0000002586393733.png
          :alt: **Figure 12** Creating a lookup table
 
          **Figure 12** Creating a lookup table
@@ -248,13 +254,13 @@ This section uses the lookup tables listed in :ref:`Table 2 <dataartsstudio_04_0
    c. Refer to :ref:`3.a <dataartsstudio_04_0007__li16645139502>` to :ref:`3.b <dataartsstudio_04_0007__li8669185316506>` to create the lookup table **vendor** in the **vendor** directory and the lookup table **rate_code** in the **rate** directory.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191605.png
+      .. figure:: /_static/images/en-us_image_0000002555873752.png
          :alt: **Figure 13** Creating a lookup table named vendor
 
          **Figure 13** Creating a lookup table named vendor
 
 
-      .. figure:: /_static/images/en-us_image_0000002269111801.png
+      .. figure:: /_static/images/en-us_image_0000002555714200.png
          :alt: **Figure 14** Creating a lookup table named rate_code
 
          **Figure 14** Creating a lookup table named rate_code
@@ -338,7 +344,7 @@ In this example, you need to create the three data standards listed in :ref:`Tab
 #. If you access the Data Standards page for the first time, you must customize a template. The custom template can be modified in Configuration Center. Additionally, select **Lookup table**, as shown in the following figure.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072564.png
+   .. figure:: /_static/images/en-us_image_0000002555714192.png
       :alt: **Figure 15** Customize Template
 
       **Figure 15** Customize Template
@@ -348,7 +354,7 @@ In this example, you need to create the three data standards listed in :ref:`Tab
    In the upper part of the directory tree on the **Data Standards** page, click |image2|. In the dialog box displayed, enter the directory name as **payment_type**, select a parent directory, and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111545.png
+   .. figure:: /_static/images/en-us_image_0000002586553737.png
       :alt: **Figure 16** Creating a directory for data standards
 
       **Figure 16** Creating a directory for data standards
@@ -359,19 +365,19 @@ In this example, you need to create the three data standards listed in :ref:`Tab
    b. On the **Create Data Standard** page, configure the three data standards by referring to the following figures, and click **Save**. In this example, only a few parameters are selected for the data standard template. You can customize a data standard template by referring to **DataArts Architecture** > **Configuration Center** > **Managing a Standard Template** in *DataArts Studio User Guide*.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191493.png
+   .. figure:: /_static/images/en-us_image_0000002586553615.png
       :alt: **Figure 17** Creating a data standard named payment_type
 
       **Figure 17** Creating a data standard named payment_type
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072284.png
+   .. figure:: /_static/images/en-us_image_0000002586393705.png
       :alt: **Figure 18** Creating a data standard named vendor
 
       **Figure 18** Creating a data standard named vendor
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111753.png
+   .. figure:: /_static/images/en-us_image_0000002555714190.png
       :alt: **Figure 19** Creating a data standard named rate_code
 
       **Figure 19** Creating a data standard named rate_code
@@ -392,13 +398,13 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
    In the **SDI** area, click **Create** to create an SDI model named **sdi**. In the **DWI** area, click **Create** to create a DWI model named **dwi**. Click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191717.png
+   .. figure:: /_static/images/en-us_image_0000002586393759.png
       :alt: **Figure 20** Creating an SDI model
 
       **Figure 20** Creating an SDI model
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191673.png
+   .. figure:: /_static/images/en-us_image_0000002586393735.png
       :alt: **Figure 21** Creating a DWI model
 
       **Figure 21** Creating a DWI model
@@ -406,15 +412,15 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
    a. Create an SDI ER model named **sdi**. In the **SDI** area, click **Create**. In the displayed **Create Model** dialog box, set the following parameters and click **OK**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072404.png
-         :alt: **Figure 22** Creating a physical model named sdi
+      .. figure:: /_static/images/en-us_image_0000002586393745.png
+         :alt: **Figure 22** Creating an SDI model
 
-         **Figure 22** Creating a physical model named sdi
+         **Figure 22** Creating an SDI model
 
    b. Create a DWI ER model named **dwi**. In the **DWI** area, click **Create**. In the displayed **Create Model** dialog box, set the following parameters and click **OK**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072456.png
+      .. figure:: /_static/images/en-us_image_0000002555714164.png
          :alt: **Figure 23** Creating a physical model named dwi
 
          **Figure 23** Creating a physical model named dwi
@@ -428,7 +434,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
       Before reversing a database, ensure that you have collected the data assets of the database.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234072464.png
+   .. figure:: /_static/images/en-us_image_0000002555873810.png
       :alt: **Figure 24** Model directory
 
       **Figure 24** Model directory
@@ -436,7 +442,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
    In the **Reverse Database** dialog box, set the parameters and click **Yes**. In this example, select the source table in the SDI layer database **demo_sdi_db**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232060.png
+   .. figure:: /_static/images/en-us_image_0000002586393663.png
       :alt: **Figure 25** Reversing a database
 
       **Figure 25** Reversing a database
@@ -444,7 +450,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
    After the database is reversed, click **Close**. The table is in the draft state. Click **Publish** in the **Operation** column, and you can view the imported and published table.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191549.png
+   .. figure:: /_static/images/en-us_image_0000002555714086.png
       :alt: **Figure 26** Viewing a table
 
       **Figure 26** Viewing a table
@@ -464,7 +470,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
          +------------------+--------------------+-----------------------+------------------------+-------------+---------------+
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072472.png
+      .. figure:: /_static/images/en-us_image_0000002555873812.png
          :alt: **Figure 27** Basic settings of the table named dwi_taxi_trip_data
 
          **Figure 27** Basic settings of the table named dwi_taxi_trip_data
@@ -515,7 +521,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
 
       .. _dataartsstudio_04_0007__en-us_topic_0222298525_fig1948138204112:
 
-      .. figure:: /_static/images/en-us_image_0000002234072440.png
+      .. figure:: /_static/images/en-us_image_0000002555873798.png
          :alt: **Figure 28** Fields to be added to the table named dwi_table_trip_data
 
          **Figure 28** Fields to be added to the table named dwi_table_trip_data
@@ -553,7 +559,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
 
          .. _dataartsstudio_04_0007__en-us_topic_0222298525_fig2672153020255:
 
-         .. figure:: /_static/images/en-us_image_0000002269111825.png
+         .. figure:: /_static/images/en-us_image_0000002586393807.png
             :alt: **Figure 29** Creating a mapping
 
             **Figure 29** Creating a mapping
@@ -572,7 +578,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
 
          .. _dataartsstudio_04_0007__en-us_topic_0222298525_fig1344103811414:
 
-         .. figure:: /_static/images/en-us_image_0000002234072344.png
+         .. figure:: /_static/images/en-us_image_0000002586553673.png
             :alt: **Figure 30** Mapping fields
 
             **Figure 30** Mapping fields
@@ -582,7 +588,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
 #. Select the created model and choose **More** > **Export**. In the dialog box displayed, select **Table** for **Export** and click **OK**. Export the **sdi** model in the same way. You can use the exported model as a backup and import it.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232384.png
+   .. figure:: /_static/images/en-us_image_0000002555873824.png
       :alt: **Figure 31** Export dialog box
 
       **Figure 31** Export dialog box
@@ -595,7 +601,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
 
    b. Publish a table of the DWI ER model.
 
-      Return to the **ER** **Modeling** page, select the **dwi** model in the model directory. Select the **dwi_table_trip_data** table in the list on the right, and click **Publish**. In the dialog box displayed, select a reviewer and click **OK**. Wait for the reviewer to review the application. If you have the reviewer permissions, select **Auto-review** and click **OK**.
+      Return to the **ER Modeling** page, select the **dwi** model in the model directory. Select the **dwi_table_trip_data** table in the list on the right, and click **Publish**. In the dialog box displayed, select a reviewer and click **OK**. Wait for the reviewer to review the application. If you have the reviewer permissions, select **Auto-review** and click **OK**.
 
 #. After the application is approved, you can view **Status** and **Sync Status** of the corresponding model on the **ER Modeling** page.
 
@@ -608,7 +614,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
       Locate the failure cause based on the logs. After the fault is rectified, return to the **ER Modeling** page, select the table to be synchronized in the list, choose **More** > **Synchronize** and click **OK** in the dialog box displayed. If the synchronization fails again, contact technical support for assistance.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111433.png
+   .. figure:: /_static/images/en-us_image_0000002586393683.png
       :alt: **Figure 32** Checking the table status
 
       **Figure 32** Checking the table status
@@ -616,7 +622,7 @@ During data warehouse planning, create two models for the SDI and DWI layers, im
    Click a table name in the list to view the table details. **Data Source** shows the table location.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269191589.png
+   .. figure:: /_static/images/en-us_image_0000002586553661.png
       :alt: **Figure 33** Table details
 
       **Figure 33** Table details
@@ -649,7 +655,7 @@ During dimension modeling, create three lookup table dimensions (**vendor**, **r
    a. Click the **Dimensions** tab, choose **City transportation** > **Corporation** > **Suppliers** in the subject tree, and click **Create** to create a dimension named **dim_vendor**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269111577.png
+      .. figure:: /_static/images/en-us_image_0000002586553679.png
          :alt: **Figure 34** Dimensional modeling
 
          **Figure 34** Dimensional modeling
@@ -657,7 +663,7 @@ During dimension modeling, create three lookup table dimensions (**vendor**, **r
    b. On the **Create Dimension** page, set the parameters as shown in the figure below and click **Save**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269111417.png
+      .. figure:: /_static/images/en-us_image_0000002555714074.png
          :alt: **Figure 35** Creating a dimension named dim_vendor
 
          **Figure 35** Creating a dimension named dim_vendor
@@ -665,7 +671,7 @@ During dimension modeling, create three lookup table dimensions (**vendor**, **r
    c. Click the **Dimensions** tab, choose **City transportation** > **Public dimensions** > **Public dimensions** in the subject tree, and click **Create** to create a dimension named **dim_rate_code**. On the **Create Dimension** page, set the parameters as shown in the figure below and click **Save**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072604.png
+      .. figure:: /_static/images/en-us_image_0000002555714202.png
          :alt: **Figure 36** Creating a dimension named dim_rate_code
 
          **Figure 36** Creating a dimension named dim_rate_code
@@ -673,7 +679,7 @@ During dimension modeling, create three lookup table dimensions (**vendor**, **r
    d. Click the **Dimensions** tab, choose **City transportation** > **Public dimensions** > **Public dimensions** in the subject tree, and click **Create** to create a dimension named **dim_payment_type**. On the **Create Dimension** page, set the parameters as shown in the figure below and click **Save**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072300.png
+      .. figure:: /_static/images/en-us_image_0000002555714110.png
          :alt: **Figure 37** Creating a dimension named dim_payment_type
 
          **Figure 37** Creating a dimension named dim_payment_type
@@ -693,7 +699,7 @@ During dimension modeling, create three lookup table dimensions (**vendor**, **r
          +-----------+------------------+---------------------------+-----------+---------+-------------+------------------------+------------------------+-------------+
 
 
-      .. figure:: /_static/images/en-us_image_0000002234232076.png
+      .. figure:: /_static/images/en-us_image_0000002586553631.png
          :alt: **Figure 38** Date dimension
 
          **Figure 38** Date dimension
@@ -702,36 +708,36 @@ During dimension modeling, create three lookup table dimensions (**vendor**, **r
 
       .. table:: **Table 11** Field settings
 
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | No. | Field Name   | Field Code   | Data Standard | Data Type | Surrogate Key | Primary Key  | Partition    | Not Null     |
-         +=====+==============+==============+===============+===========+===============+==============+==============+==============+
-         | 1   | dim_date_key | dim_date_key | ``-``         | TIMESTAMP | Selected      | Selected     | Not selected | Selected     |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 2   | real_time    | real_time    | ``-``         | TIMESTAMP | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 3   | minute_id    | minute_id    | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 4   | minute       | minute       | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 5   | hour_id      | hour_id      | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 6   | hour         | hour         | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 7   | day_id       | day_id       | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 8   | day          | day          | ``-``         | STRING    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 9   | month_id     | month_id     | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 10  | month        | month        | ``-``         | STRING    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 11  | year_id      | year_id      | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
-         | 12  | year         | year         | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
-         +-----+--------------+--------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | No. | Field Name   | Field English Name | Data Standard | Data Type | Surrogate Key | Primary Key  | Partition    | Not Null     |
+         +=====+==============+====================+===============+===========+===============+==============+==============+==============+
+         | 1   | dim_date_key | dim_date_key       | ``-``         | TIMESTAMP | Selected      | Selected     | Not selected | Selected     |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 2   | real_time    | real_time          | ``-``         | TIMESTAMP | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 3   | minute_id    | minute_id          | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 4   | minute       | minute             | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 5   | hour_id      | hour_id            | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 6   | hour         | hour               | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 7   | day_id       | day_id             | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 8   | day          | day                | ``-``         | STRING    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 9   | month_id     | month_id           | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 10  | month        | month              | ``-``         | STRING    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 11  | year_id      | year_id            | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
+         | 12  | year         | year               | ``-``         | BIGINT    | Not selected  | Not selected | Not selected | Not selected |
+         +-----+--------------+--------------------+---------------+-----------+---------------+--------------+--------------+--------------+
 
 
-      .. figure:: /_static/images/en-us_image_0000002234232204.png
+      .. figure:: /_static/images/en-us_image_0000002586393721.png
          :alt: **Figure 39** Field settings
 
          **Figure 39** Field settings
@@ -739,13 +745,13 @@ During dimension modeling, create three lookup table dimensions (**vendor**, **r
    d. In the **Hierarchy Settings** area, click **Add** to create two layers as shown in the figures below.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269111689.png
+      .. figure:: /_static/images/en-us_image_0000002586393783.png
          :alt: **Figure 40** Layer 1
 
          **Figure 40** Layer 1
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191785.png
+      .. figure:: /_static/images/en-us_image_0000002555873820.png
          :alt: **Figure 41** Layer 2
 
          **Figure 41** Layer 2
@@ -764,7 +770,7 @@ During dimension modeling, create three lookup table dimensions (**vendor**, **r
    -  If an item in **Sync Status** is displayed as **Failed**, click **View History** in the row. On the page displayed, click the **History** tab to view logs. Troubleshoot the fault based on the logs. After the fault is rectified, select the dimension table, click **Synchronize** above the dimension table list, and click **OK** in the dialog box displayed. If the fault persists, contact technical support for assistance.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234232148.png
+   .. figure:: /_static/images/en-us_image_0000002586553657.png
       :alt: **Figure 42** Sync Status of the dimension tables
 
       **Figure 42** Sync Status of the dimension tables
@@ -799,7 +805,7 @@ During dimensional modeling, create a fact table named **stroke_order** for the 
    .. table:: **Table 12** Dimension fields
 
       +-----+-----------------------+----------------------+-----------+--------------+--------------+--------------+---------------------+----------------------+-------------+----------------------+
-      | No. | Field Name            | Field Code           | Data Type | Primary Key  | Partition    | Not Null     | Associated Standard | Associated Dimension | Role        | Description          |
+      | No. | Field Name            | Field English Name   | Data Type | Primary Key  | Partition    | Not Null     | Associated Standard | Associated Dimension | Role        | Description          |
       +=====+=======================+======================+===========+==============+==============+==============+=====================+======================+=============+======================+
       | 1   | rate_code_id          | rate_code_id         | BIGINT    | Not selected | Not selected | Not selected | ``-``               | rate_code            | dim\_       | ``-``                |
       +-----+-----------------------+----------------------+-----------+--------------+--------------+--------------+---------------------+----------------------+-------------+----------------------+
@@ -819,7 +825,7 @@ During dimensional modeling, create a fact table named **stroke_order** for the 
    .. table:: **Table 13** Measure fields
 
       +-----+-----------------------+-----------------------+----------------+--------------+--------------+--------------+---------------------+
-      | No. | Field Name            | Field Code            | Data Type      | Primary Key  | Partition    | Not Null     | Associated Standard |
+      | No. | Field Name            | Field English Name    | Data Type      | Primary Key  | Partition    | Not Null     | Associated Standard |
       +=====+=======================+=======================+================+==============+==============+==============+=====================+
       | 6   | pu_location_id        | pu_location_id        | STRING         | Not selected | Not selected | Not selected | ``-``               |
       +-----+-----------------------+-----------------------+----------------+--------------+--------------+--------------+---------------------+
@@ -841,7 +847,7 @@ During dimensional modeling, create a fact table named **stroke_order** for the 
       +-----+-----------------------+-----------------------+----------------+--------------+--------------+--------------+---------------------+
 
 
-   .. figure:: /_static/images/en-us_image_0000002269111789.png
+   .. figure:: /_static/images/en-us_image_0000002586553753.png
       :alt: **Figure 43** Fact table fields
 
       **Figure 43** Fact table fields
@@ -894,7 +900,7 @@ In this example, you need to create the technical metrics listed in :ref:`Table 
    b. On the **Create Atomic Metric** page, set the parameters as shown in the figure below and click **Publish**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191609.png
+      .. figure:: /_static/images/en-us_image_0000002586553669.png
          :alt: **Figure 44** Creating an atomic metric
 
          **Figure 44** Creating an atomic metric
@@ -908,7 +914,7 @@ In this example, you need to create the technical metrics listed in :ref:`Table 
       On the **Technical Metrics** page, click the **Derivative Metrics** tab and click **Create**. On the **Create Derivative Metric** page, set the parameters as shown in the figure below. After the configuration is complete, click **Trial Run**. In the dialog box displayed, click **Execute**. If the trial running is successful, click **Save**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269111481.png
+      .. figure:: /_static/images/en-us_image_0000002586553655.png
          :alt: **Figure 45** Creating a derivative metric named total_amount_(payment_type)
 
          **Figure 45** Creating a derivative metric named total_amount_(payment_type)
@@ -918,7 +924,7 @@ In this example, you need to create the technical metrics listed in :ref:`Table 
       On the **Technical Metrics** page, click the **Derivative Metrics** tab and click **Create**. On the **Create Derivative Metric** page, set the parameters as shown in the figure below. After the configuration is complete, click **Trial Run**. In the dialog box displayed, click **Execute**. If the trial running is successful, click **Save**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234232464.png
+      .. figure:: /_static/images/en-us_image_0000002586553761.png
          :alt: **Figure 46** Creating a derivative metric named total_amount_(rate_code)
 
          **Figure 46** Creating a derivative metric named total_amount_(rate_code)
@@ -928,7 +934,7 @@ In this example, you need to create the technical metrics listed in :ref:`Table 
       On the **Technical Metrics** page, click the **Derivative Metrics** tab and click **Create**. On the **Create Derivative Metric** page, set the parameters as shown in the figure below. After the configuration is complete, click **Trial Run**. In the dialog box displayed, click **Execute**. If the trial running is successful, click **Save**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191877.png
+      .. figure:: /_static/images/en-us_image_0000002555873834.png
          :alt: **Figure 47** Creating a derivative metric named total_amount_(vendor,stroke_order.dim_dropoff_date_key)
 
          **Figure 47** Creating a derivative metric named total_amount_(vendor,stroke_order.dim_dropoff_date_key)
@@ -965,7 +971,7 @@ Create the three summary tables listed in :ref:`Table 16 <dataartsstudio_04_0007
       Set the basic settings as shown in the figure below.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191833.png
+      .. figure:: /_static/images/en-us_image_0000002586553743.png
          :alt: **Figure 48** Creating a summary table named dws_payment_type
 
          **Figure 48** Creating a summary table named dws_payment_type
@@ -973,31 +979,31 @@ Create the three summary tables listed in :ref:`Table 16 <dataartsstudio_04_0007
       On the **Field Settings** tab page, click **Add**, enter the time field name, and select the data type.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234232132.png
-         :alt: **Figure 49** Field settings
+      .. figure:: /_static/images/en-us_image_0000002555873736.png
+         :alt: **Figure 49** Field settings 1
 
-         **Figure 49** Field settings
+         **Figure 49** Field settings 1
 
       On the **Field Settings** tab page, click **Add** to add the derivative metric **total_amount_(payment_mode)**. Set associated objects and select corresponding metrics. You can add only published derivative or compound metrics that are associated with the specified statistical dimension.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191925.png
-         :alt: **Figure 50** Field settings
+      .. figure:: /_static/images/en-us_image_0000002555714208.png
+         :alt: **Figure 50** Field settings 2
 
-         **Figure 50** Field settings
+         **Figure 50** Field settings 2
 
       Click **Save**.
 
    b. On the **Summary Tables** page, choose **City transportation** > **Trip records** > **Record statistics** in the directory tree, and click **Create** to create a summary table named **dws_rate_code**. On the **Create Summary Table** page, set the parameters and click **Save**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269111441.png
+      .. figure:: /_static/images/en-us_image_0000002586393685.png
          :alt: **Figure 51** Creating a summary table named dws_rate_code (Basic Settings)
 
          **Figure 51** Creating a summary table named dws_rate_code (Basic Settings)
 
 
-      .. figure:: /_static/images/en-us_image_0000002269191821.png
+      .. figure:: /_static/images/en-us_image_0000002555714186.png
          :alt: **Figure 52** Creating a summary table named dws_rate_code (Field Settings)
 
          **Figure 52** Creating a summary table named dws_rate_code (Field Settings)
@@ -1005,13 +1011,13 @@ Create the three summary tables listed in :ref:`Table 16 <dataartsstudio_04_0007
    c. On the **Summary Tables** page, choose **City transportation** > **Trip records** > **Record statistics** in the directory tree, and click **Create** to create a summary table named **dws_vendor**. On the **Create Summary Table** page, set the parameters and click **Save**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072232.png
+      .. figure:: /_static/images/en-us_image_0000002555873718.png
          :alt: **Figure 53** Creating a summary table named dws_vendor (Basic Settings)
 
          **Figure 53** Creating a summary table named dws_vendor (Basic Settings)
 
 
-      .. figure:: /_static/images/en-us_image_0000002234072400.png
+      .. figure:: /_static/images/en-us_image_0000002586553693.png
          :alt: **Figure 54** Creating a summary table named dws_vendor (Field Settings)
 
          **Figure 54** Creating a summary table named dws_vendor (Field Settings)
@@ -1030,10 +1036,10 @@ Reviewing an Application
 #. Choose **Metrics** > **Review Center** in the left navigation pane, click the **Pending Review** tab, select the objects to be reviewed in the list, and click **Review** above the list.
 #. Enter review comments and click **Accept**.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234232452.png
-.. |image2| image:: /_static/images/en-us_image_0000002234072548.png
-.. |image3| image:: /_static/images/en-us_image_0000002234232276.png
-.. |image4| image:: /_static/images/en-us_image_0000002234232252.png
-.. |image5| image:: /_static/images/en-us_image_0000002269191701.png
-.. |image6| image:: /_static/images/en-us_image_0000002234232216.png
-.. |image7| image:: /_static/images/en-us_image_0000002269111817.png
+.. |image1| image:: /_static/images/en-us_image_0000002586393803.png
+.. |image2| image:: /_static/images/en-us_image_0000002555873826.png
+.. |image3| image:: /_static/images/en-us_image_0000002555714150.png
+.. |image4| image:: /_static/images/en-us_image_0000002586393739.png
+.. |image5| image:: /_static/images/en-us_image_0000002586393749.png
+.. |image6| image:: /_static/images/en-us_image_0000002586393723.png
+.. |image7| image:: /_static/images/en-us_image_0000002555873844.png

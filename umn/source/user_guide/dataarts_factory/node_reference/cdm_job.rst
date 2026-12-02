@@ -8,7 +8,7 @@ CDM Job
 Functions
 ---------
 
-The CDM Job node is used to run a predefined CDM job for data migration.
+The CDM Job node is used to run a predefined CDM job for data migration. This node works with DataArts Migration to schedule CDM jobs in DataArts Factory. This node is used to execute a job in a specified CDM cluster.
 
 .. note::
 
@@ -72,8 +72,9 @@ Parameters
    |                                                                |                       |                                                                                                                                                                                                                                                              |
    |                                                                |                       | -  **Yes**: The node task will be re-executed, and the following parameters must be configured:                                                                                                                                                              |
    |                                                                |                       |                                                                                                                                                                                                                                                              |
-   |                                                                |                       |    -  Maximum Retries                                                                                                                                                                                                                                        |
-   |                                                                |                       |    -  Retry Interval (seconds)                                                                                                                                                                                                                               |
+   |                                                                |                       |    -  **Retry upon Timeout**                                                                                                                                                                                                                                 |
+   |                                                                |                       |    -  **Maximum Retries**                                                                                                                                                                                                                                    |
+   |                                                                |                       |    -  **Retry Interval (seconds)**                                                                                                                                                                                                                           |
    |                                                                |                       |                                                                                                                                                                                                                                                              |
    |                                                                |                       | -  **No**: The node will not be re-executed. This is the default setting.                                                                                                                                                                                    |
    |                                                                |                       |                                                                                                                                                                                                                                                              |
@@ -132,15 +133,15 @@ Parameters
    | View Details | Click |image12| to view details about the table created based on the output lineage.                                                                        |
    +--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-.. |image1| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image2| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image3| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image4| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image5| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image6| image:: /_static/images/en-us_image_0000002269118733.png
-.. |image7| image:: /_static/images/en-us_image_0000002269198773.png
-.. |image8| image:: /_static/images/en-us_image_0000002269198765.png
-.. |image9| image:: /_static/images/en-us_image_0000002234079480.png
-.. |image10| image:: /_static/images/en-us_image_0000002269118737.png
-.. |image11| image:: /_static/images/en-us_image_0000002269198821.png
-.. |image12| image:: /_static/images/en-us_image_0000002269118733.png
+.. |image1| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image2| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image3| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image4| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image5| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image6| image:: /_static/images/en-us_image_0000002555877222.png
+.. |image7| image:: /_static/images/en-us_image_0000002586557147.png
+.. |image8| image:: /_static/images/en-us_image_0000002586397189.png
+.. |image9| image:: /_static/images/en-us_image_0000002586557145.png
+.. |image10| image:: /_static/images/en-us_image_0000002555717598.png
+.. |image11| image:: /_static/images/en-us_image_0000002555877228.png
+.. |image12| image:: /_static/images/en-us_image_0000002555877222.png

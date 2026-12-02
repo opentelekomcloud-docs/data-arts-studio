@@ -7,7 +7,7 @@ Configuring Link Parameters
 
 -  :ref:`OBS Link Parameters <dataartsstudio_01_0045>`
 -  :ref:`PostgreSQL/SQLServer Link Parameters <dataartsstudio_01_0044>`
--  :ref:`GaussDB(DWS) Link Parameters <dataartsstudio_01_0226>`
+-  :ref:`DWS Link Parameters <dataartsstudio_01_0226>`
 -  :ref:`RDS for MySQL/MySQL Database Link Parameters <dataartsstudio_01_1211>`
 -  :ref:`Oracle Database Link Parameters <dataartsstudio_01_1212>`
 -  :ref:`DLI Link Parameters <dataartsstudio_01_0036>`
@@ -31,7 +31,11 @@ Configuring Link Parameters
 -  :ref:`ShenTong Database Link Parameters <dataartsstudio_01_0290>`
 -  :ref:`LogHub (SLS) Link Parameters <dataartsstudio_01_0288>`
 -  :ref:`CloudTable OpenTSDB Link Parameters <dataartsstudio_01_0037>`
+-  :ref:`Doris Link Parameters <dataartsstudio_01_1215>`
 -  :ref:`YASHAN Link Parameters <dataartsstudio_01_1628>`
+-  :ref:`Rest Client Link Parameters <dataartsstudio_01_1631>`
+-  :ref:`REDSHIFT Link Parameters <dataartsstudio_01_1642>`
+-  :ref:`IBM Db2 Link Parameters <dataartsstudio_01_1643>`
 
 .. toctree::
    :maxdepth: 1
@@ -39,7 +43,7 @@ Configuring Link Parameters
 
    obs_link_parameters
    postgresql_sqlserver_link_parameters
-   gaussdbdws_link_parameters
+   dws_link_parameters
    rds_for_mysql_mysql_database_link_parameters
    oracle_database_link_parameters
    dli_link_parameters
@@ -63,4 +67,8 @@ Configuring Link Parameters
    shentong_database_link_parameters
    loghub_sls_link_parameters
    cloudtable_opentsdb_link_parameters
+   doris_link_parameters
    yashan_link_parameters
+   rest_client_link_parameters
+   redshift_link_parameters
+   ibm_db2_link_parameters

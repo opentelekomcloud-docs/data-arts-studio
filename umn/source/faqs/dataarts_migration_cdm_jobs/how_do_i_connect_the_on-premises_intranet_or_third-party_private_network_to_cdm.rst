@@ -30,7 +30,7 @@ In the figure, the intranet can be either an enterprise's data center or the int
 
 .. _dataartsstudio_03_0033__en-us_topic_0108275483_fig014831163019:
 
-.. figure:: /_static/images/en-us_image_0000002234237092.png
+.. figure:: /_static/images/en-us_image_0000002555713332.png
    :alt: **Figure 1** Network topology example
 
    **Figure 1** Network topology example
@@ -52,7 +52,7 @@ Procedure
 
    .. _dataartsstudio_03_0033__en-us_topic_0108275483_fig30424171101712:
 
-   .. figure:: /_static/images/en-us_image_0000002234077236.png
+   .. figure:: /_static/images/en-us_image_0000002586392931.png
       :alt: **Figure 2** Configuring port mapping
 
       **Figure 2** Configuring port mapping

@@ -15,7 +15,7 @@ Scenario
 You can click |image2| on the **Map Field** page and select **Add** to customize a new field. This field is usually used to mark the database source to ensure the integrity of the data imported to the migration destination.
 
 
-.. figure:: /_static/images/en-us_image_0000002234237032.png
+.. figure:: /_static/images/en-us_image_0000002586395293.png
    :alt: **Figure 1** Field mapping
 
    **Figure 1** Field mapping
@@ -24,7 +24,7 @@ Currently, the following field types are supported:
 
 -  **Constant Parameter**
 
-   Constant parameters are fixed parameters and do not need to be reconfigured. For example, **lable** = **friends** is used to identify a constant value.
+   Constant parameters are fixed parameters and do not need to be reconfigured. For example, **label** = **friends** is used to identify a constant value.
 
 -  **Variables**
 
@@ -53,7 +53,7 @@ Constraints
 
 -  If a source field type is not supported, convert the field type to a type supported by CDM by referring to :ref:`Converting Unsupported Data Types <dataartsstudio_01_0209>`.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269197469.png
-.. |image2| image:: /_static/images/en-us_image_0000002234077148.png
-.. |image3| image:: /_static/images/en-us_image_0000002269116389.png
-.. |image4| image:: /_static/images/en-us_image_0000002234077176.png
+.. |image1| image:: /_static/images/en-us_image_0000002586555709.png
+.. |image2| image:: /_static/images/en-us_image_0000002555875318.png
+.. |image3| image:: /_static/images/en-us_image_0000002586555247.png
+.. |image4| image:: /_static/images/en-us_image_0000002555875326.png

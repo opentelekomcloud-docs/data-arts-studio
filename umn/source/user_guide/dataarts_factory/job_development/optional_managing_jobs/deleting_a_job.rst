@@ -23,7 +23,7 @@ Deleting a Script
 #. In the job directory, right-click the job that you want to delete and choose **Delete** from the shortcut menu.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234238264.png
+   .. figure:: /_static/images/en-us_image_0000002555716160.png
       :alt: **Figure 1** Deleting a job
 
       **Figure 1** Deleting a job
@@ -40,12 +40,12 @@ Batch Deleting Scripts
 #. Select the jobs to be deleted, click |image2|, and select **Batch Delete**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234238260.png
+   .. figure:: /_static/images/en-us_image_0000002555875784.png
       :alt: **Figure 2** Deleting jobs
 
       **Figure 2** Deleting jobs
 
 #. In the displayed dialog box, click **OK**.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234235716.png
-.. |image2| image:: /_static/images/en-us_image_0000002234235716.png
+.. |image1| image:: /_static/images/en-us_image_0000002555715316.png
+.. |image2| image:: /_static/images/en-us_image_0000002555715316.png

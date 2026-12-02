@@ -13,7 +13,7 @@ CDM supports scheduled execution of table/file migration jobs by minute, hour, d
 
    -  If you use DataArts Studio DataArts Factory to schedule the CDM migration job and configure this parameter, both configurations take effect. To ensure unified service logic and avoid scheduling conflicts, enable job scheduling in DataArts Factory and do not configure a scheduled task for the job in DataArts Migration.
 
-   -  The scheduled execution function uses the Java Quartz timer, which is similar to the Cron expression configuration. It parses the minute, hour, day, and month of the start time, and constructs a cronb expression.
+   -  The scheduled execution function uses the Java Quartz timer, which is similar to the Cron expression configuration. It parses the minute, hour, day, and month of the start time, and constructs a cron expression.
 
       For example, in the daily scheduling mode where the interval is set to 1 day: if the current time is 2022-10-14 12:00 and the start time is set to 2022-10-14 00:00, the job is executed at 2022-10-15 00:00; if the current time is 2022-10-14 12:00 and the start time is set to 2022-10-14 00:00, the job is executed at 2022-10-15 00:00.
 
@@ -29,7 +29,7 @@ CDM allows jobs to be executed every several minutes. It is recommended that the
 -  **End Time**: This parameter is optional. If it is not set, the scheduled job keeps being automatically executed. If it is set, the scheduled job will be automatically stopped at the end time.
 
 
-.. figure:: /_static/images/en-us_image_0000002269120405.png
+.. figure:: /_static/images/en-us_image_0000002586397335.png
    :alt: **Figure 1** Scheduling job execution by minute
 
    **Figure 1** Scheduling job execution by minute
@@ -57,7 +57,7 @@ CDM allows jobs to be executed every several hours.
    -  **End Time**: This parameter is optional, which indicates the time when the scheduled job is automatically stopped. If this parameter is not set, the scheduled job keeps being automatically executed.
 
 
-.. figure:: /_static/images/en-us_image_0000002234241012.png
+.. figure:: /_static/images/en-us_image_0000002586557289.png
    :alt: **Figure 2** Scheduling job execution by hour
 
    **Figure 2** Scheduling job execution by hour
@@ -76,7 +76,7 @@ CDM allows jobs to be executed every several days.
    -  **End Time**: This parameter is optional, which indicates the time when the scheduled job is automatically stopped. If this parameter is not set, the scheduled job keeps being automatically executed.
 
 
-.. figure:: /_static/images/en-us_image_0000002234241072.png
+.. figure:: /_static/images/en-us_image_0000002555717736.png
    :alt: **Figure 3** Scheduling job execution by day
 
    **Figure 3** Scheduling job execution by day
@@ -96,7 +96,7 @@ CDM allows jobs to be executed every several weeks.
    -  **End Time**: This parameter is optional, which indicates the time when the scheduled job is automatically stopped. If this parameter is not set, the scheduled job keeps being automatically executed.
 
 
-.. figure:: /_static/images/en-us_image_0000002234241004.png
+.. figure:: /_static/images/en-us_image_0000002586557287.png
    :alt: **Figure 4** Scheduling job execution by week
 
    **Figure 4** Scheduling job execution by week
@@ -116,7 +116,7 @@ CDM allows jobs to be executed every several months.
    -  **End Time**: This parameter is optional, which indicates the time when the scheduled job is automatically stopped. If this parameter is not set, the scheduled job keeps being automatically executed.
 
 
-.. figure:: /_static/images/en-us_image_0000002234081196.png
+.. figure:: /_static/images/en-us_image_0000002586557291.png
    :alt: **Figure 5** Scheduling job execution by month
 
    **Figure 5** Scheduling job execution by month

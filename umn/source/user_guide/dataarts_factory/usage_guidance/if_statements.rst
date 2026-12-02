@@ -26,7 +26,7 @@ Generally, you can determine the IF statement branch to be executed based on whe
 
 .. _dataartsstudio_01_0583__en-us_topic_0000001162343901_en-us_topic_0000001073100734_fig1727424664320:
 
-.. figure:: /_static/images/en-us_image_0000002269116645.png
+.. figure:: /_static/images/en-us_image_0000002586395623.png
    :alt: **Figure 1** Example job
 
    **Figure 1** Example job
@@ -37,15 +37,22 @@ Generally, you can determine the IF statement branch to be executed based on whe
 
 #. Click the **Workspaces** tab. In the workspace list, locate the target workspace and click **DataArts Factory**. The DataArts Factory console is displayed.
 
-#. On the **Develop Job** page, create a job, drag a CDM node and two Dummy nodes and drop them on the canvas in the right pane. Click and hold |image1| to connect the CDM node to the Dummy nodes, as shown in :ref:`Figure 1 <dataartsstudio_01_0583__en-us_topic_0000001162343901_en-us_topic_0000001073100734_fig1727424664320>`.
+#. On the **Develop Job** page, create a job, drag a CDM node and two Dummy nodes to the canvas, and click and hold |image1| to connect the CDM node to the Dummy nodes, as shown in :ref:`Figure 2 <dataartsstudio_01_0583__fig142049491826>`.
 
    Set the **Failure Policy** for the CDM node to **Go to the next node**.
 
+   .. _dataartsstudio_01_0583__fig142049491826:
 
-   .. figure:: /_static/images/en-us_image_0000002269196749.png
-      :alt: **Figure 2** Configuring the failure policy for the CDM node
+   .. figure:: /_static/images/en-us_image_0000002586395623.png
+      :alt: **Figure 2** Example job
 
-      **Figure 2** Configuring the failure policy for the CDM node
+      **Figure 2** Example job
+
+
+   .. figure:: /_static/images/en-us_image_0000002586395635.png
+      :alt: **Figure 3** Configuring the failure policy for the CDM node
+
+      **Figure 3** Configuring the failure policy for the CDM node
 
 #. Right-click the connection line and select **Set Condition**. In the **Edit EL Expression** dialog box, enter the IF statement in the text box.
 
@@ -59,20 +66,20 @@ Generally, you can determine the IF statement branch to be executed based on whe
    After entering the IF statement expression, you can select either **Skip all subsequent nodes** or **Skip the next node** for **Failure Policy**. After the configuration is complete, click **OK** to save the job.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077448.png
-      :alt: **Figure 3** Configuring a failure policy
+   .. figure:: /_static/images/en-us_image_0000002555875660.png
+      :alt: **Figure 4** Configuring a failure policy
 
-      **Figure 3** Configuring a failure policy
+      **Figure 4** Configuring a failure policy
 
 #. Click **Test** to test the job and view the execution result on the **Monitor Instance** page.
 
 #. After the job is executed, view the job instance running result on the **Monitor Instance** page. The execution result meets the expectation. If the execution result is **fail**, branch A is skipped and branch B is executed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196757.png
-      :alt: **Figure 4** Job execution result
+   .. figure:: /_static/images/en-us_image_0000002555716044.png
+      :alt: **Figure 5** Job execution result
 
-      **Figure 4** Job execution result
+      **Figure 5** Job execution result
 
 .. _dataartsstudio_01_0583__en-us_topic_0000001162343901_section191402715452:
 
@@ -89,28 +96,28 @@ Analysis: The execution result of the select statement on the Hive SQL node is a
 
    In this scenario, the loop expression cannot be replaced by the StringUtil expression **#{StringUtil.split(StringUtil.split(StringUtil.split(Job.getNodeOutput("Name of the previous node"),"]")[0],"[")[0],"\\\\"")[0]}** because the StringUtil expression returns a string which cannot be compared with the standard data of the int type.
 
-:ref:`Figure 5 <dataartsstudio_01_0583__en-us_topic_0000001162343901_fig1639792911135>` shows the job orchestration.
+:ref:`Figure 6 <dataartsstudio_01_0583__en-us_topic_0000001162343901_fig1639792911135>` shows the job orchestration.
 
 .. _dataartsstudio_01_0583__en-us_topic_0000001162343901_fig1639792911135:
 
-.. figure:: /_static/images/en-us_image_0000002234237324.png
-   :alt: **Figure 5** Example job
+.. figure:: /_static/images/en-us_image_0000002586395639.png
+   :alt: **Figure 6** Example job
 
-   **Figure 5** Example job
+   **Figure 6** Example job
 
 Key configurations of the For Each node are as follows:
 
 -  **Dataset**: Enter the execution result of the select statement on the Hive SQL node. Use the **#{Job.getNodeOutput('HIVE')}** expression, where **HIVE** is the name of the previous node.
 -  **Subjob Parameter Name**: Enter the parameter defined in the subjob. Transfer the output of the previous node of the main job to the sub-job for use. The variable name is **result**, and its value is a column in the dataset. The EL expression **#{Loop.dataArray[0][0]}** or **#{Loop.current[]}** is used. This example uses **{Loop.dataArray[0][0]}** as an example.
 
-The sub-job selected on the For Each node determines the IF statement branch to be executed based on the subjob parameter transferred from the For Each node. :ref:`Figure 6 <dataartsstudio_01_0583__en-us_topic_0000001162343901_fig517111111225>` shows the job orchestration.
+The sub-job selected on the For Each node determines the IF statement branch to be executed based on the subjob parameter transferred from the For Each node. :ref:`Figure 7 <dataartsstudio_01_0583__en-us_topic_0000001162343901_fig517111111225>` shows the job orchestration.
 
 .. _dataartsstudio_01_0583__en-us_topic_0000001162343901_fig517111111225:
 
-.. figure:: /_static/images/en-us_image_0000002234077436.png
-   :alt: **Figure 6** Example sub-job
+.. figure:: /_static/images/en-us_image_0000002555875656.png
+   :alt: **Figure 7** Example sub-job
 
-   **Figure 6** Example sub-job
+   **Figure 7** Example sub-job
 
 The IF statement is the key configuration of the subjob. This example uses the expression **${result}** to obtain the value of the job parameter.
 
@@ -128,7 +135,14 @@ Developing a Subjob
 
 #. Click the **Workspaces** tab. In the workspace list, locate the target workspace and click **DataArts Factory**. The DataArts Factory console is displayed.
 
-#. On the **Develop Job** page, create a data development subjob For Each. Drag four Dummy nodes and drop them on the canvas, click and hold |image2| to connect them, as shown in :ref:`Figure 6 <dataartsstudio_01_0583__en-us_topic_0000001162343901_fig517111111225>`.
+#. On the **Develop Job** page, create a data development subjob For Each. Drag four Dummy nodes to the canvas, click and hold |image2| to connect them, as shown in :ref:`Figure 8 <dataartsstudio_01_0583__fig13653203219520>`.
+
+   .. _dataartsstudio_01_0583__fig13653203219520:
+
+   .. figure:: /_static/images/en-us_image_0000002555875656.png
+      :alt: **Figure 8** Example sub-job
+
+      **Figure 8** Example sub-job
 
 #. Right-click the connection line and select **Set Condition**. In the **Edit EL Expression** dialog box, enter the IF statement in the text box.
 
@@ -149,16 +163,23 @@ Developing a Subjob
 #. Configure job parameters. Set the parameter name to **result**. This parameter is only used by the For Each node in the main job **testif** to identify subjob parameters. You do not need to set the parameter value.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196765.png
-      :alt: **Figure 7** Configuring job parameters
+   .. figure:: /_static/images/en-us_image_0000002555875672.png
+      :alt: **Figure 9** Configuring job parameters
 
-      **Figure 7** Configuring job parameters
+      **Figure 9** Configuring job parameters
 
 #. Save the job.
 
 Developing a Job
 
-#. On the **Develop Job** page, create a data development job named **testif**. Drag a HIVE SQL node and a For Each node and drop them on the canvas. Click and hold |image3| to connect the nodes, as shown in :ref:`Figure 5 <dataartsstudio_01_0583__en-us_topic_0000001162343901_fig1639792911135>`.
+#. On the **Develop Job** page, create a data development job named **testif**. Drag a Hive SQL node and a For Each node to the canvas. Click and hold |image3| to connect the nodes, as shown in :ref:`Figure 10 <dataartsstudio_01_0583__fig33015321787>`.
+
+   .. _dataartsstudio_01_0583__fig33015321787:
+
+   .. figure:: /_static/images/en-us_image_0000002586395639.png
+      :alt: **Figure 10** Example job
+
+      **Figure 10** Example job
 
 #. Configure properties for the HIVE SQL node. Reference the following SQL script (there is no special requirement for other properties):
 
@@ -168,10 +189,10 @@ Developing a Job
       SELECT count(*) FROM student_score WHERE score> "85" ;
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077496.png
-      :alt: **Figure 8** HIVE SQL script execution result
+   .. figure:: /_static/images/en-us_image_0000002586395647.png
+      :alt: **Figure 11** HIVE SQL script execution result
 
-      **Figure 8** HIVE SQL script execution result
+      **Figure 11** HIVE SQL script execution result
 
 #. Configure properties for the For Each node.
 
@@ -180,10 +201,10 @@ Developing a Job
    -  **Subjob Parameter Name**: Enter the parameter defined in the subjob. Transfer the output of the previous node of the main job to the sub-job for use. The variable name is **result** (parameter name of the subjob), and its value is a column in the dataset. The EL expression **#{Loop.dataArray[0][0]}** is used.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196781.png
-      :alt: **Figure 9** Properties of the For Each node
+   .. figure:: /_static/images/en-us_image_0000002555716056.png
+      :alt: **Figure 12** Properties of the For Each node
 
-      **Figure 9** Properties of the For Each node
+      **Figure 12** Properties of the For Each node
 
 #. Save the job.
 
@@ -196,10 +217,10 @@ Testing the Main Job
 #. After the job is executed, view the execution result of the subjob **foreach** on the **Monitor Instance** page. The execution result meets the expectation. Currently, the execution result of the Hive SQL statement is **4**. Therefore, the **>5** and **=5** branches are skipped, and the **<5** branch is successfully executed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196741.png
-      :alt: **Figure 10** Execution result of the subjob
+   .. figure:: /_static/images/en-us_image_0000002586395633.png
+      :alt: **Figure 13** Execution result of the subjob
 
-      **Figure 10** Execution result of the subjob
+      **Figure 13** Execution result of the subjob
 
 .. _dataartsstudio_01_0583__section1626375417376:
 
@@ -214,12 +235,11 @@ If you choose the **AND** policy, the node will be executed only if all of the I
 
 If you choose neither, the **OR** policy will be used.
 
-.. _dataartsstudio_01_0583__fig1727474115310:
 
-.. figure:: /_static/images/en-us_image_0000002234237348.png
-   :alt: **Figure 11** A job with multiple IF statements
+.. figure:: /_static/images/en-us_image_0000002555875682.png
+   :alt: **Figure 14** A job with multiple IF statements
 
-   **Figure 11** A job with multiple IF statements
+   **Figure 14** A job with multiple IF statements
 
 **Configuration Method**
 
@@ -241,7 +261,14 @@ Develop a job.
 
 #. On the **Develop Job** page, create a data development job.
 
-#. Drag three DWS SQL operators as parent nodes and one Python operator as a child node to the canvas. Click and hold |image4| to connect the nodes to orchestrate the job shown in :ref:`Figure 11 <dataartsstudio_01_0583__fig1727474115310>`.
+#. Drag three DWS SQL nodes as parent nodes and one Python node as a child node to the canvas. Click and hold |image4| to connect the nodes, as shown in :ref:`Figure 15 <dataartsstudio_01_0583__fig7417191913118>`.
+
+   .. _dataartsstudio_01_0583__fig7417191913118:
+
+   .. figure:: /_static/images/en-us_image_0000002555875682.png
+      :alt: **Figure 15** A job with multiple IF statements
+
+      **Figure 15** A job with multiple IF statements
 
 #. Right-click the connection line and select **Set Condition**. In the **Edit EL Expression** dialog box, enter the IF statement in the text box.
 
@@ -270,20 +297,20 @@ Test the job.
    If :ref:`Multi-IF Policy <dataartsstudio_01_0583__li1065634413613>` is set to **OR**, the **showtables** node is executed and the job execution is complete.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234237268.png
-      :alt: **Figure 12** How the job runs if Multi-IF Policy is OR
+   .. figure:: /_static/images/en-us_image_0000002586395619.png
+      :alt: **Figure 16** How the job runs if Multi-IF Policy is OR
 
-      **Figure 12** How the job runs if Multi-IF Policy is OR
+      **Figure 16** How the job runs if Multi-IF Policy is OR
 
    If :ref:`Multi-IF Policy <dataartsstudio_01_0583__li1065634413613>` is set to **AND**, the **showtables** node is skipped and the job execution is complete.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077444.png
-      :alt: **Figure 13** How the job runs if Multi-IF Policy is AND
+   .. figure:: /_static/images/en-us_image_0000002555716032.png
+      :alt: **Figure 17** How the job runs if Multi-IF Policy is AND
 
-      **Figure 13** How the job runs if Multi-IF Policy is AND
+      **Figure 17** How the job runs if Multi-IF Policy is AND
 
-.. |image1| image:: /_static/images/en-us_image_0000002269116637.png
-.. |image2| image:: /_static/images/en-us_image_0000002234237300.png
-.. |image3| image:: /_static/images/en-us_image_0000002269196709.png
-.. |image4| image:: /_static/images/en-us_image_0000002234237340.png
+.. |image1| image:: /_static/images/en-us_image_0000002586555575.png
+.. |image2| image:: /_static/images/en-us_image_0000002586395629.png
+.. |image3| image:: /_static/images/en-us_image_0000002555716028.png
+.. |image4| image:: /_static/images/en-us_image_0000002555875676.png

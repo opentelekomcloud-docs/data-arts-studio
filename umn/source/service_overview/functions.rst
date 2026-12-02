@@ -5,6 +5,8 @@
 Functions
 =========
 
+This section outlines the key features supported by the modules of DataArts Studio.
+
 DataArts Migration: Efficient Ingestion of Multiple Heterogeneous Data Sources
 ------------------------------------------------------------------------------
 
@@ -13,7 +15,7 @@ DataArts Migration can help you seamlessly migrate batch data between 30+ homoge
 DataArts Migration uses a distributed compute framework and concurrent processing techniques to help you migrate enterprise data in batches without any downtime and rapidly build desired data structures.
 
 
-.. figure:: /_static/images/en-us_image_0000002234068868.png
+.. figure:: /_static/images/en-us_image_0000002586391589.png
    :alt: **Figure 1** DataArts Migration
 
    **Figure 1** DataArts Migration
@@ -48,13 +50,15 @@ You can manage data on the wizard-based task management page. You can easily cre
 
    Data that fails to be processed during migration, is filtered out and is not compliant with conversion or cleansing rules is recorded in dirty data logs. You can easily analyze abnormal data. You can also set a threshold for the dirty data ratio to determine whether a task is successful.
 
+For more information about DataArts Migration, see sections "Overview", "Creating a CDM Cluster", "Creating a Link Between CDM and a Data Source", and "Creating a Job in a CDM Cluster" in the *User Guide* in *DataArts Studio Usage Guide*.
+
 DataArts Architecture: Visualized, Automated, and Intelligent Data Modeling
 ---------------------------------------------------------------------------
 
 DataArts Architecture incorporates data governance methods. You can use it to visualize data governance operations, connect data from different layers, formulate data standards, and generate data assets. You can standardize your data through ER modeling and dimensional modeling. DataArts Architecture is a good option for unified construction of metric platforms. With DataArts Architecture, you can build standard metric systems to eliminate data ambiguity and facilitate communications between different departments. In addition to unifying computing logic, you can use it to query data and explore data value by subject.
 
 
-.. figure:: /_static/images/en-us_image_0000002269108049.png
+.. figure:: /_static/images/en-us_image_0000002586551531.png
    :alt: **Figure 2** DataArts Architecture
 
    **Figure 2** DataArts Architecture
@@ -87,13 +91,15 @@ DataArts Architecture offers the following major functions:
 
       A data mart (DM) aggregates data from multiple layers and consists of a specific analysis object and its related metrics. The DM provides all statistical data by subject.
 
+For more information about DataArts Architecture, see sections "Overview", "Designing Processes", "Designing Subjects", "Logical Models", "Creating a Lookup Table", "Creating Data Standards", "Data Warehouse Planning", "ER Modeling", "Dimensional Modeling", "Data Mart", "Business Metrics", "Technical Metrics", "Review Center", and "Managing the Configuration Center" in *User Guide* in *DataArts Studio Usage Guide*.
+
 DataArts Factory: One-stop Collaborative Development
 ----------------------------------------------------
 
 DataArts Factory provides an intuitive UI and built-in development methods for script and job development. DataArts Factory also supports fully hosted job scheduling, O&M, and monitoring, and incorporates industry data processing pipelines. You can create data development jobs in a few steps, and the entire process is visual. Online jobs can be jointly developed by multiple users. You can use DataArts Factory to manage big data cloud services and quickly build a big data processing center.
 
 
-.. figure:: /_static/images/en-us_image_0000002269188109.png
+.. figure:: /_static/images/en-us_image_0000002586551527.png
    :alt: **Figure 3** DataArts Factory architecture
 
    **Figure 3** DataArts Factory architecture
@@ -102,7 +108,7 @@ DataArts Factory allows you to manage data, develop scripts, and schedule and mo
 
 -  **Data management**
 
-   -  You can manage multiple types of data warehouses, such as GaussDB (DWS), DLI, and MRS Hive.
+   -  You can manage multiple types of data warehouses, such as DWS, DLI, and MRS Hive.
    -  You can use the graphical interface and data definition language (DDL) to manage database tables.
 
 -  **Script development**
@@ -131,6 +137,8 @@ DataArts Factory allows you to manage data, develop scripts, and schedule and mo
    -  You can view the operation details of each job and each node in the job.
    -  You can use various methods to receive notifications when a job or task error occurs.
 
+For more information about DataArts Factory, see sections "Overview", "Data Management", "Script Development", "Job Development", "O&M and Scheduling", and "Configuration and Management" in *User Guide* in *DataArts Studio Usage Guide*.
+
 DataArts Quality: Verifiable and Controllable Data Quality
 ----------------------------------------------------------
 
@@ -143,10 +151,12 @@ DataArts Quality can monitor your data quality, and screen out unqualified data 
    Qualified data must meet the following requirements: integrity, validity, timeliness, consistency, accuracy, and uniqueness. You can standardize data and periodically monitor data across columns, rows, and tables based on quality rules.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234228716.png
+   .. figure:: /_static/images/en-us_image_0000002586551543.png
       :alt: **Figure 4** Data quality rule system
 
       **Figure 4** Data quality rule system
+
+For more information about DataArts Quality, see "Data Quality Monitoring Overview", "Creating a Data Quality Rule", "Creating a Data Quality Job", "Creating a Data Quality Job", "Creating a Data Comparison Job", "Viewing Job Instances", and "Viewing Data Quality Reports" in *User Guide* in *DataArts Studio Usage Guide*.
 
 DataArts Catalog: End-to-End Data Asset Visualization
 -----------------------------------------------------
@@ -158,7 +168,7 @@ With enterprise-class metadata management, you can define your data assets in bu
    Metadata management is vital for data lake governance. You can create policies to collect metadata from your data lake, and customize metadata models to import metadata in batches, associate business data with technical data, manage and use full-link data lineages.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234068876.png
+   .. figure:: /_static/images/en-us_image_0000002586391599.png
       :alt: **Figure 5** Full-link data lineages
 
       **Figure 5** Full-link data lineages
@@ -172,18 +182,20 @@ With enterprise-class metadata management, you can define your data assets in bu
    -  Data maps display the source, destination, and processing logic of a table field.
    -  You can classify and tag data assets as required.
 
+For more information about DataArts Catalog, see sections "Viewing the Workspace Data Map", "Configuring Data Access Permissions", "Configuring Data Security Policies", and "Collecting Metadata of Data Sources" in *User Guide* in *DataArts Studio Usage Guide*.
+
 DataArts DataService: Improved Access, Query, and Search Efficiency
 -------------------------------------------------------------------
 
-DataArts DataService enables you to manage your enterprise APIs centrally, and controls the access to your subjects, profiles, and metrics. It helps improve the experience for data consumers and the efficiency of data asset monetization. You can use DataArts DataService to generate APIs and register the APIs with DataArts DataService for unified management and publication.
-
-DataArts DataService uses a serverless architecture. You only need to focus on the API query logic, without worrying about infrastructure such as the runtime environment. DataArts DataService supports elastic scaling of compute resources, significantly reducing O&M costs.
+DataArts Studio DataArts DataService aims to build a unified data service bus for enterprises to centrally manage internal and external API services. DataArts DataService helps you quickly generate data APIs based on data tables and allows you to manage the full lifecycle of APIs, covering API publishing, management, and O&M. With DataArts DataService, you can implement microservice aggregation, frontend-backend separation, and system integration, and provide functions and data for partners and developers easily and quickly at a low cost and risk.
 
 
-.. figure:: /_static/images/en-us_image_0000002269108033.png
+.. figure:: /_static/images/en-us_image_0000002586391575.png
    :alt: **Figure 6** DataArts DataService architecture
 
    **Figure 6** DataArts DataService architecture
+
+For more information about DataArts DataService, see sections "Overview", "Creating an API", "Debugging an API", "Publishing an API", "Configuring Review Center", "Managing APIs", "Orchestrating APIs", "Calling APIs in DataArts DataService", and "Authorizing API Calling" in *User Guide* in *DataArts Studio Usage Guide*.
 
 DataArts Security: All-Round Protection
 ---------------------------------------
@@ -201,3 +213,12 @@ DataArts Security: All-Round Protection
    DataArts Studio provides the review mechanism for key processes.
 
    Data is managed by level and category throughout the lifecycle, ensuring data privacy compliance and traceability.
+
+For more information about DataArts Security, see sections "Overview", "Unified Permission Governance", "Sensitive Data Governance", "Sensitive Data Protection", "Data Security Operations", "Managing the Recycle Bin", and "Configuration Center" in *User Guide* in *DataArts Studio Usage Guide*.
+
+Management Center
+-----------------
+
+Management Center provides instance management, workspace management, data connection management, and resource migration.
+
+For more information about Management Center, see sections "Data Sources Supported by DataArts Studio", "Creating a DataArts Studio Instance", "Creating a Workspace in Simple Mode", "Configuring DataArts Studio Data Connection Parameters", and "Configuring DataArts Studio Resource Migration" in *User Guide* in *DataArts Studio Usage Guide*.

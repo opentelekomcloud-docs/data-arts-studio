@@ -82,7 +82,7 @@ After selecting the CSV format, you can also configure the following optional su
 
       .. _dataartsstudio_01_0108__en-us_topic_0000001151779460_en-us_topic_0000001151619244_en-us_topic_0123434186_fig87952010132518:
 
-      .. figure:: /_static/images/en-us_image_0000002234236152.png
+      .. figure:: /_static/images/en-us_image_0000002555875448.png
          :alt: **Figure 1** Field value containing the field delimiter
 
          **Figure 1** Field value containing the field delimiter
@@ -341,7 +341,7 @@ The following describes information about the JSON format:
       #. Click |image1| to add a field.
 
 
-         .. figure:: /_static/images/en-us_image_0000002234076308.png
+         .. figure:: /_static/images/en-us_image_0000002555715820.png
             :alt: **Figure 2** Adding a field
 
             **Figure 2** Adding a field
@@ -349,7 +349,7 @@ The following describes information about the JSON format:
       #. Click |image2| to create a converter for the new field.
 
 
-         .. figure:: /_static/images/en-us_image_0000002269115501.png
+         .. figure:: /_static/images/en-us_image_0000002586555361.png
             :alt: **Figure 3** Creating a field converter
 
             **Figure 3** Creating a field converter
@@ -357,7 +357,7 @@ The following describes information about the JSON format:
       #. Set **Converter** to **Expression conversion**, enter **"1.0"** in the **Expression** text box, and click **Save**.
 
 
-         .. figure:: /_static/images/en-us_image_0000002234076300.png
+         .. figure:: /_static/images/en-us_image_0000002586555365.png
             :alt: **Figure 4** Configuring a field converter
 
             **Figure 4** Configuring a field converter
@@ -440,5 +440,5 @@ Solutions to File Format Problems
 
       When you use CDM to export MySQL table data to a CSV file, set **Line Separator** at the migration destination to **%01** (ensure that the value does not appear in the field value). In this way, the line separator in the exported CSV file is **%01**. Then use CDM to import the CSV file to MRS HBase. Set **Line Separator** at the migration source to **%01**. This avoids data truncation.
 
-.. |image1| image:: /_static/images/en-us_image_0000002234236140.png
-.. |image2| image:: /_static/images/en-us_image_0000002269115513.png
+.. |image1| image:: /_static/images/en-us_image_0000002555875442.png
+.. |image2| image:: /_static/images/en-us_image_0000002555715816.png

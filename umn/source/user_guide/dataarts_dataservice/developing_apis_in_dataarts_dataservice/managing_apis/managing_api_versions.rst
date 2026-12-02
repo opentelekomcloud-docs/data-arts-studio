@@ -8,7 +8,7 @@ Managing API Versions
 Scenario
 --------
 
-DataArts DataService allows you to manage APIs by version, and debug and publish APIs of different versions.
+DataArts DataService Exclusive Edition allows you to manage APIs by version, and debug and publish APIs of different versions.
 
 You can also track API changes by API version and compare versions. The system retains 10 latest version records.
 
@@ -32,7 +32,7 @@ To update an API version, you need to edit a published API and publish it again.
 4. On the **Edit API** page, you can modify the basic configuration or data extraction logic of the API, such as the API catalog, description, request method, input parameters, and data extraction method. The API name, request path, protocol, and security authentication cannot be changed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269123357.png
+   .. figure:: /_static/images/en-us_image_0000002555877680.png
       :alt: **Figure 1** Modifying the basic configuration or data extraction logic of the API
 
       **Figure 1** Modifying the basic configuration or data extraction logic of the API
@@ -60,7 +60,7 @@ To update an API version, you need to edit a published API and publish it again.
 6. After the test is complete, click **OK** to return to the API list. **Edited** is displayed next to the name of the API that you have modified.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269123361.png
+   .. figure:: /_static/images/en-us_image_0000002555718056.png
       :alt: **Figure 2** Editing an API
 
       **Figure 2** Editing an API
@@ -83,7 +83,7 @@ Viewing and Comparing Versions
    You can view the details of an API version, or delete or publish a version. You can also select two versions and click **Compare Version** to compare them.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234243996.png
+   .. figure:: /_static/images/en-us_image_0000002555718060.png
       :alt: **Figure 3** Managing API versions
 
       **Figure 3** Managing API versions

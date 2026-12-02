@@ -46,6 +46,8 @@ CTS provides records of operations on cloud service resources. With CTS, you can
    +----------------------------------------------------------------------+-------------------------+---------------------------+
    | Querying app details                                                 | DLMApp                  | getAppInfo                |
    +----------------------------------------------------------------------+-------------------------+---------------------------+
+   | Operating an app (including resetting AppSecret and binding APIs)    | DLMApp                  | appAction                 |
+   +----------------------------------------------------------------------+-------------------------+---------------------------+
    | Authorizing an app to access an API                                  | DLMRelation             | authorizeApi              |
    +----------------------------------------------------------------------+-------------------------+---------------------------+
    | Querying authorized apps                                             | DLMRelation             | getAuthorizeApp           |
@@ -112,9 +114,9 @@ CTS provides records of operations on cloud service resources. With CTS, you can
    +----------------------------------------------------------------------+-------------------------+---------------------------+
    | Querying data connections                                            | DLMDataSourceConnection | getDatasourceConnections  |
    +----------------------------------------------------------------------+-------------------------+---------------------------+
-   | Querying databases                                                   | DLMDataSourceDatabase   | getDatasourcedatabases    |
+   | Querying databases                                                   | DLMDataSourceDatabase   | getDatasourceDatabases    |
    +----------------------------------------------------------------------+-------------------------+---------------------------+
-   | Querying data tables                                                 | DLMDataSourceTable      | getDatasourcedatables     |
+   | Querying data tables                                                 | DLMDataSourceTable      | getDatasourceTables       |
    +----------------------------------------------------------------------+-------------------------+---------------------------+
    | Querying table fields                                                | DLMDataSourceTableField | getDatasourceTableFields  |
    +----------------------------------------------------------------------+-------------------------+---------------------------+

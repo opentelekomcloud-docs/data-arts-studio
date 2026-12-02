@@ -23,7 +23,7 @@ Procedure
 2. Locate the row that contains a cluster, click **More** in the **Operation** column, and select **Download Log** from the drop-down list.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236680.png
+   .. figure:: /_static/images/en-us_image_0000002555715576.png
       :alt: **Figure 1** Download Log
 
       **Figure 1** Download Log

@@ -20,7 +20,7 @@ Solution
 #. Select jobs and click **Configure Notification**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234236264.png
+   .. figure:: /_static/images/en-us_image_0000002555872468.png
       :alt: **Figure 1** Configuring notifications
 
       **Figure 1** Configuring notifications

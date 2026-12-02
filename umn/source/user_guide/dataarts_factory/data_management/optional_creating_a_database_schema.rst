@@ -54,6 +54,6 @@ Related Operations
       -  The default database schema cannot be deleted.
       -  Deleted database schemas cannot be recovered. Exercise caution when performing this operation.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269120509.png
-.. |image2| image:: /_static/images/en-us_image_0000002269200561.png
-.. |image3| image:: /_static/images/en-us_image_0000002234241140.png
+.. |image1| image:: /_static/images/en-us_image_0000002586397173.png
+.. |image2| image:: /_static/images/en-us_image_0000002555877198.png
+.. |image3| image:: /_static/images/en-us_image_0000002586557129.png

@@ -36,7 +36,7 @@ Notes and Constraints
       duration: 60491ms //Total duration
       url_duration: 0ms //URL matching duration
       auth_duration: 70ms //Authentication duration
-      befor_sql_duration: 402ms //Preprocessing duration before SQL execution
+      before_sql_duration: 402ms //Preprocessing duration before SQL execution
       sql_duration: 60001ms //SQL execution duration
       after_sql_duration:18ms //Postprocessing duration after SQL execution
 
@@ -53,14 +53,14 @@ Obtaining API Information
 
 #. Obtain the URL, request method, and input parameters of the API to be called.
 
-   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters of the API.
+   In the navigation pane on the left, choose **APIs**. Locate the API to be called, click the API name to access its details page, and record the URL, request method, and input parameters.
 
    -  URL for calling the API: The exclusive edition supports both private and public IP addresses. To use the public IP address, you need to bind an EIP to the cluster during cluster creation. If you want to call an API in DataArts DataService Exclusive locally, you need to use a public IP address to ensure network connectivity.
 
    -  Input parameters: In this example, an API with various input parameter locations is created to describe how to enter various input parameters during an API call.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269196261.png
+      .. figure:: /_static/images/en-us_image_0000002586555297.png
          :alt: **Figure 1** Recording the URL, request method, and input parameters
 
          **Figure 1** Recording the URL, request method, and input parameters
@@ -77,7 +77,7 @@ Calling an API
    -  Request method and calling URL: Obtain them by referring to :ref:`Obtaining API Information <dataartsstudio_01_0358__section1797493715104>`. If input parameters include Path and Query parameters, you need to change the **{path}** variable in the API calling URL to the value of the Path parameter, and add the value of the Query parameter to the end of the API calling URL in the following format: ?\ **Query** **parameter name**\ =\ **Query parameter value**, for example, **?query=1** in this example.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269196245.png
+      .. figure:: /_static/images/en-us_image_0000002555715742.png
          :alt: **Figure 2** Request method and calling URL
 
          **Figure 2** Request method and calling URL
@@ -85,7 +85,7 @@ Calling an API
    -  **Params**: If the Query parameter has been added to the end of the calling URL in the ?\ **Query** **parameter name**\ =\ **Query parameter value** format, the value of **Query Params** is automatically generated. Otherwise, you need to enter a value.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234236824.png
+      .. figure:: /_static/images/en-us_image_0000002586395341.png
          :alt: **Figure 3** Params
 
          **Figure 3** Params
@@ -95,7 +95,7 @@ Calling an API
       -  (Optional) Pagination configuration: By default, the system assigns pagination data to the APIs created using configuration or a script/MyBatis. If you want to obtain specified pagination data, modify the following parameters. **pageSize** indicates the page size, and **pageNum** indicates the page number.
 
 
-         .. figure:: /_static/images/en-us_image_0000002234236796.png
+         .. figure:: /_static/images/en-us_image_0000002555875370.png
             :alt: **Figure 4** Pagination parameters
 
             **Figure 4** Pagination parameters
@@ -107,7 +107,7 @@ Calling an API
       -  (Optional) Sorting configuration: By default, the system provides the default sorting based on the ranking parameters. By default, the custom ranking mode is ascending. To change the sorting, modify the **pre_order_by** parameter. The value of **pre_order_by** is in either of the following formats: **Ranking parameter name**:ASC (ascending order) or **Ranking parameter name**:DESC (descending order). Separate multiple ranking parameter descriptions by semicolons (;).
 
 
-         .. figure:: /_static/images/en-us_image_0000002234076968.png
+         .. figure:: /_static/images/en-us_image_0000002555875376.png
             :alt: **Figure 5** Ranking parameters
 
             **Figure 5** Ranking parameters
@@ -128,7 +128,7 @@ Calling an API
       -  (Optional) Number of returned records: If **Return Total Records** is enabled during API creation, it takes a long time to obtain the total number of data records if the data table corresponding to the API contains a large amount of data. In this case, if you do not want the system to calculate and return the total number of data records during an API call, you can modify the **use_total_num** parameter. The **use_total_num** parameter specifies whether to calculate and return the total number of data records. If its value is **1**, the total number of data records is returned. If its value is not **1**, the total number of data records is not returned.
 
 
-         .. figure:: /_static/images/en-us_image_0000002269196241.png
+         .. figure:: /_static/images/en-us_image_0000002555715738.png
             :alt: **Figure 6** Number of returned records
 
             **Figure 6** Number of returned records
@@ -140,7 +140,7 @@ Calling an API
          By default, Postman automatically selects **Host** and generates a host value from the URI.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269116177.png
+      .. figure:: /_static/images/en-us_image_0000002586555293.png
          :alt: **Figure 7** Headers
 
          **Figure 7** Headers
@@ -148,7 +148,7 @@ Calling an API
    -  **Body**: Select the **raw** format and use braces (**{}**) to enclose a string in "**Body parameter name**":**Body parameter value** format, for example, **{"body":4}** in this example.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234236788.png
+      .. figure:: /_static/images/en-us_image_0000002555875366.png
          :alt: **Figure 8** Body
 
          **Figure 8** Body
@@ -160,7 +160,7 @@ Calling an API
       If the API call fails and message "Could not get any response" is displayed, disable **SSL certificate verification** or proxy as prompted, and try again.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269196237.png
+   .. figure:: /_static/images/en-us_image_0000002555715736.png
       :alt: **Figure 9** Calling an API
 
       **Figure 9** Calling an API

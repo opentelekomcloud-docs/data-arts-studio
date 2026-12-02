@@ -42,12 +42,14 @@ An API that uses IAM authentication can be called only after it is authorized.
    c. On the **API Credentials** page, obtain the account name, account ID, IAM username, and IAM user ID, and obtain the project and its ID from the project list.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234085600.png
+   .. figure:: /_static/images/en-us_image_0000002555718560.png
       :alt: **Figure 1** Creating a whitelist
 
       **Figure 1** Creating a whitelist
 
-7. After the authorization is successful, you can view the authorized accounts on the **Whitelists** page.
+7. After the application is approved by the review center, the API authorization is successful.
+
+8. After the authorization is successful, you can view the authorized accounts on the **Whitelists** page.
 
    .. note::
 
@@ -63,7 +65,7 @@ Adding a whitelist for multiple APIs: On the **APIs** page, select APIs, click *
    You can add a whitelist only for multiple APIs that use IAM authentication.
 
 
-.. figure:: /_static/images/en-us_image_0000002269195549.png
+.. figure:: /_static/images/en-us_image_0000002555715470.png
    :alt: **Figure 2** Batch operation
 
    **Figure 2** Batch operation

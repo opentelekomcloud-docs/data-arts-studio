@@ -9,7 +9,7 @@ This guide uses the collection of operations statistics from a taxi vendor in 20
 
 .. _dataartsstudio_04_0003__fig820310673116:
 
-.. figure:: /_static/images/en-us_image_0000002269191481.png
+.. figure:: /_static/images/en-us_image_0000002586553603.png
    :alt: **Figure 1** Process design
 
    **Figure 1** Process design

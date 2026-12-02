@@ -14,6 +14,7 @@ Configuring a Scheduling Calendar
 
       -  If the planned execution time of the instance is a working day in the calendar, the instance is executed normally.
       -  If the planned execution time of the instance is not a working day in the calendar, a dry run is performed.
+      -  A dry run of a scheduling calendar is counted in the quota for the number of job node scheduling times per day.
 
 Constraints
 -----------
@@ -34,7 +35,7 @@ Procedure
 #. Click **Add**. The **Create Scheduling Calendar** dialog box is displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000002269124977.png
+   .. figure:: /_static/images/en-us_image_0000002586558573.png
       :alt: **Figure 1** Create Scheduling Calendar dialog box
 
       **Figure 1** Create Scheduling Calendar dialog box
@@ -52,18 +53,22 @@ Procedure
 More Operations
 ---------------
 
--  Modify a calendar: Click **Modify** in the **Operation** column.
+-  **Modify**: Click **Modify** in the **Operation** column.
 
-   -  **Batch Select**: Select all Mondays to Fridays of the current month.
+-  **Batch Select**: Select Monday to Friday throughout the current month.
 
-   -  **Invert Selection**: Select all non-working days.
+-  **Invert Selection**: Select all non-working days.
 
-   -  **Clear**: Clear selected working days.
+-  **Clear**: Clear selected working days.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269124989.png
-         :alt: **Figure 2** Modifying a scheduling calendar
+   .. figure:: /_static/images/en-us_image_0000002555719010.png
+      :alt: **Figure 2** Modifying a scheduling calendar
 
-         **Figure 2** Modifying a scheduling calendar
+      **Figure 2** Modifying a scheduling calendar
 
--  Delete a calendar: Click **Delete** in the **Operation** column.
+-  **Delete**: Locate a calendar and click **Delete** in the **Operation** column. In the displayed dialog box, click **OK**.
+
+   If a calendar is used by a job, the calendar cannot be deleted. If you delete such a calendar, job scheduling may be affected.
+
+-  **View Jobs**: Locate a calendar and click **View Jobs** in the **Operation** column to view the jobs that use the calendar. You can download the list of the jobs.

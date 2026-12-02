@@ -38,7 +38,7 @@ DataArts Architecture Overview Page
 On the DataArts Studio console, locate a workspace and click **DataArts Architecture**. The **Overview** page is displayed.
 
 
-.. figure:: /_static/images/en-us_image_0000002269117161.png
+.. figure:: /_static/images/en-us_image_0000002555716400.png
    :alt: **Figure 1** DataArts Architecture Overview page
 
    **Figure 1** DataArts Architecture Overview page
@@ -82,7 +82,7 @@ Perform the following operations on the **Information Architecture** page.
 
 -  **Synchronize**
 
-   Choose **More** > **Synchronize** to synchronize tables to DataArts Catalog as technical assets or synchronize logical models to DataArts Catalog as logical assets. In enterprise mode, you can choose to synchronize the table to the production or development environment. By default, they are synchronized to the production environment.
+   Choose **More** > **Synchronize** to synchronize tables to DataArts Catalog as technical assets or synchronize logical models to DataArts Catalog as logical assets. In enterprise mode, you can synchronize the summary table to the production or development environment. By default, they are synchronized to the production environment.
 
 -  **Modify Subject**
 
@@ -102,14 +102,14 @@ Perform the following operations on the **Information Architecture** page.
 
 -  **Publish**
 
-   Click **Publish** to publish a data table. Data tables in publishing review, suspension review, or published (without edited versions) state cannot be published. In enterprise mode, you can choose to publish the table to the production or development environment. By default, they are synchronized to the production environment.
+   Click **Publish** to publish a data table. Data tables in publishing review, suspension review, or published (without edited versions) state cannot be published. In enterprise mode, you can publish the summary table to the production or development environment. By default, they are synchronized to the production environment.
 
 -  **Associate Rule**
 
    Click **Associate Rule** and set the parameters to associate a quality rule with the object you select. For details, see :ref:`Associating Quality Rules <dataartsstudio_01_0636>`.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234077956.png
+   .. figure:: /_static/images/en-us_image_0000002555876024.png
       :alt: **Figure 2** Associating a quality rule with an object
 
       **Figure 2** Associating a quality rule with an object

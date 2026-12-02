@@ -51,7 +51,7 @@ Procedure
       Click **Export**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002234242960.png
+      .. figure:: /_static/images/en-us_image_0000002586397819.png
          :alt: **Figure 1** Export
 
          **Figure 1** Export
