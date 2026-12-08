@@ -120,21 +120,21 @@ Response Parameters
 
 .. table:: **Table 6** Response body parameters
 
-   +-----------+-----------------------------------------------------------+----------------------------------------------------------------+
-   | Parameter | Type                                                      | Description                                                    |
-   +===========+===========================================================+================================================================+
-   | data      | :ref:`data <updatecodetablevalues__response_data>` object | data: unified outermost data structure of the returned result. |
-   +-----------+-----------------------------------------------------------+----------------------------------------------------------------+
+   +-----------+-----------------------------------------------------------+----------------------------------------------------------------------------+
+   | Parameter | Type                                                      | Description                                                                |
+   +===========+===========================================================+============================================================================+
+   | data      | :ref:`data <updatecodetablevalues__response_data>` object | Data, which is the unified outermost data structure of the returned result |
+   +-----------+-----------------------------------------------------------+----------------------------------------------------------------------------+
 
 .. _updatecodetablevalues__response_data:
 
 .. table:: **Table 7** data
 
-   +-----------+---------------------------------------------------------------------------------------------+------------------------------------+
-   | Parameter | Type                                                                                        | Description                        |
-   +===========+=============================================================================================+====================================+
-   | value     | Array of :ref:`CodeTableFieldVO <updatecodetablevalues__response_codetablefieldvo>` objects | Code table field list information. |
-   +-----------+---------------------------------------------------------------------------------------------+------------------------------------+
+   +-----------+---------------------------------------------------------------------------------------------+-------------------------+
+   | Parameter | Type                                                                                        | Description             |
+   +===========+=============================================================================================+=========================+
+   | value     | Array of :ref:`CodeTableFieldVO <updatecodetablevalues__response_codetablefieldvo>` objects | Lookup table field list |
+   +-----------+---------------------------------------------------------------------------------------------+-------------------------+
 
 .. _updatecodetablevalues__response_codetablefieldvo:
 
@@ -290,7 +290,7 @@ Edit the field values of the lookup table based on the request parameters, inclu
        "is_unique_key" : false,
        "code_table_field_values" : [ {
          "fd_id" : "178102",
-         "fd_value" : "5",
+         "fd_value" : "Chongqing Province",
          "ordinal" : 4
        } ],
        "count_field_values" : 3
@@ -307,7 +307,7 @@ Edit the field values of the lookup table based on the request parameters, inclu
        "is_unique_key" : false,
        "code_table_field_values" : [ {
          "fd_id" : "178103",
-         "fd_value" : "6",
+         "fd_value" : "Chongqing Province",
          "ordinal" : 4
        } ],
        "count_field_values" : 3
@@ -324,7 +324,7 @@ Edit the field values of the lookup table based on the request parameters, inclu
        "is_unique_key" : false,
        "code_table_field_values" : [ {
          "fd_id" : "178104",
-         "fd_value" : "7",
+         "fd_value" : "Yudong District",
          "ordinal" : 4
        } ],
        "count_field_values" : 3
@@ -393,25 +393,25 @@ This operation succeeds, and the returned data is a CodeTableFieldVO array.
          "code_table_field_values" : [ {
            "id" : "19983447",
            "fd_id" : "178102",
-           "fd_value" : "5",
+           "fd_value" : "Anhui",
            "ordinal" : 1,
            "description" : null
          }, {
            "id" : "19983451",
            "fd_id" : "178102",
-           "fd_value" : "6
+           "fd_value" : "Jiangsu",
            "ordinal" : 2,
            "description" : null
          }, {
            "id" : "19983455",
            "fd_id" : "178102",
-           "fd_value" : "7",
+           "fd_value" : "Shanghai",
            "ordinal" : 3,
            "description" : null
          }, {
            "id" : "19983555",
            "fd_id" : "178102",
-           "fd_value" : "8",
+           "fd_value" : "Chongqing Province",
            "ordinal" : 4,
            "description" : null
          } ],
@@ -430,25 +430,25 @@ This operation succeeds, and the returned data is a CodeTableFieldVO array.
          "code_table_field_values" : [ {
            "id" : "19983448",
            "fd_id" : "178103",
-           "fd_value" : "9",
+           "fd_value" : "Hefei",
            "ordinal" : 1,
            "description" : null
          }, {
            "id" : "19983452",
            "fd_id" : "178103",
-           "fd_value" : "10",
+           "fd_value" : "Nanjing",
            "ordinal" : 2,
            "description" : null
          }, {
            "id" : "19983456",
            "fd_id" : "178103",
-           "fd_value" : "11",
+           "fd_value" : "Shanghai",
            "ordinal" : 3,
            "description" : null
          }, {
            "id" : "19983556",
            "fd_id" : "178103",
-           "fd_value" : "12",
+           "fd_value" : "Chongqing Province",
            "ordinal" : 4,
            "description" : null
          } ],
@@ -467,25 +467,25 @@ This operation succeeds, and the returned data is a CodeTableFieldVO array.
          "code_table_field_values" : [ {
            "id" : "19983449",
            "fd_id" : "178104",
-           "fd_value" : "13",
+           "fd_value" : "Yaohai District",
            "ordinal" : 1,
            "description" : null
          }, {
            "id" : "19983453",
            "fd_id" : "178104",
-           "fd_value" : "14",
+           "fd_value" : "Yuhuatai District",
            "ordinal" : 2,
            "description" : null
          }, {
            "id" : "19983457",
            "fd_id" : "178104",
-           "fd_value" : "15",
+           "fd_value" : "Pudong New Area",
            "ordinal" : 3,
            "description" : null
          }, {
            "id" : "19983557",
            "fd_id" : "178104",
-           "fd_value" : "16",
+           "fd_value" : "Yudong District",
            "ordinal" : 4,
            "description" : null
          } ],

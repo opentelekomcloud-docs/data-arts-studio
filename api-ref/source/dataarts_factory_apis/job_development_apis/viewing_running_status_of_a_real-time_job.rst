@@ -74,41 +74,65 @@ Response Parameters
    +-----------------+-----------------+-----------------+--------------------------------------------+
    | lastUpdateTime  | No              | Date            | Last update time                           |
    +-----------------+-----------------+-----------------+--------------------------------------------+
+   | createUser      | No              | String          | Creator                                    |
+   +-----------------+-----------------+-----------------+--------------------------------------------+
+   | lastModifiyUser | No              | String          | Last modifier                              |
+   +-----------------+-----------------+-----------------+--------------------------------------------+
 
 .. table:: **Table 4** Data structure description of **nodes**
 
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
-   | Parameter       | Mandatory       | Type            | Description                                                                                   |
-   +=================+=================+=================+===============================================================================================+
-   | name            | Yes             | String          | Node name                                                                                     |
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
-   | status          | No              | String          | Node status.                                                                                  |
-   |                 |                 |                 |                                                                                               |
-   |                 |                 |                 | -  **STARTING**: The node is starting.                                                        |
-   |                 |                 |                 | -  **NORMAL**: The node is normal.                                                            |
-   |                 |                 |                 | -  **EXCEPTION**: The node is abnormal.                                                       |
-   |                 |                 |                 | -  **STOPPING**: The node is being stopped.                                                   |
-   |                 |                 |                 | -  **STOPPED**: The node is stopped.                                                          |
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
-   | logPath         | No              | String          | Path for storing node run logs.                                                               |
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
-   | type            | Yes             | String          | Node type                                                                                     |
-   |                 |                 |                 |                                                                                               |
-   |                 |                 |                 | -  **Hive SQL**: runs Hive SQL scripts.                                                       |
-   |                 |                 |                 | -  **Spark SQL**: runs Spark SQL scripts.                                                     |
-   |                 |                 |                 | -  **DWS SQL**: runs DWS SQL scripts.                                                         |
-   |                 |                 |                 | -  **DLI SQL**: runs DLI SQL scripts.                                                         |
-   |                 |                 |                 | -  **Shell**: runs shell SQL scripts.                                                         |
-   |                 |                 |                 | -  **CDM Job**: runs CDM jobs.                                                                |
-   |                 |                 |                 | -  **DIS Transfer Task**: creates DIS dump tasks.                                             |
-   |                 |                 |                 | -  **CS Job**: creates and starts CloudStream jobs.                                           |
-   |                 |                 |                 | -  **CloudTable Manager**: manages CloudTable tables, including creating and deleting tables. |
-   |                 |                 |                 | -  **OBS Manager**: manages OBS paths, including creating and deleting paths.                 |
-   |                 |                 |                 | -  **RESTAPI**: sends REST API requests.                                                      |
-   |                 |                 |                 | -  **SMN**: sends short messages or emails.                                                   |
-   |                 |                 |                 | -  **MRS Spark**: runs Spark jobs of MRS.                                                     |
-   |                 |                 |                 | -  **MapReduce**: runs MapReduce jobs of MRS.                                                 |
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | Parameter          | Mandatory       | Type            | Description                                                                                   |
+   +====================+=================+=================+===============================================================================================+
+   | name               | Yes             | String          | Node name                                                                                     |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | status             | No              | String          | Node status.                                                                                  |
+   |                    |                 |                 |                                                                                               |
+   |                    |                 |                 | -  **STARTING**: The node is starting.                                                        |
+   |                    |                 |                 | -  **NORMAL**: The node is normal.                                                            |
+   |                    |                 |                 | -  **EXCEPTION**: The node is abnormal.                                                       |
+   |                    |                 |                 | -  **STOPPING**: The node is being stopped.                                                   |
+   |                    |                 |                 | -  **STOPPED**: The node is stopped.                                                          |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | logPath            | No              | String          | Path for storing node run logs.                                                               |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | type               | Yes             | String          | Node type.                                                                                    |
+   |                    |                 |                 |                                                                                               |
+   |                    |                 |                 | -  **Hive SQL**: runs Hive SQL scripts.                                                       |
+   |                    |                 |                 | -  **Spark SQL**: runs Spark SQL scripts.                                                     |
+   |                    |                 |                 | -  **DWS SQL**: runs DWS SQL scripts.                                                         |
+   |                    |                 |                 | -  **DLI SQL**: runs DLI SQL scripts.                                                         |
+   |                    |                 |                 | -  **Shell**: runs shell SQL scripts.                                                         |
+   |                    |                 |                 | -  **CDM Job**: runs CDM jobs.                                                                |
+   |                    |                 |                 | -  **DIS Transfer Task**: creates DIS dump tasks.                                             |
+   |                    |                 |                 | -  **CS Job**: creates and starts CloudStream jobs.                                           |
+   |                    |                 |                 | -  **CloudTable Manager**: manages CloudTable tables, including creating and deleting tables. |
+   |                    |                 |                 | -  **OBS Manager**: manages OBS paths, including creating and deleting paths.                 |
+   |                    |                 |                 | -  **RESTAPI**: sends REST API requests.                                                      |
+   |                    |                 |                 | -  **SMN**: sends short messages or emails.                                                   |
+   |                    |                 |                 | -  **MRS Spark**: runs Spark jobs of MRS.                                                     |
+   |                    |                 |                 | -  **MapReduce**: runs MapReduce jobs of MRS.                                                 |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | lastInstanceStatus | Yes             | String          | Instance execution status of the last time                                                    |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | speed              | No              | double          | Write rate                                                                                    |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | runningData        | No              | String          | Data stored in the node during execution                                                      |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | totalPutBytes      | No              | long            | Total number of written (output) bytes                                                        |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | bufferRecords      | No              | long            | Number of records in the buffer                                                               |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | jobInstanceId      | Yes             | long            | Node instance ID                                                                              |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | extendCounter      | No              | String          | Extended counter                                                                              |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | totalGetBytes      | No              | long            | Total number of read (input) bytes                                                            |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | totalPutRecords    | No              | long            | Total number of written records                                                               |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
+   | totalGetRecords    | No              | long            | Total number of read records                                                                  |
+   +--------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------+
 
 Example Request
 ---------------
@@ -151,6 +175,6 @@ Example Response
    .. code-block::
 
       {
-          "error_code":"DLF.0100",
+          "error_code":"DLF.30100",
           "error_msg":"The job does not exists."
       }

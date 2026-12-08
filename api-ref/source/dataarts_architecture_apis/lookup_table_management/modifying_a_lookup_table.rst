@@ -968,7 +968,7 @@ This operation succeeds, and the returned data is CodeTableVO.
          "directory_id" : "1194963842254491648",
          "directory_path" : null,
          "description" : "",
-         "create_by" : "test_uesr",
+         "create_by" : "test_user",
          "status" : "DRAFT",
          "create_time" : "2024-04-17T17:15:23+08:00",
          "update_time" : "2024-04-17T17:25:34.449+08:00",

@@ -15,24 +15,37 @@ URI
 
 -  URI format
 
-   GET /v1/{project_id}/jobs/{job_name}?version={version}
+   GET /v1/{project_id}/jobs/{job_name}
 
 -  Parameter description
 
-   +------------+-----------+---------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | Parameter  | Mandatory | Type    | Description                                                                                                                                                                |
-   +============+===========+=========+============================================================================================================================================================================+
-   | project_id | Yes       | String  | Project ID. For details about how to obtain a project ID, see :ref:`Project ID and Account ID <projectid_accountid>`.                                                      |
-   +------------+-----------+---------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | job_name   | Yes       | String  | Job name.                                                                                                                                                                  |
-   +------------+-----------+---------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | version    | No        | Integer | Job version number. If this parameter is specified, jobs of the specified version are queried. If this parameter is not specified, jobs of the latest version are queried. |
-   +------------+-----------+---------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   +------------+-----------+--------+-----------------------------------------------------------------------------------------------------------------------+
+   | Parameter  | Mandatory | Type   | Description                                                                                                           |
+   +============+===========+========+=======================================================================================================================+
+   | project_id | Yes       | String | Project ID. For details about how to obtain a project ID, see :ref:`Project ID and Account ID <projectid_accountid>`. |
+   +------------+-----------+--------+-----------------------------------------------------------------------------------------------------------------------+
+   | job_name   | Yes       | String | Job name.                                                                                                             |
+   +------------+-----------+--------+-----------------------------------------------------------------------------------------------------------------------+
+
+   .. table:: **Table 1** Query parameters
+
+      +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | Parameter       | Mandatory       | Type            | Description                                                                                                                                                                |
+      +=================+=================+=================+============================================================================================================================================================================+
+      | version         | No              | Integer         | Job version number. If this parameter is specified, jobs of the specified version are queried. If this parameter is not specified, jobs of the latest version are queried. |
+      +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      | dependencies    | No              | Boolean         | Whether to return the downstream jobs that depend on the current job. Only the first layer is returned.                                                                    |
+      |                 |                 |                 |                                                                                                                                                                            |
+      |                 |                 |                 | -  **true**: Names of those downstream jobs are returned.                                                                                                                  |
+      |                 |                 |                 | -  **false**: Names of those downstream jobs are not returned.                                                                                                             |
+      |                 |                 |                 |                                                                                                                                                                            |
+      |                 |                 |                 | Default value: **false**                                                                                                                                                   |
+      +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 Request Parameters
 ------------------
 
-.. table:: **Table 1** Request header parameter
+.. table:: **Table 2** Request header parameter
 
    +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                            |
@@ -51,18 +64,18 @@ Request Parameters
 Response Parameters
 -------------------
 
-.. table:: **Table 2** Parameters
+.. table:: **Table 3** Parameters
 
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter         | Mandatory       | Type                       | Description                                                                                                                                                                                       |
    +===================+=================+============================+===================================================================================================================================================================================================+
-   | name              | Yes             | String                     | Job name. The name contains a maximum of 128 characters, including only letters, numbers, hyphens (-), underscores (_), and periods (.). The job name must be unique.                             |
+   | name              | Yes             | String                     | Job name. The name contains a maximum of 128 characters, including only letters, digits, hyphens (-), underscores (_), and periods (.). The job name must be unique.                              |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | nodes             | Yes             | List<Node>                 | Node definition. For details, see :ref:`Table 3 <dataartsstudio_02_0087__en-us_topic_0181281297_table7546519115018>`.                                                                             |
+   | nodes             | Yes             | List<Node>                 | Node definition. For details, see :ref:`Table 4 <dataartsstudio_02_0087__en-us_topic_0181281297_table7546519115018>`.                                                                             |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | schedule          | Yes             | Schedule data structure    | Scheduling configuration. For details, see :ref:`Table 4 <dataartsstudio_02_0087__en-us_topic_0181281297_table198249719224>`.                                                                     |
+   | schedule          | Yes             | Schedule data structure    | Scheduling configuration. For details, see :ref:`Table 5 <dataartsstudio_02_0087__en-us_topic_0181281297_table198249719224>`.                                                                     |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | params            | No              | List<Param>                | Job parameter definition. For details, see :ref:`Table 5 <dataartsstudio_02_0087__en-us_topic_0181281297_table17607038193316>`.                                                                   |
+   | params            | No              | List<Param>                | Job parameter definition. For details, see :ref:`Table 6 <dataartsstudio_02_0087__en-us_topic_0181281297_table17607038193316>`.                                                                   |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | directory         | No              | String                     | Path of a job in the directory tree. If the directory of the path does not exist during job creation, a directory is automatically created in the root directory **/**, for example, **/dir/a/**. |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -75,13 +88,13 @@ Response Parameters
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | createTime        | No              | Long                       | Job creation time                                                                                                                                                                                 |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | downstreamJobs    | No              | String                     | Name of the downstream job that depends on the current job                                                                                                                                        |
+   | downstreamJobs    | No              | String                     | Name of the downstream job that depends on the current job. This parameter is returned when the query parameter **dependencies** is set to **true**.                                              |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | lastUpdateUser    | No              | String                     | User who last updated the job                                                                                                                                                                     |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | logPath           | No              | String                     | OBS path for storing job run logs                                                                                                                                                                 |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | basicConfig       | No              | BasicConfig data structure | Basic job information. For details, see :ref:`Table 27 <dataartsstudio_02_0087__en-us_topic_0181281297_table16144647194817>`.                                                                     |
+   | basicConfig       | No              | BasicConfig data structure | Basic job information. For details, see :ref:`Table 28 <dataartsstudio_02_0087__en-us_topic_0181281297_table16144647194817>`.                                                                     |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | description       | No              | String                     | Job description                                                                                                                                                                                   |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -97,23 +110,27 @@ Response Parameters
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | singleNodeJobType | No              | String                     | Single-task job type. If the job type is **BATCH**, the following values are available for this parameter:                                                                                        |
    |                   |                 |                            |                                                                                                                                                                                                   |
-   |                   |                 |                            | -  DLISQL                                                                                                                                                                                         |
-   |                   |                 |                            | -  DWSSQL                                                                                                                                                                                         |
-   |                   |                 |                            | -  HiveSQL                                                                                                                                                                                        |
-   |                   |                 |                            | -  SparkSQL                                                                                                                                                                                       |
-   |                   |                 |                            | -  RDSSQL                                                                                                                                                                                         |
+   |                   |                 |                            | -  DLISQL (com.cloud.datacraft.activity.DLISQL)                                                                                                                                                   |
+   |                   |                 |                            | -  DWSSQL (com.cloud.datacraft.processactivity.ExecuteDWSJob)                                                                                                                                     |
+   |                   |                 |                            | -  HiveSQL (com.cloud.datacraft.processactivity.ExecuteHiveJob)                                                                                                                                   |
+   |                   |                 |                            | -  SparkSQL (com.cloud.datacraft.activity.ExecuteSparkSQL)                                                                                                                                        |
+   |                   |                 |                            | -  RDSSQL (com.cloud.datacraft.activity.ExecuteQuery)                                                                                                                                             |
    |                   |                 |                            |                                                                                                                                                                                                   |
-   |                   |                 |                            | If the job type is **REAL_TIME**, the value of this parameter can be **FlinkSQL**, **DLISpark**, or **FlinkJar**.                                                                                 |
+   |                   |                 |                            | If the job type is **REAL_TIME**, the following values are available for this parameter:                                                                                                          |
+   |                   |                 |                            |                                                                                                                                                                                                   |
+   |                   |                 |                            | -  FlinkSQL (com.cloud.datacraft.activity.MRSFlinkJob.SQL)                                                                                                                                        |
+   |                   |                 |                            | -  FlinkJar (com.cloud.datacraft.activity.MRSFlinkJob.JAR)                                                                                                                                        |
+   |                   |                 |                            | -  DLISpark (com.cloud.datacraft.activity.DLISpark)                                                                                                                                               |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table7546519115018:
 
-.. table:: **Table 3** Node data structure description
+.. table:: **Table 4** Node data structure description
 
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter        | Mandatory       | Type                    | Description                                                                                                                                                                                                                                                             |
    +==================+=================+=========================+=========================================================================================================================================================================================================================================================================+
-   | name             | Yes             | String                  | Node name. The name contains a maximum of 128 characters, including only letters, numbers, hyphens (-), underscores (_), and periods (.). Names of the nodes in a job must be unique.                                                                                   |
+   | name             | Yes             | String                  | Node name. The name contains a maximum of 128 characters, including only letters, digits, hyphens (-), underscores (_), and periods (.). Names of the nodes in a job must be unique.                                                                                    |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | type             | Yes             | String                  | Node type. The options are as follows:                                                                                                                                                                                                                                  |
    |                  |                 |                         |                                                                                                                                                                                                                                                                         |
@@ -135,31 +152,31 @@ Response Parameters
    |                  |                 |                         | -  **RDSSQL**: Transfers SQL statements to RDS for execution.                                                                                                                                                                                                           |
    |                  |                 |                         | -  **Dummy**: job with no node                                                                                                                                                                                                                                          |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | location         | Yes             | Location data structure | Location of a node on the job canvas. For details, see :ref:`Table 6 <dataartsstudio_02_0087__en-us_topic_0181281297_table73508564230>`.                                                                                                                                |
+   | location         | Yes             | Location data structure | Location of a node on the job canvas. For details, see :ref:`Table 7 <dataartsstudio_02_0087__en-us_topic_0181281297_table73508564230>`.                                                                                                                                |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | preNodeName      | No              | List<String>            | Name of the previous node on which the current node depends.                                                                                                                                                                                                            |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | conditions       | No              | List<Condition>         | Node execution condition. Whether the node is executed or not depends on the calculation result of the EL expression saved in the expression field of condition. For details, see :ref:`Table 7 <dataartsstudio_02_0087__en-us_topic_0181281297_table205031722162010>`. |
+   | conditions       | No              | List<Condition>         | Node execution condition. Whether the node is executed or not depends on the calculation result of the EL expression saved in the expression field of condition. For details, see :ref:`Table 8 <dataartsstudio_02_0087__en-us_topic_0181281297_table205031722162010>`. |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | properties       | Yes             | List<Property>          | Node properties. For details, see :ref:`Table 13 <dataartsstudio_02_0087__table061012912>`.                                                                                                                                                                             |
+   | properties       | Yes             | List<Property>          | Node properties. For details, see :ref:`Table 14 <dataartsstudio_02_0087__table061012912>`.                                                                                                                                                                             |
    |                  |                 |                         |                                                                                                                                                                                                                                                                         |
    |                  |                 |                         | Each type of node has its own property definition.                                                                                                                                                                                                                      |
    |                  |                 |                         |                                                                                                                                                                                                                                                                         |
-   |                  |                 |                         | -  Hive SQL: For details, see :ref:`Table 14 <dataartsstudio_02_0087__en-us_topic_0181281297_table14737514253>`.                                                                                                                                                        |
-   |                  |                 |                         | -  Spark SQL: For details, see :ref:`Table 15 <dataartsstudio_02_0087__en-us_topic_0181281297_table995945865013>`.                                                                                                                                                      |
-   |                  |                 |                         | -  DWS SQL: For details, see :ref:`Table 16 <dataartsstudio_02_0087__en-us_topic_0181281297_table1844592865117>`.                                                                                                                                                       |
-   |                  |                 |                         | -  DLI SQL: For details, see :ref:`Table 17 <dataartsstudio_02_0087__en-us_topic_0181281297_table138307819914>`.                                                                                                                                                        |
-   |                  |                 |                         | -  Shell: For details, see :ref:`Table 18 <dataartsstudio_02_0087__en-us_topic_0181281297_table16564191412525>`.                                                                                                                                                        |
-   |                  |                 |                         | -  CDM Job: For details, see :ref:`Table 19 <dataartsstudio_02_0087__en-us_topic_0181281297_table10670192261712>`.                                                                                                                                                      |
-   |                  |                 |                         | -  CloudTableManager: For details, see :ref:`Table 20 <dataartsstudio_02_0087__en-us_topic_0181281297_table7791124293>`.                                                                                                                                                |
-   |                  |                 |                         | -  OBSManager: For details, see :ref:`Table 21 <dataartsstudio_02_0087__en-us_topic_0181281297_table1782016134516>`.                                                                                                                                                    |
-   |                  |                 |                         | -  RESTAPI: For details, see :ref:`Table 22 <dataartsstudio_02_0087__en-us_topic_0181281297_table151457044312>`.                                                                                                                                                        |
-   |                  |                 |                         | -  SMN: For details, see :ref:`Table 23 <dataartsstudio_02_0087__en-us_topic_0181281297_table7529228184419>`.                                                                                                                                                           |
-   |                  |                 |                         | -  MRS Spark: For details, see :ref:`Table 24 <dataartsstudio_02_0087__en-us_topic_0181281297_table10382111314287>`.                                                                                                                                                    |
-   |                  |                 |                         | -  MapReduce: For details, see :ref:`Table 25 <dataartsstudio_02_0087__en-us_topic_0181281297_table8665818509>`.                                                                                                                                                        |
-   |                  |                 |                         | -  DLI Spark: For details, see :ref:`Table 26 <dataartsstudio_02_0087__en-us_topic_0181281297_table05441421115>`.                                                                                                                                                       |
-   |                  |                 |                         | -  MRS Flink: For details, see :ref:`Table 28 <dataartsstudio_02_0087__table5651646154916>`.                                                                                                                                                                            |
-   |                  |                 |                         | -  MRS HetuEngine: For details, see :ref:`Table 29 <dataartsstudio_02_0087__table17290145314509>`.                                                                                                                                                                      |
+   |                  |                 |                         | -  Hive SQL: For details, see :ref:`Table 15 <dataartsstudio_02_0087__en-us_topic_0181281297_table14737514253>`.                                                                                                                                                        |
+   |                  |                 |                         | -  Spark SQL: For details, see :ref:`Table 16 <dataartsstudio_02_0087__en-us_topic_0181281297_table995945865013>`.                                                                                                                                                      |
+   |                  |                 |                         | -  DWS SQL: For details, see :ref:`Table 17 <dataartsstudio_02_0087__en-us_topic_0181281297_table1844592865117>`.                                                                                                                                                       |
+   |                  |                 |                         | -  DLI SQL: For details, see :ref:`Table 18 <dataartsstudio_02_0087__en-us_topic_0181281297_table138307819914>`.                                                                                                                                                        |
+   |                  |                 |                         | -  Shell: For details, see :ref:`Table 19 <dataartsstudio_02_0087__en-us_topic_0181281297_table16564191412525>`.                                                                                                                                                        |
+   |                  |                 |                         | -  CDM Job: For details, see :ref:`Table 20 <dataartsstudio_02_0087__en-us_topic_0181281297_table10670192261712>`.                                                                                                                                                      |
+   |                  |                 |                         | -  CloudTableManager: For details, see :ref:`Table 21 <dataartsstudio_02_0087__en-us_topic_0181281297_table7791124293>`.                                                                                                                                                |
+   |                  |                 |                         | -  OBSManager: For details, see :ref:`Table 22 <dataartsstudio_02_0087__en-us_topic_0181281297_table1782016134516>`.                                                                                                                                                    |
+   |                  |                 |                         | -  RESTAPI: For details, see :ref:`Table 23 <dataartsstudio_02_0087__en-us_topic_0181281297_table151457044312>`.                                                                                                                                                        |
+   |                  |                 |                         | -  SMN: For details, see :ref:`Table 24 <dataartsstudio_02_0087__en-us_topic_0181281297_table7529228184419>`.                                                                                                                                                           |
+   |                  |                 |                         | -  MRS Spark: For details, see :ref:`Table 25 <dataartsstudio_02_0087__en-us_topic_0181281297_table10382111314287>`.                                                                                                                                                    |
+   |                  |                 |                         | -  MapReduce: For details, see :ref:`Table 26 <dataartsstudio_02_0087__en-us_topic_0181281297_table8665818509>`.                                                                                                                                                        |
+   |                  |                 |                         | -  DLI Spark: For details, see :ref:`Table 27 <dataartsstudio_02_0087__en-us_topic_0181281297_table05441421115>`.                                                                                                                                                       |
+   |                  |                 |                         | -  MRS Flink: For details, see :ref:`Table 29 <dataartsstudio_02_0087__table5651646154916>`.                                                                                                                                                                            |
+   |                  |                 |                         | -  MRS HetuEngine: For details, see :ref:`Table 30 <dataartsstudio_02_0087__table17290145314509>`.                                                                                                                                                                      |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | pollingInterval  | No              | Int                     | Interval at which node running results are checked.                                                                                                                                                                                                                     |
    |                  |                 |                         |                                                                                                                                                                                                                                                                         |
@@ -197,14 +214,14 @@ Response Parameters
    |                  |                 |                         |                                                                                                                                                                                                                                                                         |
    |                  |                 |                         |    The default value is **FAIL**.                                                                                                                                                                                                                                       |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | eventTrigger     | No              | Event data structure    | Event trigger for the real-time job node. For details, see :ref:`Table 10 <dataartsstudio_02_0087__en-us_topic_0181281297_table94593714373>`.                                                                                                                           |
+   | eventTrigger     | No              | Event data structure    | Event trigger for the real-time job node. For details, see :ref:`Table 11 <dataartsstudio_02_0087__en-us_topic_0181281297_table94593714373>`.                                                                                                                           |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | cronTrigger      | No              | Cron data structure     | Cron trigger for the real-time job node. For details, see :ref:`Table 8 <dataartsstudio_02_0087__en-us_topic_0181281297_table1273411423211>`.                                                                                                                           |
+   | cronTrigger      | No              | Cron data structure     | Cron trigger for the real-time job node. For details, see :ref:`Table 9 <dataartsstudio_02_0087__en-us_topic_0181281297_table1273411423211>`.                                                                                                                           |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table198249719224:
 
-.. table:: **Table 4** Schedule data structure description
+.. table:: **Table 5** Schedule data structure description
 
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                                                                                            |
@@ -215,14 +232,14 @@ Response Parameters
    |                 |                 |                 | -  **CRON**: The job runs periodically.                                                                                                                                                |
    |                 |                 |                 | -  **EVENT**: The job is triggered by events.                                                                                                                                          |
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | cron            | No              | Data structure  | When **type** is set to **CRON**, configure the scheduling frequency and start time. For details, see :ref:`Table 9 <dataartsstudio_02_0087__table13296440165119>`.                    |
+   | cron            | No              | Data structure  | When **type** is set to **CRON**, configure the scheduling frequency and start time. For details, see :ref:`Table 10 <dataartsstudio_02_0087__table13296440165119>`.                   |
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | event           | No              | Data structure  | When **type** is set to **EVENT**, configure information such as the event source. For details, see :ref:`Table 10 <dataartsstudio_02_0087__en-us_topic_0181281297_table94593714373>`. |
+   | event           | No              | Data structure  | When **type** is set to **EVENT**, configure information such as the event source. For details, see :ref:`Table 11 <dataartsstudio_02_0087__en-us_topic_0181281297_table94593714373>`. |
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table17607038193316:
 
-.. table:: **Table 5** Param data structure description
+.. table:: **Table 6** Param data structure description
 
    +-----------------+-----------------+-----------------+---------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                                     |
@@ -242,7 +259,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table73508564230:
 
-.. table:: **Table 6** Location data structure description
+.. table:: **Table 7** Location data structure description
 
    +-----------+-----------+------+----------------------------------------------------------------+
    | Parameter | Mandatory | Type | Description                                                    |
@@ -254,7 +271,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table205031722162010:
 
-.. table:: **Table 7** condition data structure description
+.. table:: **Table 8** condition data structure description
 
    +-------------+-----------+--------+-----------------------------------------------------------------------------------------------+
    | Parameter   | Mandatory | Type   | Description                                                                                   |
@@ -266,7 +283,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table1273411423211:
 
-.. table:: **Table 8** CronTrigger data structure description
+.. table:: **Table 9** CronTrigger data structure description
 
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter          | Mandatory       | Type                     | Description                                                                                                                                                                                                                                                                                                               |
@@ -275,15 +292,17 @@ Response Parameters
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | endTime            | No              | String                   | Scheduling end time in the format of yyyy-MM-dd'T'HH:mm:ssZ, which is an ISO 8601 time format. For example, 2018-10-22T23:59:59+08, which indicates that a job stops to be scheduled at 23:59:59 on October 22nd, 2018. If the end time is not set, the job will continuously be executed based on the scheduling period. |
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | expression         | Yes             | String                   | Cron expression in the format of <second><minute><hour><day><month><week>. For details about the value input in each field, see :ref:`Table 11 <dataartsstudio_02_0087__en-us_topic_0181281297_table025633544816>`.                                                                                                       |
+   | expression         | Yes             | String                   | Cron expression in the format of <second><minute><hour><day><month><week>. For details about the value input in each field, see :ref:`Table 12 <dataartsstudio_02_0087__en-us_topic_0181281297_table025633544816>`.                                                                                                       |
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | expressionTimeZone | No              | String                   | Time zone corresponding to the Cron expression, for example, GMT+8.                                                                                                                                                                                                                                                       |
+   | expressionTimeZone | No              | String                   | Time zone corresponding to the Cron expression, for example, GMT+8. In the scheduling system, the expression time zone is converted to the server's system time zone. Conversion offset = Configured expression time zone (hour) - System time zone (hour)                                                                |
+   |                    |                 |                          |                                                                                                                                                                                                                                                                                                                           |
+   |                    |                 |                          | For example, if **expressionTimeZone** is GMT+2 and the server system time zone is GMT+8, the offset is -6. In terms of **expression = 0 0 8 \* \* ?**, the task will be actually executed at 02:00 based on the server's system time.                                                                                    |
    |                    |                 |                          |                                                                                                                                                                                                                                                                                                                           |
    |                    |                 |                          | Default value: time zone where DataArts Studio is located                                                                                                                                                                                                                                                                 |
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | period             | Yes             | String                   | Job execution interval consisting of a time and time unit                                                                                                                                                                                                                                                                 |
    |                    |                 |                          |                                                                                                                                                                                                                                                                                                                           |
-   |                    |                 |                          | Example: **1 hours**, **1 days**, **1 weeks**, **1 months**                                                                                                                                                                                                                                                               |
+   |                    |                 |                          | Example: **1 hour**, **1 day**, **1 week**, **1 month**                                                                                                                                                                                                                                                                   |
    |                    |                 |                          |                                                                                                                                                                                                                                                                                                                           |
    |                    |                 |                          | The value must match the value of **expression**.                                                                                                                                                                                                                                                                         |
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -298,7 +317,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__table13296440165119:
 
-.. table:: **Table 9** Cron data structure description
+.. table:: **Table 10** Cron data structure description
 
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter          | Mandatory       | Type                     | Description                                                                                                                                                                                                                                                                                                               |
@@ -307,9 +326,11 @@ Response Parameters
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | endTime            | No              | String                   | Scheduling end time in the format of yyyy-MM-dd'T'HH:mm:ssZ, which is an ISO 8601 time format. For example, 2018-10-22T23:59:59+08, which indicates that a job stops to be scheduled at 23:59:59 on October 22nd, 2018. If the end time is not set, the job will continuously be executed based on the scheduling period. |
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | expression         | Yes             | String                   | Cron expression in the format of <second><minute><hour><day><month><week>. For details about the value input in each field, see :ref:`Table 11 <dataartsstudio_02_0087__en-us_topic_0181281297_table025633544816>`.                                                                                                       |
+   | expression         | Yes             | String                   | Cron expression in the format of <second><minute><hour><day><month><week>. For details about the value input in each field, see :ref:`Table 12 <dataartsstudio_02_0087__en-us_topic_0181281297_table025633544816>`.                                                                                                       |
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | expressionTimeZone | No              | String                   | Time zone corresponding to the Cron expression, for example, GMT+8.                                                                                                                                                                                                                                                       |
+   | expressionTimeZone | No              | String                   | Time zone corresponding to the Cron expression, for example, GMT+8. In the scheduling system, the expression time zone is converted to the server's system time zone. Conversion offset = Configured expression time zone (hour) - System time zone (hour)                                                                |
+   |                    |                 |                          |                                                                                                                                                                                                                                                                                                                           |
+   |                    |                 |                          | For example, if **expressionTimeZone** is GMT+2 and the server system time zone is GMT+8, the offset is -6. In terms of **expression = 0 0 8 \* \* ?**, the task will be actually executed at 02:00 based on the server's system time.                                                                                    |
    |                    |                 |                          |                                                                                                                                                                                                                                                                                                                           |
    |                    |                 |                          | Default value: time zone where DataArts Studio is located                                                                                                                                                                                                                                                                 |
    +--------------------+-----------------+--------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -332,7 +353,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table94593714373:
 
-.. table:: **Table 10** Event data structure description
+.. table:: **Table 11** Event data structure description
 
    +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                                                                                                                                                               |
@@ -372,7 +393,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table025633544816:
 
-.. table:: **Table 11** Values in the Cron expression fields
+.. table:: **Table 12** Values in the Cron expression fields
 
    +--------+-------------+---------------------------+-------------------------------------------------+
    | Field  | Value Range | Allowed Special Character | Description                                     |
@@ -392,7 +413,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table10750194763920:
 
-.. table:: **Table 12** DependJob data structure description
+.. table:: **Table 13** DependJob data structure description
 
    +--------------------+-----------------+-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------+
    | Parameter          | Mandatory       | Type                              | Description                                                                                                                    |
@@ -414,14 +435,14 @@ Response Parameters
    |                    |                 |                                   |                                                                                                                                |
    |                    |                 |                                   | Default value: **FAIL**                                                                                                        |
    +--------------------+-----------------+-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------+
-   | sameWorkSpaceJobs  | No              | DependWorkspaceJob data structure | List of dependent jobs in the current workspace. For details, see :ref:`Table 30 <dataartsstudio_02_0087__table672662142419>`. |
+   | sameWorkSpaceJobs  | No              | DependWorkspaceJob data structure | List of dependent jobs in the current workspace. For details, see :ref:`Table 31 <dataartsstudio_02_0087__table672662142419>`. |
    +--------------------+-----------------+-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------+
-   | otherWorkSpaceJobs | No              | DependWorkspaceJob data structure | List of dependent jobs in other workspaces. For details, see :ref:`Table 30 <dataartsstudio_02_0087__table672662142419>`.      |
+   | otherWorkSpaceJobs | No              | DependWorkspaceJob data structure | List of dependent jobs in other workspaces. For details, see :ref:`Table 31 <dataartsstudio_02_0087__table672662142419>`.      |
    +--------------------+-----------------+-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_02_0087__table061012912:
 
-.. table:: **Table 13** Property parameters
+.. table:: **Table 14** Property parameters
 
    ========= ========= ====== ==============
    Parameter Mandatory Type   Description
@@ -432,7 +453,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table14737514253:
 
-.. table:: **Table 14** Parameters of the Hive SQL node
+.. table:: **Table 15** Parameters of the Hive SQL node
 
    +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                                                   |
@@ -450,7 +471,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table995945865013:
 
-.. table:: **Table 15** Parameters of the Spark SQL node
+.. table:: **Table 16** Parameters of the Spark SQL node
 
    +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                                                   |
@@ -468,7 +489,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table1844592865117:
 
-.. table:: **Table 16** Parameters of the DWS SQL node
+.. table:: **Table 17** Parameters of the DWS SQL node
 
    +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                                                   |
@@ -486,7 +507,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table138307819914:
 
-.. table:: **Table 17** Parameters of the DLI SQL node
+.. table:: **Table 18** Parameters of the DLI SQL node
 
    +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                                                   |
@@ -504,7 +525,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table16564191412525:
 
-.. table:: **Table 18** Parameters of the shell node
+.. table:: **Table 19** Parameters of the shell node
 
    ============== ========= ====== =======================
    Parameter      Mandatory Type   Description
@@ -516,7 +537,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table10670192261712:
 
-.. table:: **Table 19** Parameters of the CDM Job node
+.. table:: **Table 20** Parameters of the CDM Job node
 
    +-----------------+-----------------+-----------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                                                                                                             |
@@ -532,7 +553,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table7791124293:
 
-.. table:: **Table 20** Parameters of the CloudTableManager node
+.. table:: **Table 21** Parameters of the CloudTableManager node
 
    +-----------------+-----------------+-----------------+--------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                          |
@@ -553,7 +574,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table1782016134516:
 
-.. table:: **Table 21** Parameters of the OBSManager node
+.. table:: **Table 22** Parameters of the OBSManager node
 
    +-----------------+-----------------+-----------------+-----------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                             |
@@ -568,7 +589,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table151457044312:
 
-.. table:: **Table 22** Parameters of the RESTAPI node
+.. table:: **Table 23** Parameters of the RESTAPI node
 
    +-----------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                             |
@@ -591,7 +612,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table7529228184419:
 
-.. table:: **Table 23** Parameters of the SMN node
+.. table:: **Table 24** Parameters of the SMN node
 
    +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                      |
@@ -618,7 +639,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table10382111314287:
 
-.. table:: **Table 24** Parameters of the MRS Spark node
+.. table:: **Table 25** Parameters of the MRS Spark node
 
    +------------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
    | Parameter        | Mandatory       | Type            | Description                                                                                                 |
@@ -657,7 +678,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table8665818509:
 
-.. table:: **Table 25** Parameters of the MapReduce node
+.. table:: **Table 26** Parameters of the MapReduce node
 
    +-----------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                 |
@@ -690,7 +711,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table05441421115:
 
-.. table:: **Table 26** Parameters of the DLI Spark node
+.. table:: **Table 27** Parameters of the DLI Spark node
 
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                  |
@@ -731,7 +752,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__en-us_topic_0181281297_table16144647194817:
 
-.. table:: **Table 27** BasicConfig job information
+.. table:: **Table 28** BasicConfig job information
 
    +-----------------+-----------+--------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory | Type               | Description                                                                                                                                                                                                                                                                             |
@@ -740,7 +761,7 @@ Response Parameters
    +-----------------+-----------+--------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | isIgnoreWaiting | No        | integer            | Whether to exclude waiting time from the instance timeout duration. The value can be **0** or **1**. **0** indicates that the waiting time is not excluded from the instance timeout duration, and **1** indicates that the waiting time is excluded from the instance timeout duration |
    +-----------------+-----------+--------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | priority        | No        | int                | Job priority. The value ranges from 0 to 2. The default value is **0**. **0** indicates a top priority, **1** indicates a medium priority, and **2** indicates a low priority.                                                                                                          |
+   | taskPriority    | No        | int                | Job priority. The value ranges from 0 to 2. The default value is **0**. **0** indicates a top priority, **1** indicates a medium priority, and **2** indicates a low priority.                                                                                                          |
    +-----------------+-----------+--------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | executeUser     | No        | String             | Job execution user. The value must be an existing username.                                                                                                                                                                                                                             |
    +-----------------+-----------+--------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -755,7 +776,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__table5651646154916:
 
-.. table:: **Table 28** Parameters of the MRS Flink node
+.. table:: **Table 29** Parameters of the MRS Flink node
 
    +---------------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
    | Parameter           | Mandatory       | Type            | Description                                                                                                 |
@@ -773,7 +794,7 @@ Response Parameters
    |                     |                 |                 |                                                                                                             |
    |                     |                 |                 | The job name is user-defined.                                                                               |
    +---------------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
-   | flinkJobType        | Yes             | String          | Flink job type, which can be **FLink SQL** or **Flink JAR**                                                 |
+   | flinkJobType        | Yes             | String          | Flink job type, which can be **Flink SQL** or **Flink JAR**                                                 |
    +---------------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
    | flinkJobProcessType | Yes             | String          | Flink job processing mode, which can be batch or stream                                                     |
    +---------------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
@@ -796,7 +817,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__table17290145314509:
 
-.. table:: **Table 29** Parameters of the MRS HetuEngine node
+.. table:: **Table 30** Parameters of the MRS HetuEngine node
 
    +-------------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
    | Parameter         | Mandatory       | Type            | Description                                                                                                 |
@@ -831,7 +852,7 @@ Response Parameters
 
 .. _dataartsstudio_02_0087__table672662142419:
 
-.. table:: **Table 30** DependWorkSpaceJob data structure description
+.. table:: **Table 31** DependWorkSpaceJob data structure description
 
    +--------------------------+-----------+---------+-------------------------------------------------------------+
    | Parameter                | Mandatory | Type    | Description                                                 |
@@ -869,7 +890,7 @@ Example Response
 
       GET /v1/b384b9e9ab9b4ee8994c8633aabc9505/jobs/xxx_1?dependencies=true
       xxx_1 indicates the job name.
-      The response message returns the downstream jobs that depends on the current job, as shown in the downstreamJobs field in the following example response message:
+      The response message returns the downstream jobs that depend on the current job, as shown in the downstreamJobs field in the following example response message:
 
 -  Success response
 
@@ -901,6 +922,9 @@ Example Response
           "lastUpdateUser": "test_user",
           "logPath": "obs://dlf-test-log",
           "name": "myJob",
+
+
+
           "nodes": [
               {
                   "failPolicy": "FAIL_CHILD",
@@ -948,6 +972,6 @@ Example Response
    .. code-block::
 
       {
-          "error_code":"DLF.0100",
+          "error_code":"DLF.30100",
           "error_msg":"The job does not exists."
       }

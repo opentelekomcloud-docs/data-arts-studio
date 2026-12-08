@@ -793,7 +793,7 @@ This operation succeeds, and the returned data is AggregationLogicTableVO.
          "l3_id" : "1105525024175058944",
          "description" : "None",
          "owner" : "autotest_tics",
-         "create_by" : "test_uesr",
+         "create_by" : "test_user",
          "queue_name" : "default",
          "dw_id" : "8259af52bd294f98920ebce75a426391",
          "db_name" : "bi",

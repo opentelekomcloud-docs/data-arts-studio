@@ -1,6 +1,6 @@
-:original_name: topic_300000001_6.html
+:original_name: topic_300000001_1.html
 
-.. _topic_300000001_6:
+.. _topic_300000001_1:
 
 Buying an Instance
 ==================

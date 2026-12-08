@@ -182,13 +182,13 @@ OK
    {
      "rule_groups" : [ {
        "created_at" : 1697600262611,
-       "created_by" : "username1",
+       "created_by" : "ei_dayu_test_01",
        "description" : "test",
        "name" : "test_rule_group",
        "project_id" : "0833a5737480d512fa51w010dc1a7b88",
        "rules" : null,
        "updated_at" : 1697600262611,
-       "updated_by" : "username1",
+       "updated_by" : "ei_dayu_test_01",
        "uuid" : "8a125fdsesa0b421012saed35c770004"
      } ],
      "total" : 1

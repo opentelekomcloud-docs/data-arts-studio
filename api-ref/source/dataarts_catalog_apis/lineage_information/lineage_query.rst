@@ -2,8 +2,8 @@
 
 .. _ShowLineage:
 
-Querying Lineages
-=================
+Lineage query
+=============
 
 Function
 --------

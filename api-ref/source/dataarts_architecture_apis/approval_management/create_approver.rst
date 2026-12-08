@@ -201,9 +201,9 @@ Create an approver based on the request parameters.
 
    {
      "app_name" : "dlg-ds",
-     "approver_name" : "test_uesr",
+     "approver_name" : "test_user",
      "user_id" : "0833a573fe80d5401f6dc010a775569a",
-     "email" : "xxxxxxxx@example.com",
+     "email" : "88664488@hw.com",
      "phone_number" : "17775558866",
      "email_notify" : true,
      "sms_notify" : true
@@ -222,16 +222,16 @@ This operation is successful, and the returned data is ApproverVO.
      "data" : {
        "value" : {
          "id" : "42821",
-         "approver_name" : "test_uesr",
+         "approver_name" : "test_user",
          "user_id" : "0833a573fe80d5401f6dc010a775569a",
-         "user_name" : "test_uesr",
+         "user_name" : "test_user",
          "email" : "BBBBAAAAUAAAAAAAAAAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAABAAAABytUyVSWMg67IP2tk6fF1X6jUYS8nlmVbRODgL7C+mmRAQAAAQAAAAAAAAAQpuhN7t03SdfK1H/oX806zra1CbDlbr2uF1ZbNwhn/2dpNNGNH2wORfaw54gwuser",
          "user_type" : null,
          "phone_number" : "BBBBAAAAUAAAAAAAAAAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAABAAAABytUyVSWMg67LUsfbvZKxaI3aExcUe6ZurH4DysxB1g5AQAAAQAAAAAAAAAQc1mS716Y80ef33f2Wdn6XrP+GjqNqfowGeTQLdUrL6K8g6kHO19y/HNYwcTjXvVE",
          "create_by" : "0833a573fe80d5401f6dc010a775569a",
          "create_time" : "2024-04-19T09:59:58.000Z",
          "app_name" : "dlg_ds",
-         "topic_urn" : "urn:smn:xx-xxxx-x:0833a5737480d53b2f25c010dc1a7b88:DataArts_Topic_Approver_xx-xxxx-x_0833a5737480d53b2f25c010dc1a7b88_dlg_ds_d8wwN1SH",
+         "topic_urn" : "urn:smn:xx-xx-xx:0833a5737480d53b2f25c010dc1a7b88:DataArts_Topic_Approver_xx-xx-xx_0833a5737480d53b2f25c010dc1a7b88_dlg_ds_d8wwN1SH",
          "project_id" : "0833a5737480d53b2f25c010dc1a7b88-workspace-9ce2cfd08fda4f3b95faa5ba65fa5ec3"
        }
      }

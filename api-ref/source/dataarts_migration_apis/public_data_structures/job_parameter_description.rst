@@ -5,7 +5,7 @@
 Job Parameter Description
 =========================
 
-When you perform the operations in :ref:`Creating a Job in a Specified Cluster <createjob>` or :ref:`Creating and Executing a Job in a Random Cluster <createandstartrandomclusterjob>`, the **driver-config-values** parameter specifies the job configuration, which includes the following functions:
+When you :ref:`create a job in a specified cluster <createjob>` or :ref:`create and execute a job in a random cluster <createandstartrandomclusterjob>`, the **driver-config-values** parameter specifies the job configuration, including the following functions:
 
 -  **Retry upon Failure**: If a job fails to be executed, you can choose whether to automatically restart the job.
 -  **Job Group**: CDM allows you to group jobs. You can filter, delete, start, or export jobs by group.

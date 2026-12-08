@@ -29,10 +29,20 @@ URI
       | script_name | Yes       | String | Script name.                                                                                                          |
       +-------------+-----------+--------+-----------------------------------------------------------------------------------------------------------------------+
 
+   .. table:: **Table 2** Query parameters
+
+      +-----------------+-----------------+-----------------+--------------------------------------------------------------------------------+
+      | Parameter       | Mandatory       | Type            | Description                                                                    |
+      +=================+=================+=================+================================================================================+
+      | approvers       | No              | String          | Approver name                                                                  |
+      |                 |                 |                 |                                                                                |
+      |                 |                 |                 | Script approver. This parameter is required if the review function is enabled. |
+      +-----------------+-----------------+-----------------+--------------------------------------------------------------------------------+
+
 Request Parameters
 ------------------
 
-.. table:: **Table 2** Request header parameter
+.. table:: **Table 3** Request header parameter
 
    +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                            |
@@ -48,17 +58,17 @@ Request Parameters
    |                 |                 |                 |       -  This parameter is mandatory if no default workspace is available. If you do not set it, an error is reported. |
    +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------+
 
-.. table:: **Table 3** Parameters
+.. table:: **Table 4** Parameters
 
    +-----------+-----------+-------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter | Mandatory | Type              | Description                                                                                                                                                 |
    +===========+===========+===================+=============================================================================================================================================================+
-   | approvers | No        | List<JobApprover> | Script approver. This parameter is required if the review function is enabled. For details, see :ref:`Table 4 <dataartsstudio_02_0057__table943565132314>`. |
+   | approvers | No        | List<JobApprover> | Script approver. This parameter is required if the review function is enabled. For details, see :ref:`Table 5 <dataartsstudio_02_0057__table943565132314>`. |
    +-----------+-----------+-------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_02_0057__table943565132314:
 
-.. table:: **Table 4** Approver attributes
+.. table:: **Table 5** Approver attributes
 
    ============ ========= ====== =============
    Parameter    Mandatory Type   Description

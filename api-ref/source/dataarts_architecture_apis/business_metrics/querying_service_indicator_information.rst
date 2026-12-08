@@ -293,21 +293,21 @@ Response Parameters
    +-----------------------+------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | general_filters       | String                                                                                   | Statistical caliber and modifiers.                                                                                                                                            |
    +-----------------------+------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | interval_type         | String                                                                                   | Refresh frequency.                                                                                                                                                            |
+   | interval_type         | String                                                                                   | Refresh frequency                                                                                                                                                             |
    |                       |                                                                                          |                                                                                                                                                                               |
-   |                       |                                                                                          | The options are as follows:                                                                                                                                                   |
+   |                       |                                                                                          | Enumerated values:                                                                                                                                                            |
    |                       |                                                                                          |                                                                                                                                                                               |
    |                       |                                                                                          | -  **MINUTE**: every minute                                                                                                                                                   |
    |                       |                                                                                          |                                                                                                                                                                               |
-   |                       |                                                                                          | -  **HOUR**: hourly                                                                                                                                                           |
+   |                       |                                                                                          | -  **HOUR**: every hour                                                                                                                                                       |
    |                       |                                                                                          |                                                                                                                                                                               |
-   |                       |                                                                                          | -  **DAY**: daily                                                                                                                                                             |
+   |                       |                                                                                          | -  **DAY**: every day                                                                                                                                                         |
    |                       |                                                                                          |                                                                                                                                                                               |
    |                       |                                                                                          | -  **WEEK**: weekly                                                                                                                                                           |
    |                       |                                                                                          |                                                                                                                                                                               |
-   |                       |                                                                                          | -  **MONTH**: monthly                                                                                                                                                         |
+   |                       |                                                                                          | -  **MONTH**: every month                                                                                                                                                     |
    |                       |                                                                                          |                                                                                                                                                                               |
-   |                       |                                                                                          | -  **YEAR**: yearly                                                                                                                                                           |
+   |                       |                                                                                          | -  **YEAR**: every year                                                                                                                                                       |
    |                       |                                                                                          |                                                                                                                                                                               |
    |                       |                                                                                          | -  **REAL_TIME**: real-time                                                                                                                                                   |
    |                       |                                                                                          |                                                                                                                                                                               |
@@ -320,6 +320,8 @@ Response Parameters
    |                       |                                                                                          | -  **HALF_YEAR**: every half a year                                                                                                                                           |
    |                       |                                                                                          |                                                                                                                                                                               |
    |                       |                                                                                          | -  **HALF_DAY**: every half a day                                                                                                                                             |
+   |                       |                                                                                          |                                                                                                                                                                               |
+   |                       |                                                                                          | -  **QUARTER_HOUR**: every 15 minutes                                                                                                                                         |
    +-----------------------+------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | apply_scenario        | String                                                                                   | Application scenarios                                                                                                                                                         |
    +-----------------------+------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -858,8 +860,8 @@ This operation succeeds, and the returned data is a BizMetricVO array and the to
            "status" : "PUBLISHED",
            "biz_catalog_id" : "1193122318579281920",
            "biz_catalog_path" : "test_czh_001",
-           "create_by" : "test_uesr",
-           "update_by" : "test_uesr",
+           "create_by" : "test_user",
+           "update_by" : "test_user",
            "data_origin" : null,
            "unit" : null,
            "time_filters" : "Day",
@@ -871,7 +873,7 @@ This operation succeeds, and the returned data is a BizMetricVO array and the to
            "technical_metric_name" : null,
            "technical_metric_type" : null,
            "measure" : null,
-           "owner" : "test_uesr",
+           "owner" : "test_user",
            "owner_department" : "sss",
            "destination" : "Test",
            "guid" : "ead2dc91-e81d-4590-94e3-5f7f69dd85b5",
@@ -897,7 +899,7 @@ This operation succeeds, and the returned data is a BizMetricVO array and the to
              "l2" : null,
              "l3" : null,
              "approval_time" : "2024-01-15T20:27:37+08:00",
-             "approver" : "test_uesr",
+             "approver" : "test_user",
              "email" : null,
              "msg" : "1",
              "directory_path" : null

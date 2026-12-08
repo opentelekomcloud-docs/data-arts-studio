@@ -52,6 +52,10 @@ Request Parameters
 Response Parameters
 -------------------
 
+**Status code: 200**
+
+Success
+
 **Status code: 400**
 
 .. table:: **Table 4** Response body parameters

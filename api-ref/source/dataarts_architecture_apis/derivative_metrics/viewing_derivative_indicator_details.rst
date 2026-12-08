@@ -1214,7 +1214,7 @@ This operation is successful, and the returned data is DerivativeIndexVO details
          "name_en" : "sum_total_amount",
          "name_ch" : "Creating a derivative metric named total_amount_(vendor,stroke_order.dim_dropoff_date_key)",
          "description" : "",
-         "create_by" : "test_uesr",
+         "create_by" : "test_user",
          "data_type" : "STRING",
          "l1_id" : "1170066794946420736",
          "l2_id" : null,
@@ -1297,7 +1297,7 @@ This operation is successful, and the returned data is DerivativeIndexVO details
            "l2" : null,
            "l3" : null,
            "approval_time" : "2023-12-04T09:37:49+08:00",
-           "approver" : "test_uesr",
+           "approver" : "test_user",
            "email" : null,
            "msg" : "Fast Approval OK.",
            "directory_path" : null

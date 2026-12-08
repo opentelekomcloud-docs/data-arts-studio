@@ -16,7 +16,7 @@ Obtaining the asset GUID from the console is complex. To obtain the asset GUID f
 #. Press **F12** to open the developer debugging tool and click the **Network** tab.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234266710.png
+   .. figure:: /_static/images/en-us_image_0000002555713936.png
       :alt: **Figure 1** Network
 
       **Figure 1** Network
@@ -26,7 +26,7 @@ Obtaining the asset GUID from the console is complex. To obtain the asset GUID f
    a. In the network request, search for a long string whose name is similar to **09318f28-939f-4ab6-a374-9e621096652c**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002269146069.png
+      .. figure:: /_static/images/en-us_image_0000002555713938.png
          :alt: **Figure 2** Searching for a long string
 
          **Figure 2** Searching for a long string
@@ -34,7 +34,7 @@ Obtaining the asset GUID from the console is complex. To obtain the asset GUID f
    b. Click the string and obtain the GUID from **Request URL**.
 
 
-      .. figure:: /_static/images/en-us_image_0000002525832086.png
+      .. figure:: /_static/images/en-us_image_0000002586553487.png
          :alt: **Figure 3** Obtaining the GUID
 
          **Figure 3** Obtaining the GUID

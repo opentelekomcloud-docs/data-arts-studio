@@ -22,32 +22,36 @@ DataArts Migration API Overview
 Cluster Management
 ------------------
 
-.. table:: **Table 2** Cluster Management
+.. table:: **Table 2** Cluster management APIs
 
-   +---------------------------------------------------------------+---------------------------------------------+
-   | API                                                           | Description                                 |
-   +===============================================================+=============================================+
-   | :ref:`Querying Cluster Details <showclusterdetail>`           | This API is used to query cluster details.  |
-   +---------------------------------------------------------------+---------------------------------------------+
-   | :ref:`Deleting a Cluster <deletecluster>`                     | This API is used to delete a cluster.       |
-   +---------------------------------------------------------------+---------------------------------------------+
-   | :ref:`Restarting a Cluster <restartcluster>`                  | This API is used to restart a cluster.      |
-   +---------------------------------------------------------------+---------------------------------------------+
-   | :ref:`Starting a Cluster <startcluster>`                      | This API is used to start a cluster.        |
-   +---------------------------------------------------------------+---------------------------------------------+
-   | :ref:`Stopping a Cluster (To Be Taken Offline) <stopcluster>` | This API is used to stop a cluster.         |
-   +---------------------------------------------------------------+---------------------------------------------+
-   | :ref:`Creating a Cluster <createcluster>`                     | This API is used to create a cluster.       |
-   +---------------------------------------------------------------+---------------------------------------------+
-   | :ref:`Querying the List of Clusters <listclusters>`           | This API is used to query the cluster list. |
-   +---------------------------------------------------------------+---------------------------------------------+
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
+   | API                                                           | Description                                                       |
+   +===============================================================+===================================================================+
+   | :ref:`Querying Cluster Details <showclusterdetail>`           | This API is used to query cluster details.                        |
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
+   | :ref:`Deleting a Cluster <deletecluster>`                     | This API is used to delete a cluster.                             |
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
+   | :ref:`Querying All AZs <showavailabilityzones>`               | This API is used to query all AZs of a CDM cluster.               |
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
+   | :ref:`Querying Supported Versions <showdatastores>`           | This API is used to query the versions supported by CDM clusters. |
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
+   | :ref:`Restarting a Cluster <restartcluster>`                  | This API is used to restart a cluster.                            |
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
+   | :ref:`Starting a Cluster <startcluster>`                      | This API is used to start a cluster.                              |
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
+   | :ref:`Stopping a Cluster (To Be Taken Offline) <stopcluster>` | This API is used to stop a cluster.                               |
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
+   | :ref:`Creating a Cluster <createcluster>`                     | This API is used to create a cluster.                             |
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
+   | :ref:`Querying the List of Clusters <listclusters>`           | This API is used to query the cluster list.                       |
+   +---------------------------------------------------------------+-------------------------------------------------------------------+
 
 .. _apioverview_cdm__section_tag_child_673567725120:
 
 Job Management
 --------------
 
-.. table:: **Table 3** Job management
+.. table:: **Table 3** Job management APIs
 
    +------------------------------------------------------------------------------------------+-------------------------------------------------------------------+
    | API                                                                                      | Description                                                       |
@@ -76,12 +80,12 @@ Job Management
 Link Management
 ---------------
 
-.. table:: **Table 4** Link management
+.. table:: **Table 4** Link management APIs
 
    ==================================== ==================================
    API                                  Description
    ==================================== ==================================
-   :ref:`Creating Links <createlink>`   This API is used to create a link.
+   :ref:`Creating a Link <createlink>`  This API is used to create a link.
    :ref:`Querying Links <showlink>`     This API is used to query links.
    :ref:`Deleting a Link <deletelink>`  This API is used to delete a link.
    :ref:`Modifying a Link <updatelink>` This API is used to modify a link.

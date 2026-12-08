@@ -81,25 +81,65 @@ Request Parameters
 
 .. table:: **Table 4** FilterCriteria
 
-   ========= ========= ====== ========================================
-   Parameter Mandatory Type   Description
-   ========= ========= ====== ========================================
-   name      Yes       String The value can be database.
-   value     Yes       String Name of the database.
-   operator  Yes       String Specifies the operation to be performed.
-   ========= ========= ====== ========================================
+   +-----------------+-----------------+-----------------+--------------------------------------+
+   | Parameter       | Mandatory       | Type            | Description                          |
+   +=================+=================+=================+======================================+
+   | name            | Yes             | String          | The value can be database.           |
+   +-----------------+-----------------+-----------------+--------------------------------------+
+   | value           | Yes             | String          | Name of the database.                |
+   +-----------------+-----------------+-----------------+--------------------------------------+
+   | operator        | Yes             | String          | Operator. Enumerated values:         |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **LT**: less than                 |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **GT**: greater than              |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **LTE**: less than or equal to    |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **GTE**: greater than or equal to |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **EQ**: equal to                  |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **NEQ**: not equal to             |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **IN**: in the list               |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **LIKE**: any fuzzy match         |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **STARTS_WITH**: the same start   |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **ENDS_WITH**: the same end       |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **CONTAINS**: contains            |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **CONTAINS_ANY**: contains any    |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **CONTAINS_ALL**: contains all    |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **IS_NULL**: null                 |
+   |                 |                 |                 |                                      |
+   |                 |                 |                 | -  **NOT_NULL**: not null            |
+   +-----------------+-----------------+-----------------+--------------------------------------+
 
 .. _showentities__request_timerange:
 
 .. table:: **Table 5** TimeRange
 
-   ========= ========= ====== ===========
-   Parameter Mandatory Type   Description
-   ========= ========= ====== ===========
-   time_type Yes       String Time type.
-   start     Yes       String Start time
-   end       Yes       String End time.
-   ========= ========= ====== ===========
+   +-----------------+-----------------+-----------------+-----------------------------------------+
+   | Parameter       | Mandatory       | Type            | Description                             |
+   +=================+=================+=================+=========================================+
+   | time_type       | Yes             | String          | Time type. Enumerated values:           |
+   |                 |                 |                 |                                         |
+   |                 |                 |                 | -  **ddlUpdateTime**: DDL update time   |
+   |                 |                 |                 |                                         |
+   |                 |                 |                 | -  **dataUpdateTime**: data update time |
+   |                 |                 |                 |                                         |
+   |                 |                 |                 | -  **ddlCreateTime**: DDL creation time |
+   +-----------------+-----------------+-----------------+-----------------------------------------+
+   | start           | Yes             | String          | Start time                              |
+   +-----------------+-----------------+-----------------+-----------------------------------------+
+   | end             | Yes             | String          | End time.                               |
+   +-----------------+-----------------+-----------------+-----------------------------------------+
 
 Response Parameters
 -------------------
@@ -162,7 +202,7 @@ Response Parameters
    Parameter     Type   Description
    ============= ====== ===========================================
    name          String Asset name.
-   dexcription   Object Tag description.
+   description   Object Tag description
    display_text  String Tag name.
    relation_guid String Associated GUID.
    tag_guid      String Specifies the GUID associated with the tag.

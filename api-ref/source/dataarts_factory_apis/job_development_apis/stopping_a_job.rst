@@ -76,6 +76,6 @@ Example Response
    .. code-block::
 
       {
-          "error_code":"DLF.0100",
+          "error_code":"DLF.30100",
           "error_msg":"The job does not exists."
       }

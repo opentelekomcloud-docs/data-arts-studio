@@ -29,8 +29,8 @@ Although a request URI is included in the request header, most programming langu
    |                                   |                                                                                                                                                                                                                                                                      |
    |                                   | The endpoint of each service consists of the service name, region ID, and domain name. The format is as follows: *service_name.region_id.domain_name*. Select the endpoint of the required region. The service names of DataArts Studio modules are different:       |
    |                                   |                                                                                                                                                                                                                                                                      |
-   |                                   | -  DataArts Migration API: cdm.\ **{region_id}**.\ **{domain_name}**                                                                                                                                                                                                 |
-   |                                   | -  DataArts Factory API: dayu-dlf.\ **{region_id}**.\ **{domain_name}**                                                                                                                                                                                              |
+   |                                   | -  CDM API: cdm.\ **{region_id}**.\ **{domain_name}**                                                                                                                                                                                                                |
+   |                                   | -  DLF API: dayu-dlf.\ **{region_id}**.\ **{domain_name}**                                                                                                                                                                                                           |
    |                                   | -  APIs of other DataArts Studio modules (such as Management Center, DataArts Architecture, DataArts Quality, DataArts Catalog, DataArts DataService, DataArts Security, and Data Maps): dayu.\ **{region_id}**.\ **{domain_name}**                                  |
    +-----------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | resource-path                     | Access path of an API for performing a specified operation. Obtain the value from the URI of an API. For example, **resource-path** of the API used to create an IAM user is **/v3.0/OS-USER/users**.                                                                |
@@ -75,7 +75,7 @@ The HTTP protocol defines the following request methods that can be used to send
 
 For example, in the URI of the IAM API for creating an IAM user, the request method is **POST**. An example request is as follows:
 
-.. code-block:: text
+.. code-block::
 
    POST https://{IAM endpoint}/v3.0/OS-USER/users
 
@@ -140,7 +140,7 @@ You can also add additional header fields to a request, such as the fields requi
 
 The following is an example request of the API that is used to create an IAM user and that uses AK/SK authentication:
 
-.. code-block:: text
+.. code-block::
 
    POST https://{IAM endpoint}/v3.0/OS-USER/users
    Content-Type: application/json
@@ -161,7 +161,7 @@ For the API used to obtain an IAM user, you can obtain the request parameters an
 -  **email** indicates the email address of the IAM user.
 -  **\*********\*** indicates the login password of the IAM user.
 
-.. code-block:: text
+.. code-block::
 
    POST https://{IAM endpoint}/v3.0/OS-USER/users
    Content-Type: application/json

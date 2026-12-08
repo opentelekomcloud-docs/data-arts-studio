@@ -371,8 +371,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "nameEn",
          "fd_name_en" : null,
@@ -387,8 +387,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "dataType",
          "fd_name_en" : null,
@@ -403,8 +403,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "englishName",
          "fd_name_en" : null,
@@ -419,8 +419,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "dataLength",
          "fd_name_en" : null,
@@ -435,8 +435,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "hasAllowValueList",
          "fd_name_en" : null,
@@ -451,8 +451,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "allowList",
          "fd_name_en" : null,
@@ -467,8 +467,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "referCodeTable",
          "fd_name_en" : null,
@@ -483,8 +483,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "codeStandColumn",
          "fd_name_en" : null,
@@ -499,8 +499,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "dqcRule",
          "fd_name_en" : null,
@@ -515,8 +515,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "ruleOwner",
          "fd_name_en" : null,
@@ -531,8 +531,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "dataMonitorOwner",
          "fd_name_en" : null,
@@ -547,8 +547,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "standardLevel",
          "fd_name_en" : null,
@@ -563,8 +563,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        }, {
          "fd_name" : "description",
          "fd_name_en" : null,
@@ -579,8 +579,8 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-19T16:42:06+08:00",
          "update_time" : "2024-04-19T16:42:06+08:00",
-         "create_by" : "test_uesr",
-         "update_by" : "test_uesr"
+         "create_by" : "test_user",
+         "update_by" : "test_user"
        } ]
      }
    }

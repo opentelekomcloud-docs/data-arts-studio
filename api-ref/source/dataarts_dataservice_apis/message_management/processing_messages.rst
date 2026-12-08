@@ -60,6 +60,10 @@ Request Parameters
 Response Parameters
 -------------------
 
+**Status code: 204**
+
+The messages are successfully processed.
+
 **Status code: 400**
 
 .. table:: **Table 4** Response body parameters

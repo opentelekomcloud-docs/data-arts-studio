@@ -159,7 +159,7 @@ The request is successful.
      "scale_out" : false,
      "instances" : [ {
        "id" : "c830776ec23fdffe237a44845f871180",
-       "name" : "dlm_20240205",
+       "name" : "dlm_HCS_20240205",
        "description" : "",
        "external_address" : "100.85.122.140",
        "intranet_address" : "192.168.0.157",

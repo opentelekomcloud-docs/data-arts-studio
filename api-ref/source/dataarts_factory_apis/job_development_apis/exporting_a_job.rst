@@ -48,6 +48,26 @@ Request Parameters
    |                 |                 |                 |       -  This parameter is mandatory if no default workspace is available. If you do not set it, an error is reported. |
    +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------+
 
+.. table:: **Table 3** Parameter
+
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------+
+   | Parameter       | Mandatory       | Type            | Description                                                                                                      |
+   +=================+=================+=================+==================================================================================================================+
+   | exportDepend    | No              | boolean         | Whether to export the scripts and resources on which the job depends. The value can be **true** or **false**.    |
+   |                 |                 |                 |                                                                                                                  |
+   |                 |                 |                 | Default value: true                                                                                              |
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------+
+   | obsPath         | No              | String          | OBS path to which the job is exported                                                                            |
+   |                 |                 |                 |                                                                                                                  |
+   |                 |                 |                 | -  If this parameter is not set, the job file stream data is exported to a local path by default.                |
+   |                 |                 |                 | -  If you want to export the job to OBS, specify this parameter. Example value: **obs://test_bucket/job_nodes/** |
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------+
+   | exportStatus    | No              | String          | Job export status. The options are as follows:                                                                   |
+   |                 |                 |                 |                                                                                                                  |
+   |                 |                 |                 | -  **DEVELOP**: development state (default)                                                                      |
+   |                 |                 |                 | -  **SUBMIT**: submitted state                                                                                   |
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------+
+
 .. _dataartsstudio_02_0088__en-us_topic_0181281356_section561243517589:
 
 Response Parameters
@@ -64,11 +84,11 @@ The value of **Content-Type** in the response message is **application/octet-str
    resources
    ├─{resource_name}.resource
 
-:ref:`Table 3 <dataartsstudio_02_0088__en-us_topic_0181281356_table115125816213>` describes the file directory parameters.
+:ref:`Table 4 <dataartsstudio_02_0088__en-us_topic_0181281356_table115125816213>` describes the file directory parameters.
 
 .. _dataartsstudio_02_0088__en-us_topic_0181281356_table115125816213:
 
-.. table:: **Table 3** Response parameters
+.. table:: **Table 4** Response parameters
 
    +---------------+-----------+--------+-----------------------------------------------+
    | Parameter     | Mandatory | Type   | Description                                   |
@@ -97,6 +117,12 @@ Export job **myJob**.
 
    POST /v1/b384b9e9ab9b4ee8994c8633aabc9505/jobs/myJob/export
 
+   {
+       "obsPath": "obs://000dpstestdata/job_nodes/",
+       "exportDepend": true,
+       "exportStatus": "SUBMIT"
+   }
+
 Example Response
 ----------------
 
@@ -121,6 +147,6 @@ Example Response
    .. code-block::
 
       {
-          "error_code":"DLF.0100",
+          "error_code":"DLF.30100",
           "error_msg":"The job does not exists."
       }

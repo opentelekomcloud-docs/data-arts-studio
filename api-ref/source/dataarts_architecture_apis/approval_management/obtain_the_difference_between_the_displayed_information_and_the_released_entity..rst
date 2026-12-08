@@ -557,8 +557,8 @@ This operation is successful. The returned data is a PublishVersionVO array and 
              "dw_type" : "MYSQL",
              "create_time" : 1710226508,
              "update_time" : 1710991309,
-             "create_by" : "test_uesr",
-             "update_by" : "test_uesr",
+             "create_by" : "test_user",
+             "update_by" : "test_user",
              "type" : "THIRD_NF",
              "biz_catalog_ids" : null,
              "databases" : null,
@@ -585,8 +585,8 @@ This operation is successful. The returned data is a PublishVersionVO array and 
            "logic_tb_id" : null,
            "biz_catalog_id" : "1123655694424358912",
            "catalog_path" : "l52/test_l2_3",
-           "create_by" : "test_uesr",
-           "update_by" : "test_uesr",
+           "create_by" : "test_user",
+           "update_by" : "test_user",
            "create_time" : 1710226516,
            "update_time" : 1.712802684801E9,
            "tags" : [ {
@@ -595,8 +595,8 @@ This operation is successful. The returned data is a PublishVersionVO array and 
              "tag_name" : "aaa",
              "biz_id" : "1217123755210469376",
              "biz_type" : "TABLE_MODEL",
-             "create_by" : "test_uesr",
-             "update_by" : "test_uesr",
+             "create_by" : "test_user",
+             "update_by" : "test_user",
              "create_time" : 1712800606,
              "update_time" : 1712801851
            } ],
@@ -606,8 +606,8 @@ This operation is successful. The returned data is a PublishVersionVO array and 
              "name_ch" : "id",
              "description" : null,
              "obs_location" : null,
-             "create_by" : "test_uesr",
-             "update_by" : "test_uesr",
+             "create_by" : "test_user",
+             "update_by" : "test_user",
              "data_type" : "VARCHAR",
              "domain_type" : "STRING",
              "data_type_extend" : null,
@@ -626,8 +626,8 @@ This operation is successful. The returned data is a PublishVersionVO array and 
                "tag_name" : "aaa",
                "biz_id" : "1217123755210469377",
                "biz_type" : "TABLE_MODEL",
-               "create_by" : "test_uesr",
-               "update_by" : "test_uesr",
+               "create_by" : "test_user",
+               "update_by" : "test_user",
                "create_time" : 1712802684,
                "update_time" : 1712802684
              } ],
@@ -685,8 +685,8 @@ This operation is successful. The returned data is a PublishVersionVO array and 
              "tenant_id" : "0833a5737480d53b2f25c010dc1a7b88-workspace-eeb055e69c624311b6b9cfee89a4ec70",
              "source_type" : "ONE",
              "target_type" : "ONE",
-             "create_by" : "test_uesr",
-             "update_by" : "test_uesr",
+             "create_by" : "test_user",
+             "update_by" : "test_user",
              "create_time" : 1.712802684757E9,
              "update_time" : 1.712802684757E9,
              "mappings" : [ {
@@ -696,8 +696,8 @@ This operation is successful. The returned data is a PublishVersionVO array and 
                "target_field_id" : "1217123755210469377",
                "source_field_name" : "id",
                "target_field_name" : "id",
-               "create_by" : "test_uesr",
-               "update_by" : "test_uesr",
+               "create_by" : "test_user",
+               "update_by" : "test_user",
                "create_time" : 1.712802684757E9,
                "update_time" : 1.712802684757E9
              } ]
@@ -763,7 +763,7 @@ This operation is successful. The returned data is a PublishVersionVO array and 
          "summary_status" : null,
          "is_current_version" : false,
          "create_time" : "2024-04-11T10:33:07.565+08:00",
-         "create_by" : "test_uesr"
+         "create_by" : "test_user"
        }
      }
    }

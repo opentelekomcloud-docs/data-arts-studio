@@ -51,6 +51,10 @@ Permission Management
    +-------------------------------------------------------------------------------------------------+-----------------------------------------------------------------+
    | :ref:`Updating Permissions in a Permission Set <updatesecuritypermissionsetpermission>`         | This API is used to update the permissions in a permission set. |
    +-------------------------------------------------------------------------------------------------+-----------------------------------------------------------------+
+   | :ref:`Querying My Permissions <listsecuritymemberpermissions>`                                  | This API is used to query my permissions.                       |
+   +-------------------------------------------------------------------------------------------------+-----------------------------------------------------------------+
+   | :ref:`Changing Validity Periods of Permissions <batchupdatesecuritymemberpermissionexpiretime>` | This API is used to change the validity periods of permissions. |
+   +-------------------------------------------------------------------------------------------------+-----------------------------------------------------------------+
 
 .. _apioverview_dls__section_tag_child_068564548708:
 
@@ -91,3 +95,18 @@ Rule Group
    +--------------------------------------------------------------------------------+------------------------------------------------+
    | :ref:`Querying a Rule Group <showsecuritydataclassificationrulegroup>`         | This API is used to query a rule group.        |
    +--------------------------------------------------------------------------------+------------------------------------------------+
+
+Data Classification
+-------------------
+
+.. table:: **Table 5** Data classification
+
+   +---------------------------------------------------------------------------+---------------------------------------------------+
+   | API                                                                       | Description                                       |
+   +===========================================================================+===================================================+
+   | :ref:`Creating a Data Classification <createsecuritydatacategory>`        | This API is used to create a data classification. |
+   +---------------------------------------------------------------------------+---------------------------------------------------+
+   | :ref:`Deleting a Data Classification <batchdeletesecuritydatacategories>` | This API is used to delete a data classification. |
+   +---------------------------------------------------------------------------+---------------------------------------------------+
+   | :ref:`Modifying a Data Classification <updatesecuritydatacategories>`     | This API is used to modify a data classification. |
+   +---------------------------------------------------------------------------+---------------------------------------------------+

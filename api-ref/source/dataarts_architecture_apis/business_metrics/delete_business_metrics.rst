@@ -133,7 +133,7 @@ Response Parameters
 Example Requests
 ----------------
 
-This API is used to delete a service indicator based on the row service indicator ID.
+Delete a business metric with a specified ID.
 
 .. code-block:: text
 

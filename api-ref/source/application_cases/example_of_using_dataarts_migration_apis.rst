@@ -14,19 +14,19 @@ This section describes how to use cURL to call CDM APIs to migrate data from a l
 #. :ref:`Creating a CDM Cluster <dataartsstudio_02_0013__en-us_topic_0108272822_section858213116488>`
 
    -  If you have created a CDM cluster, skip this step and directly use the ID of the created cluster.
-   -  If you want to use a new cluster for migration, call the API in :ref:`Creating a Cluster <createcluster>` to create a CDM cluster.
+   -  If you want to use a new cluster for migration, call the API for :ref:`creating a cluster <createcluster>` to create a CDM cluster.
 
 #. :ref:`Creating Links <dataartsstudio_02_0013__en-us_topic_0108272822_section1543119195119>`
 
-   Call the API in :ref:`Creating a Link <createlink>` to create the MySQL and DWS links.
+   Call the API for :ref:`creating a link <createlink>` to create the MySQL and DWS links.
 
 #. :ref:`Creating a Migration Job <dataartsstudio_02_0013__en-us_topic_0108272822_section07183115314>`
 
-   Call the API in :ref:`Creating a Job in a Specified Cluster <createjob>` to create a job for migrating data from MySQL to DWS.
+   Call the API for :ref:`creating a job in a specified cluster <createjob>` to create a job for migration from MySQL to DWS.
 
 #. :ref:`Viewing Job Result <dataartsstudio_02_0013__en-us_topic_0108272822_section179778188581>`
 
-   Call the API in :ref:`Starting a Job <startjob>` to execute the job.
+   Call the API for :ref:`starting a job <startjob>` to start the job.
 
 Preparing Data
 --------------
@@ -131,7 +131,7 @@ Obtaining a Token
 Creating a CDM Cluster
 ----------------------
 
-#. Call the API in :ref:`Creating a Cluster <createcluster>` to create a cluster. The following values are examples:
+#. Call the API for :ref:`creating a cluster <createcluster>` to create a cluster. The following values are examples:
 
    -  Cluster name: **cdm-ab82**
    -  Cluster flavor: **cdm.medium**
@@ -174,7 +174,7 @@ Creating a CDM Cluster
       }'
       https://{cdm_endpoint}/v1.1/1551c7f6c808414d8e9f3c514a170f2e/clusters -v -k
 
-#. Call the API in :ref:`Querying the Cluster List <listclusters>` to query cluster information, obtain the cluster ID, and set the cluster ID to a global variable.
+#. Call the API for :ref:`querying the cluster list <listclusters>` to query cluster information, obtain the cluster ID, and set the cluster ID to a global variable.
 
    .. code-block::
 
@@ -212,7 +212,7 @@ Creating a CDM Cluster
 Creating Links
 --------------
 
-#. Call the API in :ref:`Creating a Link <createlink>` to create the MySQL link **mysql_link**. The following values are examples:
+#. Call the API for :ref:`creating a link <createlink>` to create the MySQL link **mysql_link**. The following values are examples:
 
    -  IP address: **1**\ *xx*\ **.120.85.24**
    -  Port number: **3306**
@@ -278,7 +278,7 @@ Creating Links
       }'
       https://{cdm_endpoint}/v1.1/1551c7f6c808414d8e9f3c514a170f2e/clusters/bae65496-643e-47ca-84af-948672de7eeb/cdm/link -k -v
 
-#. Call the API in :ref:`Creating a Link <createlink>` to create the DWS link **dws_link**. The following values are examples:
+#. Call the API for :ref:`creating a link <createlink>` to create the DWS link **dws_link**. The following values are examples:
 
    -  IP address of the database: **10.120.85.24**
    -  Port number: **3306**
@@ -347,7 +347,7 @@ Creating Links
 Creating a Migration Job
 ------------------------
 
-#. After the links are created, call the API in :ref:`Creating a Job in a Specified Cluster <createjob>` to create a migration job. The following is a sample job:
+#. After the links are created, call the API for :ref:`creating a job in a specified cluster <createjob>` to create a migration job. The following is a sample job:
 
    -  The job name is **mysql2dws**.
    -  The name of the MySQL database from which data is exported is **default**, and the name of the exported table is **mysql_tbl**. The job is split into multiple tasks by **id** and the tasks are executed concurrently.
@@ -426,7 +426,7 @@ Creating a Migration Job
         }]
       }' https://{cdm_endpoint}/v1.1/1551c7f6c808414d8e9f3c514a170f2e/clusters/bae65496-643e-47ca-84af-948672de7eeb/cdm/job -k -v
 
-#. Call the API in :ref:`Starting a Job <startjob>` to execute the job.
+#. Call the API for :ref:`starting a job <startjob>` to start the job.
 
    .. code-block::
 
@@ -451,7 +451,7 @@ Creating a Migration Job
 Viewing Job Result
 ------------------
 
-#. Call the API in :ref:`Querying Job Status <showjobstatus>` to query the job status.
+#. Call the :ref:`API for querying the job status <showjobstatus>` to query the job status.
 
    .. code-block::
 

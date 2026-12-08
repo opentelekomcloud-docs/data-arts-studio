@@ -1009,7 +1009,7 @@ This operation succeeds, and the returned data is AtomicIndexVO.
          "name_en" : "test_create_atomic_index",
          "name_ch" : "test_create_atomic_index",
          "description" : "None",
-         "create_by" : "test_uesr",
+         "create_by" : "test_user",
          "cal_exp" : "max(${1215358267774103552})",
          "cal_fn_ids" : null,
          "l1_id" : null,

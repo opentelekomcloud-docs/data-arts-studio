@@ -2,8 +2,8 @@
 
 .. _UpdateTaskInfo:
 
-Editing a Collection Task
-=========================
+Modifying a collection task
+===========================
 
 Function
 --------
@@ -122,6 +122,10 @@ Request Parameters
 
 Response Parameters
 -------------------
+
+**Status code: 200**
+
+OK.
 
 **Status code: 400**
 

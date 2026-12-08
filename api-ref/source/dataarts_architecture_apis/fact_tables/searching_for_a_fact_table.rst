@@ -411,6 +411,28 @@ Response Parameters
    |                       |                                                                                                   |                                                                                                                                                                                                                                   |
    |                       |                                                                                                   | -  OFFLINE: offline                                                                                                                                                                                                               |
    +-----------------------+---------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | dlf_task              | String                                                                                            | Synchronization status.                                                                                                                                                                                                           |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | Options:                                                                                                                                                                                                                          |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | -  NO_NEED: not synchronized                                                                                                                                                                                                      |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | -  CREATE_SUCCESS: The creation is successful.                                                                                                                                                                                    |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | -  CREATE_FAILED: Creation failed                                                                                                                                                                                                 |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | -  UPDATE_SUCCESS: The update is successful.                                                                                                                                                                                      |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | -  UPDATE_FAILED: The update fails.                                                                                                                                                                                               |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | -  SUMMARY_SUCCESS: overall success                                                                                                                                                                                               |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | -  SUMMARY_FAILED: overall failure                                                                                                                                                                                                |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | -  RUNNING: overall running                                                                                                                                                                                                       |
+   |                       |                                                                                                   |                                                                                                                                                                                                                                   |
+   |                       |                                                                                                   | -  OFFLINE: offline                                                                                                                                                                                                               |
+   +-----------------------+---------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | summary_status        | String                                                                                            | Synchronization status.                                                                                                                                                                                                           |
    |                       |                                                                                                   |                                                                                                                                                                                                                                   |
    |                       |                                                                                                   | Options:                                                                                                                                                                                                                          |
@@ -434,6 +456,10 @@ Response Parameters
    |                       |                                                                                                   | -  OFFLINE: offline                                                                                                                                                                                                               |
    +-----------------------+---------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | quality_id            | String                                                                                            | Quality ID, which is a string                                                                                                                                                                                                     |
+   +-----------------------+---------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | quality_id_extend     | String                                                                                            | Quality ID, which is an extended field                                                                                                                                                                                            |
+   +-----------------------+---------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | dlf_task_id           | String                                                                                            | Data development job ID                                                                                                                                                                                                           |
    +-----------------------+---------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | alias                 | String                                                                                            | Alias                                                                                                                                                                                                                             |
    +-----------------------+---------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -1928,7 +1954,7 @@ This operation succeeds, and the returned data is a FactLogicTableVO array and t
            "description" : "N/A",
            "dw_name" : null,
            "owner" : "aaa",
-           "create_by" : "test_uesr",
+           "create_by" : "test_user",
            "queue_name" : "default",
            "dw_id" : "8259af52bd294f98920ebce75a426391",
            "db_name" : "bi",
@@ -1973,7 +1999,7 @@ This operation succeeds, and the returned data is a FactLogicTableVO array and t
              "l2" : null,
              "l3" : null,
              "approval_time" : "2024-03-05T15:35:41+08:00",
-             "approver" : "test_uesr",
+             "approver" : "test_user",
              "email" : null,
              "msg" : "Fast Approval OK.",
              "directory_path" : null
@@ -2035,8 +2061,8 @@ This operation succeeds, and the returned data is a FactLogicTableVO array and t
                "description" : "Promise me, don't say it to anyone.",
                "biz_id" : "1214584210866798593",
                "biz_type" : "FACT_LOGIC_TABLE",
-               "create_by" : "test_uesr",
-               "update_by" : "test_uesr",
+               "create_by" : "test_user",
+               "update_by" : "test_user",
                "create_time" : "2024-03-05T15:35:41+08:00",
                "update_time" : "2024-03-05T15:35:41+08:00"
              } ],
@@ -2082,8 +2108,8 @@ This operation succeeds, and the returned data is a FactLogicTableVO array and t
                "description" : "Promise me, don't say it to anyone.",
                "biz_id" : "1214584210866798594",
                "biz_type" : "FACT_LOGIC_TABLE",
-               "create_by" : "test_uesr",
-               "update_by" : "test_uesr",
+               "create_by" : "test_user",
+               "update_by" : "test_user",
                "create_time" : "2024-03-05T15:35:41+08:00",
                "update_time" : "2024-03-05T15:35:41+08:00"
              } ],
@@ -2130,8 +2156,8 @@ This operation succeeds, and the returned data is a FactLogicTableVO array and t
                "description" : "Promise me, don't say it to anyone.",
                "biz_id" : "1214584210866798592",
                "biz_type" : "FACT_LOGIC_TABLE",
-               "create_by" : "test_uesr",
-               "update_by" : "test_uesr",
+               "create_by" : "test_user",
+               "update_by" : "test_user",
                "create_time" : "2024-03-05T15:35:41+08:00",
                "update_time" : "2024-03-05T15:35:41+08:00"
              } ],
@@ -2177,8 +2203,8 @@ This operation succeeds, and the returned data is a FactLogicTableVO array and t
                "description" : "Promise me, don't say it to anyone.",
                "biz_id" : "1214584210866798593",
                "biz_type" : "FACT_LOGIC_TABLE",
-               "create_by" : "test_uesr",
-               "update_by" : "test_uesr",
+               "create_by" : "test_user",
+               "update_by" : "test_user",
                "create_time" : "2024-03-05T15:35:41+08:00",
                "update_time" : "2024-03-05T15:35:41+08:00"
              } ],
@@ -2224,8 +2250,8 @@ This operation succeeds, and the returned data is a FactLogicTableVO array and t
                "description" : "Promise me, don't say it to anyone.",
                "biz_id" : "1214584210866798594",
                "biz_type" : "FACT_LOGIC_TABLE",
-               "create_by" : "test_uesr",
-               "update_by" : "test_uesr",
+               "create_by" : "test_user",
+               "update_by" : "test_user",
                "create_time" : "2024-03-05T15:35:41+08:00",
                "update_time" : "2024-03-05T15:35:41+08:00"
              } ],

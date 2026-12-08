@@ -1,20 +1,18 @@
-:original_name: topic_300000010_1.html
+:original_name: topic_300000012_3.html
 
-.. _topic_300000010_1:
+.. _topic_300000012_3:
 
 Lineage Information
 ===================
 
--  :ref:`Querying Tables Without Lineages <showunrelatedtable>`
--  :ref:`Querying Lineages <showlineage>`
--  :ref:`Importing a Lineage <importlineage>`
--  :ref:`Creating a Lineage <createlineageinfo>`
+-  :ref:`This API is used to query an unrelated table. <showunrelatedtable>`
+-  :ref:`Lineage query <showlineage>`
+-  :ref:`Lineage import <importlineage>`
 
 .. toctree::
    :maxdepth: 1
    :hidden: 
 
-   querying_tables_without_lineages
-   querying_lineages
-   importing_a_lineage
-   creating_a_lineage
+   this_api_is_used_to_query_an_unrelated_table.
+   lineage_query
+   lineage_import

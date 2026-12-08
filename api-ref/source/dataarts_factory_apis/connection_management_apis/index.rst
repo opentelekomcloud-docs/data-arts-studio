@@ -2,8 +2,8 @@
 
 .. _dataartsstudio_02_0049:
 
-Connection Management APIs (To Be Taken Offline)
-================================================
+Connection Management APIs
+==========================
 
 -  :ref:`Creating a Connection (to Be Taken Offline) <dataartsstudio_02_0050>`
 -  :ref:`Querying a Connection List (to Be Taken Offline) <dataartsstudio_02_0051>`

@@ -51,7 +51,7 @@ Request Parameters
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter         | Mandatory       | Type                       | Description                                                                                                                                                                                       |
    +===================+=================+============================+===================================================================================================================================================================================================+
-   | name              | Yes             | String                     | Job name. The name contains a maximum of 128 characters, including only letters, numbers, hyphens (-), underscores (_), and periods (.). The job name must be unique.                             |
+   | name              | Yes             | String                     | Job name. The name contains a maximum of 128 characters, including only letters, digits, hyphens (-), underscores (_), and periods (.). The job name must be unique.                              |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | nodes             | Yes             | List<Node>                 | Node definition. For details, see :ref:`Table 4 <dataartsstudio_02_0084__en-us_topic_0181281297_table7546519115018>`.                                                                             |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -93,6 +93,8 @@ Request Parameters
    |                   |                 |                            | -  **PRODUCTION** indicates that the job can be directly executed after it is created. Note: Only the workspace administrator can create jobs in the **PRODUCTION** state.                        |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | approvers         | No              | List<JobApprover>          | Job approver. This parameter is required if the review function is enabled. For details, see :ref:`Table 32 <dataartsstudio_02_0084__table943565132314>`.                                         |
+   |                   |                 |                            |                                                                                                                                                                                                   |
+   |                   |                 |                            | For details about how to enable and disable the review function, see "Review Center" in *User Guide* in *DataArts Studio Usage Guide*.                                                            |
    +-------------------+-----------------+----------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_02_0084__en-us_topic_0181281297_table7546519115018:
@@ -102,7 +104,7 @@ Request Parameters
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter        | Mandatory       | Type                    | Description                                                                                                                                                                                                                                                             |
    +==================+=================+=========================+=========================================================================================================================================================================================================================================================================+
-   | name             | Yes             | String                  | Node name. The name contains a maximum of 128 characters, including only letters, numbers, hyphens (-), underscores (_), and periods (.). Names of the nodes in a job must be unique.                                                                                   |
+   | name             | Yes             | String                  | Node name. The name contains a maximum of 128 characters, including only letters, digits, hyphens (-), underscores (_), and periods (.). Names of the nodes in a job must be unique.                                                                                    |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | type             | Yes             | String                  | Node type. The options are as follows:                                                                                                                                                                                                                                  |
    |                  |                 |                         |                                                                                                                                                                                                                                                                         |
@@ -120,10 +122,13 @@ Request Parameters
    |                  |                 |                         | -  **MapReduce**: runs MapReduce jobs of MRS.                                                                                                                                                                                                                           |
    |                  |                 |                         | -  **MRSFlinkJob**: runs FlinkJob jobs of MRS.                                                                                                                                                                                                                          |
    |                  |                 |                         | -  **MRS HetuEngine**: runs HetuEngine jobs of MRS.                                                                                                                                                                                                                     |
+   |                  |                 |                         | -  **MRSSparkPython**: runs Spark Python jobs of MRS.                                                                                                                                                                                                                   |
    |                  |                 |                         | -  **DLI Spark**: runs Spark jobs of DLF.                                                                                                                                                                                                                               |
    |                  |                 |                         | -  **RDSSQL**: transfers SQL statements to RDS for execution.                                                                                                                                                                                                           |
    |                  |                 |                         | -  **ModelArts Train**: executes workflow jobs of ModelArts.                                                                                                                                                                                                            |
    |                  |                 |                         | -  **Dummy**: job with no node                                                                                                                                                                                                                                          |
+   |                  |                 |                         | -  **DataMigration**: creates an offline migration job.                                                                                                                                                                                                                 |
+   |                  |                 |                         | -  **OneclickCDC**: creates a real-time migration job.                                                                                                                                                                                                                  |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | location         | Yes             | Location data structure | Location of a node on the job canvas. For details, see :ref:`Table 7 <dataartsstudio_02_0084__en-us_topic_0181281297_table73508564230>`.                                                                                                                                |
    +------------------+-----------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -215,21 +220,21 @@ Request Parameters
 
 .. table:: **Table 6** Param data structure description
 
-   +-----------------+-----------------+-----------------+---------------------------------------------------------------------------------------------------------------------------------------+
-   | Parameter       | Mandatory       | Type            | Description                                                                                                                           |
-   +=================+=================+=================+=======================================================================================================================================+
-   | name            | Yes             | String          | Name of a parameter. The name contains a maximum of 64 characters, including only letters, numbers, hyphens (-), and underscores (_). |
-   +-----------------+-----------------+-----------------+---------------------------------------------------------------------------------------------------------------------------------------+
-   | value           | Yes             | String          | Value of the parameter. It cannot exceed 1,024 characters.                                                                            |
-   +-----------------+-----------------+-----------------+---------------------------------------------------------------------------------------------------------------------------------------+
-   | type            | No              | String          | Parameter type                                                                                                                        |
-   |                 |                 |                 |                                                                                                                                       |
-   |                 |                 |                 | -  variable                                                                                                                           |
-   |                 |                 |                 |                                                                                                                                       |
-   |                 |                 |                 | -  constants                                                                                                                          |
-   |                 |                 |                 |                                                                                                                                       |
-   |                 |                 |                 |    Default value: **variable**                                                                                                        |
-   +-----------------+-----------------+-----------------+---------------------------------------------------------------------------------------------------------------------------------------+
+   +-----------------+-----------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------+
+   | Parameter       | Mandatory       | Type            | Description                                                                                                                          |
+   +=================+=================+=================+======================================================================================================================================+
+   | name            | Yes             | String          | Name of a parameter. The name contains a maximum of 64 characters, including only letters, digits, hyphens (-), and underscores (_). |
+   +-----------------+-----------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------+
+   | value           | Yes             | String          | Value of the parameter. It cannot exceed 1,024 characters.                                                                           |
+   +-----------------+-----------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------+
+   | type            | No              | String          | Parameter type                                                                                                                       |
+   |                 |                 |                 |                                                                                                                                      |
+   |                 |                 |                 | -  variable                                                                                                                          |
+   |                 |                 |                 |                                                                                                                                      |
+   |                 |                 |                 | -  constants                                                                                                                         |
+   |                 |                 |                 |                                                                                                                                      |
+   |                 |                 |                 |    Default value: **variable**                                                                                                       |
+   +-----------------+-----------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_02_0084__en-us_topic_0181281297_table73508564230:
 
@@ -268,7 +273,9 @@ Request Parameters
    +--------------------+-----------------+---------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | expression         | Yes             | String                    | Cron expression in the format of <second><minute><hour><day><month><week>. For details about the value input in each field, see :ref:`Table 12 <dataartsstudio_02_0084__en-us_topic_0181281297_table025633544816>`.                                                                                                       |
    +--------------------+-----------------+---------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | expressionTimeZone | No              | String                    | Time zone corresponding to the Cron expression, for example, GMT+8.                                                                                                                                                                                                                                                       |
+   | expressionTimeZone | No              | String                    | Time zone corresponding to the Cron expression, for example, GMT+8. In the scheduling system, the expression time zone is converted to the server's system time zone. Conversion offset = Configured expression time zone (hour) - System time zone (hour)                                                                |
+   |                    |                 |                           |                                                                                                                                                                                                                                                                                                                           |
+   |                    |                 |                           | For example, if **expressionTimeZone** is GMT+2 and the server system time zone is GMT+8, the offset is -6. In terms of **expression = 0 0 8 \* \* ?**, the task will be actually executed at 02:00 based on the server's system time.                                                                                    |
    |                    |                 |                           |                                                                                                                                                                                                                                                                                                                           |
    |                    |                 |                           | Default value: time zone where DataArts Studio is located                                                                                                                                                                                                                                                                 |
    +--------------------+-----------------+---------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -300,7 +307,9 @@ Request Parameters
    +--------------------+-----------------+---------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | expression         | Yes             | String                    | Cron expression in the format of <second><minute><hour><day><month><week>. For details about the value input in each field, see :ref:`Table 12 <dataartsstudio_02_0084__en-us_topic_0181281297_table025633544816>`.                                                                                                       |
    +--------------------+-----------------+---------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | expressionTimeZone | No              | String                    | Time zone corresponding to the Cron expression, for example, GMT+8.                                                                                                                                                                                                                                                       |
+   | expressionTimeZone | No              | String                    | Time zone corresponding to the Cron expression, for example, GMT+8. In the scheduling system, the expression time zone is converted to the server's system time zone. Conversion offset = Configured expression time zone (hour) - System time zone (hour)                                                                |
+   |                    |                 |                           |                                                                                                                                                                                                                                                                                                                           |
+   |                    |                 |                           | For example, if **expressionTimeZone** is GMT+2 and the server system time zone is GMT+8, the offset is -6. In terms of **expression = 0 0 8 \* \* ?**, the task will be actually executed at 02:00 based on the server's system time.                                                                                    |
    |                    |                 |                           |                                                                                                                                                                                                                                                                                                                           |
    |                    |                 |                           | Default value: time zone where DataArts Studio is located                                                                                                                                                                                                                                                                 |
    +--------------------+-----------------+---------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -434,11 +443,11 @@ Request Parameters
    +=================+=================+=================+===============================================================================================================================================+
    | scriptName      | Yes             | String          | Script name.                                                                                                                                  |
    +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
-   | database        | No              | String          | Database name.                                                                                                                                |
+   | database        | No              | String          | Database name. (This parameter is mandatory for non-MRS API connections.)                                                                     |
    |                 |                 |                 |                                                                                                                                               |
    |                 |                 |                 | Database in the MRS Spark SQL. The default value is **default**.                                                                              |
    +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
-   | connectionName  | No              | String          | Name of a connection                                                                                                                          |
+   | connectionName  | Yes             | String          | Name of a connection                                                                                                                          |
    +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
    | scriptArgs      | No              | String          | Script parameter in format of key and value. Multiple parameters are separated by newlines (\\n), for example, **key1=value1\\nkey2=value2**. |
    +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
@@ -465,19 +474,21 @@ Request Parameters
 
 .. table:: **Table 18** Parameters of the DLI SQL node
 
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
-   | Parameter       | Mandatory       | Type            | Description                                                                                                                                   |
-   +=================+=================+=================+===============================================================================================================================================+
-   | scriptName      | Yes             | String          | Script name.                                                                                                                                  |
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
-   | database        | No              | String          | Database name.                                                                                                                                |
-   |                 |                 |                 |                                                                                                                                               |
-   |                 |                 |                 | Database in DLI.                                                                                                                              |
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
-   | connectionName  | No              | String          | Name of a connection                                                                                                                          |
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
-   | scriptArgs      | No              | String          | Script parameter in format of key and value. Multiple parameters are separated by newlines (\\n), for example, **key1=value1\\nkey2=value2**. |
-   +-----------------+-----------------+-----------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | Parameter       | Mandatory       | Type            | Description                                                                                                                                                                        |
+   +=================+=================+=================+====================================================================================================================================================================================+
+   | scriptName      | Yes             | String          | Script name.                                                                                                                                                                       |
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | database        | No              | String          | Database name.                                                                                                                                                                     |
+   |                 |                 |                 |                                                                                                                                                                                    |
+   |                 |                 |                 | Database in DLI.                                                                                                                                                                   |
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | connectionName  | No              | String          | Name of a connection                                                                                                                                                               |
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | scriptArgs      | No              | String          | Script parameter in format of key and value. Multiple parameters are separated by newlines (\\n), for example, **key1=value1\\nkey2=value2**.                                      |
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | queueName       | Yes             | String          | Queue name. The value can contain 1 to 128 characters, including only letters, digits, and underscores (_). It cannot start with an underscore (_) and cannot contain only digits. |
+   +-----------------+-----------------+-----------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 .. _dataartsstudio_02_0084__en-us_topic_0181281297_table16564191412525:
 
@@ -705,7 +716,7 @@ Request Parameters
    |                 |                 |                 |                                                                                              |
    |                 |                 |                 | You can obtain the job name from the job management list.                                    |
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------+
-   | resourceType    | No              | String          | Type of the running resource of the DLI job . This parameter is optional.                    |
+   | resourceType    | No              | String          | Type of the running resource of the DLI job. This parameter is optional.                     |
    |                 |                 |                 |                                                                                              |
    |                 |                 |                 | 1. OBS path: OBS                                                                             |
    |                 |                 |                 |                                                                                              |
@@ -766,7 +777,7 @@ Request Parameters
    |                     |                 |                 |                                                                                                             |
    |                     |                 |                 | The job name is user-defined.                                                                               |
    +---------------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
-   | flinkJobType        | Yes             | String          | Flink job type, which can be **FLink SQL** or **Flink JAR**                                                 |
+   | flinkJobType        | Yes             | String          | Flink job type, which can be **Flink SQL** or **Flink JAR**                                                 |
    +---------------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
    | flinkJobProcessType | Yes             | String          | Flink job processing mode, which can be batch or stream                                                     |
    +---------------------+-----------------+-----------------+-------------------------------------------------------------------------------------------------------------+
@@ -921,6 +932,117 @@ Create a job named **myJob** whose type is **BATCH**, scheduling configuration i
        }
    }
 
+Create a Spark single-task job named **myJob** whose type is **BATCH**, scheduling configuration is **CRON**, path in the directory tree is **/myDir**, and OBS path for storing job run logs is **obs://dlf-test-log**.
+
+.. code-block:: text
+
+   POST /v1/b384b9e9ab9b4ee8994c8633aabc9505/jobs
+
+   {
+       "basicConfig":{
+           "agency":"bigdata_agency",
+           "customFields":{},
+           "instanceTimeout":0,
+           "isIgnoreWaiting":1,
+           "owner":"ei_dlf_l00341563",
+           "tags":[],
+           "priority":0
+       },
+       "cleanOverdueDays":60,
+       "createTime":1749201826000,
+       "directory":"/myDir",
+       "emptyRunningJob":"0",
+       "lastUpdateUser":"ei_dlf_l00341563",
+       "location":{
+           "x":"0",
+           "y":"0"
+       },
+       "maskedParams":[],
+       "name":"myJob",
+       "nodes":[
+           {
+               "execTimeOutRetry":"false",
+               "failPolicy":"FAIL",
+               "location":{
+                   "x":"1.0",
+                   "y":"1.0"
+               },
+               "maxExecutionTime":360,
+               "name":"myJob",
+               "pollingInterval":20,
+               "preNodeName":[],
+               "properties":[
+                   {
+                       "name":"connectionName",
+                       "value":"spark_sql2",
+                       "value_is_sensitive":false
+                   },
+                   {
+                       "name":"connectionId",
+                       "value":"ff8080819648067401964c5c5f4f0008",
+                       "value_is_sensitive":false
+                   },
+                   {
+                       "name":"statementOrScript",
+                       "value":"STATEMENT",
+                       "value_is_sensitive":false
+                   },
+                   {
+                       "name":"mrsJobName",
+                       "value":"myJob",
+                       "value_is_sensitive":false
+                   },
+                   {
+                       "name":"sql",
+                       "value":"select 1;",
+                       "value_is_sensitive":false
+                   },
+                   {
+                       "name":"database",
+                       "value":"default",
+                       "value_is_sensitive":false
+                   }
+               ],
+               "resources":[],
+               "retryInterval":120,
+               "retryTimes":0,
+               "type":"SparkSQL"
+           }
+       ],
+       "processType":"BATCH",
+       "resources":[],
+       "runAtOnceAfterIncubate":"0",
+       "schedule":{
+           "cron":{
+               "calendarScheduling":"false",
+               "concurrent":1,
+               "dependJobs":{
+                   "dependFailPolicy":"FAIL",
+                   "dependPeriod":"SAME_PERIOD",
+                   "jobs":[],
+                   "sameWorkSpaceJobs":[]
+               },
+               "dependPrePeriod":true,
+               "expression":"0 0 0 * * ?",
+               "expressionTimeZone":"Asia/Shanghai",
+               "intervalType":"days",
+               "isSkipSelfDepJob":"false",
+               "monitorObsPath":false,
+               "scanDuration":0,
+               "scanInterval":0,
+               "startTime":"2025-06-06T00:00:00+08"
+           },
+           "requireManualConfirmBeforeExecute":false,
+           "scheduleOffset":1,
+           "type":"CRON"
+       },
+       "singleNodeJobFlag":true,
+       "singleNodeJobType":"com.cloud.datacraft.activity.ExecuteSparkSQL",
+       "taskWorkGroupId":"",
+       "useCdmCache":false,
+       "version":"1"
+   }
+
 Create a job when the review function is enabled.
 
 .. code-block:: text
@@ -1000,6 +1122,6 @@ Example Response
    .. code-block::
 
       {
-          "error_code":"DLF.0102",
+          "error_code":"DLF.30102",
           "error_msg":"The job name already exists."
       }

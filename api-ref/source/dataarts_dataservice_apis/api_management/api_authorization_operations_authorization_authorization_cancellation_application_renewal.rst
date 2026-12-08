@@ -94,6 +94,10 @@ Request Parameters
 Response Parameters
 -------------------
 
+**Status code: 204**
+
+The API operation is successful.
+
 **Status code: 400**
 
 .. table:: **Table 4** Response body parameters

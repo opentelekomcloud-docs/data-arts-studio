@@ -189,14 +189,14 @@ Successfully queried.
        "mem" : 16
      },
      "gateway_version" : "3.0.5",
-     "availability_zone" : "xx-xxxxx-x",
+     "availability_zone" : "xxxxxx",
      "availability_zone_name" : "AZ3",
      "vpc_id" : "791a1ee9-aacf-477a-b00e-dfb18aa364eb",
      "subnet_id" : "43de865d-e4ce-48c3-8c92-f4972026f4c4",
      "security_group_id" : "e7527b7f-03d2-49b8-9e78-f4fc3886e792",
      "nodes" : [ {
        "id" : "49fdf486-af68-4967-8d96-2aca93dc2dbb",
-       "name" : "dlm_20240205_dlm-instance-1-1",
+       "name" : "dlm_HCS_20240205-dayu_dlm-instance-1-1",
        "private_ip" : "192.168.0.130",
        "status" : "RUNNING",
        "create_user" : "user",
@@ -204,7 +204,7 @@ Successfully queried.
        "gateway_version" : "3.0.5"
      } ],
      "id" : "c830776ec23fdffe237a44845f871180",
-     "name" : "dlm_20240205",
+     "name" : "dlm_HCS_20240205",
      "description" : "",
      "external_address" : "100.85.122.140",
      "intranet_address" : "192.168.0.157",

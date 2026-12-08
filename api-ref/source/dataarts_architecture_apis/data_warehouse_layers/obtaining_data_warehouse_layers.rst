@@ -28,20 +28,10 @@ GET /v1/{project_id}/design/data-layers
    | project_id | Yes       | String | Project ID. For details about how to obtain the project ID, see :ref:`Project ID and Account ID <projectid_accountid>`. |
    +------------+-----------+--------+-------------------------------------------------------------------------------------------------------------------------+
 
-.. table:: **Table 2** Query Parameters
-
-   +-----------+-----------+---------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | Parameter | Mandatory | Type    | Description                                                                                                                                                                                                                         |
-   +===========+===========+=========+=====================================================================================================================================================================================================================================+
-   | limit     | No        | Integer | Number of records to be queried on each page, that is, Y records to be queried. The default value is 50, and the value range is [1,100].                                                                                            |
-   +-----------+-----------+---------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | offset    | No        | Integer | Start coordinate of the query, that is, the number of skipped data records. The value can only be 0 or an integer multiple of limit. If the value does not meet the requirement, the value is rounded down. The default value is 0. |
-   +-----------+-----------+---------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-
 Request Parameters
 ------------------
 
-.. table:: **Table 3** Request header parameters
+.. table:: **Table 2** Request header parameters
 
    +-----------------+-----------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                                                                                                                        |
@@ -66,7 +56,7 @@ Response Parameters
 
 **Status code: 200**
 
-.. table:: **Table 4** Response body parameters
+.. table:: **Table 3** Response body parameters
 
    +-----------+----------------------------------------------------------+--------------------------+
    | Parameter | Type                                                     | Description              |
@@ -76,7 +66,7 @@ Response Parameters
 
 .. _listdesigndatalayers__response_data:
 
-.. table:: **Table 5** data
+.. table:: **Table 4** data
 
    +-----------+----------------------------------------------------------------------------------+--------------------------------+
    | Parameter | Type                                                                             | Description                    |
@@ -86,7 +76,7 @@ Response Parameters
 
 .. _listdesigndatalayers__response_datalayervo:
 
-.. table:: **Table 6** DataLayerVO
+.. table:: **Table 5** DataLayerVO
 
    +-------------------------------+------------------+-------------------------------------------------------------------------------------------------------------+
    | Parameter                     | Type             | Description                                                                                                 |
@@ -108,7 +98,7 @@ Response Parameters
 
 **Status code: 400**
 
-.. table:: **Table 7** Response body parameters
+.. table:: **Table 6** Response body parameters
 
    +------------+--------+--------------------------------------------------------------------------------------+
    | Parameter  | Type   | Description                                                                          |
@@ -122,7 +112,7 @@ Response Parameters
 
 **Status code: 401**
 
-.. table:: **Table 8** Response body parameters
+.. table:: **Table 7** Response body parameters
 
    +------------+--------+--------------------------------------------------------------------------------------+
    | Parameter  | Type   | Description                                                                          |
@@ -136,7 +126,7 @@ Response Parameters
 
 **Status code: 403**
 
-.. table:: **Table 9** Response body parameters
+.. table:: **Table 8** Response body parameters
 
    +------------+--------+--------------------------------------------------------------------------------------+
    | Parameter  | Type   | Description                                                                          |
@@ -150,7 +140,7 @@ Response Parameters
 
 **Status code: 404**
 
-.. table:: **Table 10** Response body parameters
+.. table:: **Table 9** Response body parameters
 
    +------------+--------+--------------------------------------------------------------------------------------+
    | Parameter  | Type   | Description                                                                          |

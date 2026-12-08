@@ -125,7 +125,7 @@ OK
 
    {
      "create_time" : 1698202688247,
-     "create_user" : "username1",
+     "create_user" : "ei_dayu_test_01",
      "datasource_type" : null,
      "description" : "test permission set",
      "domain_id" : "0833a5736980d53b0f22c0102ffcbfc0",
@@ -144,7 +144,7 @@ OK
      "sync_time" : null,
      "type" : "COMMON",
      "update_time" : 1698202688247,
-     "update_user" : "username1"
+     "update_user" : "ei_dayu_test_01"
    }
 
 Status Codes

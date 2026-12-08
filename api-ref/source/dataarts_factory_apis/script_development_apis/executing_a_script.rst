@@ -113,4 +113,4 @@ Status Codes
 
 See :ref:`Status Codes <dataartsstudio_02_0310>`.
 
-.. |image1| image:: /_static/images/en-us_image_0000002269146157.png
+.. |image1| image:: /_static/images/en-us_image_0000002586553585.png

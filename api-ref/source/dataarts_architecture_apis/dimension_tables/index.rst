@@ -1,6 +1,6 @@
-:original_name: topic_300000015_0.html
+:original_name: topic_300000015.html
 
-.. _topic_300000015_0:
+.. _topic_300000015:
 
 Dimension Tables
 ================

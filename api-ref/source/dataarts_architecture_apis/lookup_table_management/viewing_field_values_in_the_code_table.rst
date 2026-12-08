@@ -161,7 +161,7 @@ This operation succeeds, and the returned data is a CodeTableFieldInfoVO array a
          "directory_path" : "test_czh_dir",
          "description" : "",
          "from_public" : false,
-         "create_by" : "test_uesr",
+         "create_by" : "test_user",
          "status" : "DRAFT",
          "create_time" : "2024-04-17T17:15:23+08:00",
          "update_time" : "2024-04-17T17:25:34+08:00",

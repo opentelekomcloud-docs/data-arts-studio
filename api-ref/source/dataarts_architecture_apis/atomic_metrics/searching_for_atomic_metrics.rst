@@ -631,7 +631,7 @@ This operation succeeds, and the returned data is an AtomicIndexVO array and the
            "name_en" : "test_atomic",
            "name_ch" : "test_atomic",
            "description" : "",
-           "create_by" : "test_uesr",
+           "create_by" : "test_user",
            "cal_exp" : "avg(${1184822297161261056}) ",
            "cal_fn_ids" : null,
            "l1_id" : "1080855591154495488",
@@ -668,7 +668,7 @@ This operation succeeds, and the returned data is an AtomicIndexVO array and the
              "l2" : null,
              "l3" : null,
              "approval_time" : "2024-01-10T15:29:31+08:00",
-             "approver" : "test_uesr",
+             "approver" : "test_user",
              "email" : null,
              "msg" : "Fast Approval OK. (Associated Publish By test_atomic, Automatic Approval.)",
              "directory_path" : null

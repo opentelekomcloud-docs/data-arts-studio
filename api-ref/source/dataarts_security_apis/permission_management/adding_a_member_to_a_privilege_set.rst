@@ -139,7 +139,7 @@ OK
      "cluster_name" : null,
      "cluster_type" : null,
      "create_time" : 1698204793000,
-     "create_user" : "username1",
+     "create_user" : "ei_dayu_test_01",
      "deadline" : null,
      "id" : "d9ff4b06db43e3d4f81de1e60077a480",
      "instance_id" : "dd97167b873d4a79b2aad54d4370a3bc",

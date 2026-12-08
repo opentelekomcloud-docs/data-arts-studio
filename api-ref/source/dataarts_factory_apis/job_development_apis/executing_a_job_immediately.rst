@@ -50,11 +50,13 @@ Request Parameters
 
 .. table:: **Table 3** Parameter
 
-   +-----------+-----------+----------------+--------------------------------------------+
-   | Parameter | Mandatory | Type           | Description                                |
-   +===========+===========+================+============================================+
-   | jobParams | No        | List<JobParam> | Parameters for executing a job immediately |
-   +-----------+-----------+----------------+--------------------------------------------+
+   +------------------+-----------+----------------+-------------------------------------------------------------------------------------------------------------------------------------+
+   | Parameter        | Mandatory | Type           | Description                                                                                                                         |
+   +==================+===========+================+=====================================================================================================================================+
+   | jobParams        | No        | List<JobParam> | Parameters for executing a job immediately                                                                                          |
+   +------------------+-----------+----------------+-------------------------------------------------------------------------------------------------------------------------------------+
+   | useExecutionUser | No        | String         | Whether to use the execution account. The value can be **true** or **false**. If this parameter is not set, **false** will be used. |
+   +------------------+-----------+----------------+-------------------------------------------------------------------------------------------------------------------------------------+
 
 .. table:: **Table 4** JobParam data structure description
 
@@ -85,20 +87,20 @@ Response Parameters
 Example Request
 ---------------
 
-Execute the **myJob** job once. The job contains parameter **aaa** with value **111** and parameter **bbb** with value **222**.
+Execute the **myJob** job once. The value of parameter **aaa** is **111**, and the value of parameter **bbb** is **222**.
 
 .. code-block:: text
 
-   POST /v1/b384b9e9ab9b4ee8994c8633aabc9505/jobs/myJob/run-immediate
+   POST /v1/b384b9e9ab9b4ee8994c8633aabc9505/jobs/myJob/run-immediate?job_path=/layer1/layer2
    {
-       "jobParams":[
+       "jobParams": [
            {
-               "name":"aaa",
-               "value":"111"
+               "name": "aaa",
+               "value": "111"
            },
            {
-               "name":"bbb",
-               "value":"222"
+               "name": "bbb",
+               "value": "222"
            }
        ]
    }
@@ -121,6 +123,6 @@ Example Response
    .. code-block::
 
       {
-          "error_code":"DLF.0100",
+          "error_code":"DLF.30100",
           "error_msg":"The job does not exists."
       }

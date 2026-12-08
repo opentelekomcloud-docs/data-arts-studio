@@ -139,7 +139,7 @@ Example Response
    .. code-block::
 
       {
-          "error_code":"DLF.0815",
+          "error_code":"DLF.20815",
           "error_msg":"Fail to read OBS file."
       }
 

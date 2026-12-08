@@ -8,7 +8,7 @@ Moving a Catalog to Another Catalog
 Function
 --------
 
-Move the current directory to a new directory.
+This API is used to move a catalog to another catalog.
 
 When the catalog is moved, all its sub-catalogs are also moved.
 
@@ -59,6 +59,10 @@ Request Parameters
 
 Response Parameters
 -------------------
+
+**Status code: 204**
+
+Success
 
 **Status code: 400**
 
