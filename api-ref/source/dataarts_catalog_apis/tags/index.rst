@@ -1,6 +1,6 @@
-:original_name: topic_300000009_1.html
+:original_name: topic_300000009.html
 
-.. _topic_300000009_1:
+.. _topic_300000009:
 
 Tags
 ====

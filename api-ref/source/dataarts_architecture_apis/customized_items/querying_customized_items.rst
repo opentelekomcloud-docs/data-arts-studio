@@ -223,8 +223,8 @@ This API is used to query customized items. The returned result is the Customize
            "type" : "TABLE",
            "ordinal" : 0,
            "description" : "",
-           "create_by" : "test_uesr",
-           "update_by" : "test_uesr",
+           "create_by" : "test_user",
+           "update_by" : "test_user",
            "create_time" : "2024-02-19T14:05:44+08:00",
            "update_time" : "2024-03-14T15:23:50+08:00"
          }, {
@@ -236,8 +236,8 @@ This API is used to query customized items. The returned result is the Customize
            "type" : "TABLE",
            "ordinal" : 1,
            "description" : "",
-           "create_by" : "test_uesr",
-           "update_by" : "test_uesr",
+           "create_by" : "test_user",
+           "update_by" : "test_user",
            "create_time" : "2024-02-19T14:05:44+08:00",
            "update_time" : "2024-03-14T15:23:50+08:00"
          } ]

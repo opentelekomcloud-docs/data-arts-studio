@@ -14,7 +14,7 @@ Publish the API Only published APIs can be called. You can choose to publish an 
 
 -  Exclusive: You can choose to send APIs to API Gateway Exclusive, ROMA-APIC, or not to publish the gateway as required.
 
-   If the initiator of the release request is not the reviewer, the API reviewer needs to review the application.
+If the initiator of the release request is not the reviewer, the API reviewer needs to review the application.
 
 Calling Method
 --------------
@@ -79,6 +79,10 @@ Request Parameters
 
 Response Parameters
 -------------------
+
+**Status code: 204**
+
+The API operation is successful.
 
 **Status code: 400**
 

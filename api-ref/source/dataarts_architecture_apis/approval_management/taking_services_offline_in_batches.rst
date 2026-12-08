@@ -332,7 +332,7 @@ Bring physical tables offline in batches based on parameters such as physical ta
        "biz_type" : "TABLE_MODEL"
      } ],
      "approver_user_id" : "0833a573fe80d5401f6dc010a775569a",
-     "approver_user_name" : "test_uesr",
+     "approver_user_name" : "test_user",
      "email" : null,
      "fast_approval" : true
    }
@@ -357,7 +357,7 @@ This operation succeeds, and the returned data is the BatchOperationVO object. T
          "operation_status" : "SUCCESS",
          "operation_type" : "OFFLINE",
          "biz_info" : null,
-         "create_by" : "test_uesr",
+         "create_by" : "test_user",
          "remark" : null,
          "total" : 2,
          "success" : 2,
@@ -373,7 +373,7 @@ This operation succeeds, and the returned data is the BatchOperationVO object. T
            "operation_status" : "SUCCESS",
            "operation_type" : "OFFLINE",
            "biz_info" : "{}",
-           "create_by" : "test_uesr",
+           "create_by" : "test_user",
            "remark" : "PASSED",
            "total" : 0,
            "success" : 0,
@@ -390,7 +390,7 @@ This operation succeeds, and the returned data is the BatchOperationVO object. T
            "operation_status" : "SUCCESS",
            "operation_type" : "OFFLINE",
            "biz_info" : "{}",
-           "create_by" : "test_uesr",
+           "create_by" : "test_user",
            "remark" : "PASSED",
            "total" : 0,
            "success" : 0,

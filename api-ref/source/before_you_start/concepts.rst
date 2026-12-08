@@ -20,7 +20,7 @@ Concepts
    A project corresponds to a region. Projects group and isolate resources (including compute, storage, and network resources) across physical regions. Users can be granted permissions in a default project to access all resources in the region associated with the project. If you want more refined access control, create subprojects under a project and create resources in the subprojects. Then, grant users the permissions to access only specific resources in the subprojects.
 
 
-   .. figure:: /_static/images/en-us_image_0000002234266862.png
+   .. figure:: /_static/images/en-us_image_0000002555714126.png
       :alt: **Figure 1** Project isolating model
 
       **Figure 1** Project isolating model

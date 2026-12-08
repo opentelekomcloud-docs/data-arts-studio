@@ -2,13 +2,13 @@
 
 .. _ShowTaskList:
 
-Querying the Collection Task List
-=================================
+Querying the Metadata Collection Task List
+==========================================
 
 Function
 --------
 
-This API is used to query collection tasks.
+This API is used to query metadata collection tasks.
 
 Calling Method
 --------------

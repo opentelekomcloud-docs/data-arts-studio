@@ -279,14 +279,18 @@ Success
    {
      "total" : 1,
      "records" : [ {
-       "id" : "fd0beac79418d65e3b3ed24a6e53b24b",
-       "name" : "testApi",
-       "create_time" : 1579162215000,
-       "status" : "API_STATUS_CREATED",
-       "manager" : "admin",
-       "type" : "API_SPECIFIC_TYPE_REGISTER",
-       "debug_status" : "API_DEBUG_WAITING",
-       "description" : "api description"
+       "id" : "27f451f07a2de703e79298e1d5d6ffbe",
+       "name" : "test",
+       "create_time" : 1742956118000,
+       "create_user" : "test_name",
+       "manager" : "test_name",
+       "type" : "API_SPECIFIC_TYPE_CONFIGURATION",
+       "description" : "",
+       "group_id" : null,
+       "status" : "API_STATUS_PUBLISHED",
+       "debug_status" : null,
+       "publish_messages" : null,
+       "authorization_status" : "NO_AUTHORIZATION_REQUIRED"
      } ]
    }
 

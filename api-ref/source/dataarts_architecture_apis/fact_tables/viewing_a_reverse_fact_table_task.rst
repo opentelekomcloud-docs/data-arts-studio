@@ -181,7 +181,7 @@ Success
          "operation_status" : "RUNNING",
          "operation_type" : "FACT_LOGIC_TABLE_REVERSE_DB",
          "biz_info" : null,
-         "create_by" : "test_uesr",
+         "create_by" : "test_user",
          "remark" : null,
          "total" : 0,
          "success" : 0,

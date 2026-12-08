@@ -12,6 +12,8 @@ Lookup Table Management
 -  :ref:`Viewing Lookup Table Details <showcodetablebyid>`
 -  :ref:`Viewing Field Values in the Code Table <searchcodetablevalues>`
 -  :ref:`Edit Code Table Field Value <updatecodetablevalues>`
+-  :ref:`Querying the Lookup Table Reversing Result <checkdesigncodetablestatus>`
+-  :ref:`Reversing a Lookup Table <executereversedesigncodetable>`
 
 .. toctree::
    :maxdepth: 1
@@ -24,3 +26,5 @@ Lookup Table Management
    viewing_lookup_table_details
    viewing_field_values_in_the_code_table
    edit_code_table_field_value
+   querying_the_lookup_table_reversing_result
+   reversing_a_lookup_table

@@ -556,7 +556,7 @@ This operation is successful. The returned data is a PublishVersionVO array and 
            "summary_status" : "SUMMARY_SUCCESS",
            "is_current_version" : true,
            "create_time" : "2024-01-15T20:27:37+08:00",
-           "create_by" : "test_uesr"
+           "create_by" : "test_user"
          } ]
        }
      }

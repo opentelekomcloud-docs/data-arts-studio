@@ -2,8 +2,8 @@
 
 .. _dataartsstudio_02_0313:
 
-DataArts Factory Error Codes
-============================
+Error Codes of DataArts Factory APIs
+====================================
 
 The error response is in the following format:
 

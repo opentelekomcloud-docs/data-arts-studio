@@ -1,6 +1,6 @@
-:original_name: topic_300000016_0.html
+:original_name: topic_300000016.html
 
-.. _topic_300000016_0:
+.. _topic_300000016:
 
 Fact Tables
 ===========

@@ -235,8 +235,8 @@ Modify the data standard template in the current workspace.
      "displayed_name_en" : null,
      "create_time" : "2024-04-26T15:56:06.08+08:00",
      "update_time" : "2024-04-26T15:56:06.08+08:00",
-     "create_by" : "test_uesr",
-     "update_by" : "test_uesr"
+     "create_by" : "test_user",
+     "update_by" : "test_user"
    }
 
 Example Responses
@@ -264,7 +264,7 @@ Success
          "displayed_name_en" : null,
          "create_time" : "2024-04-26T07:56:06.08Z",
          "update_time" : "2024-04-26T07:56:06.08Z",
-         "create_by" : "test_uesr",
+         "create_by" : "test_user",
          "update_by" : "0833a573fe80d5401f6dc010a775569a"
        }
      }

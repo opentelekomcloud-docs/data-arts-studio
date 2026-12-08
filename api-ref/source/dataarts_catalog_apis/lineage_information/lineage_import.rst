@@ -2,8 +2,8 @@
 
 .. _ImportLineage:
 
-Importing a Lineage
-===================
+Lineage import
+==============
 
 Function
 --------
@@ -187,12 +187,12 @@ Example Requests
      "input_tables" : [ {
        "database" : "wk",
        "schema" : null,
-       "table" : "wk_test1"
+       "table" : "wk_shuju1"
      } ],
      "output_tables" : [ {
        "database" : "wk",
        "schema" : null,
-       "table" : "wk_test2"
+       "table" : "wk_shuju2"
      } ],
      "source_connection_id" : "aa0e89b9c7c14a6b9737d56a53d7a286",
      "target_connection_id" : "aa0e89b9c7c14a6b9737d56a53d7a286",

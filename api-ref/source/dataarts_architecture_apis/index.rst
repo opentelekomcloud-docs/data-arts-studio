@@ -5,23 +5,23 @@
 DataArts Architecture APIs
 ==========================
 
--  :ref:`Overview <topic_300000000_1>`
--  :ref:`Information Architecture <topic_300000001_1>`
--  :ref:`Data Standards <topic_300000002_1>`
+-  :ref:`Overview <topic_300000000_5>`
+-  :ref:`Information Architecture <topic_300000001_5>`
+-  :ref:`Data Standards <topic_300000002_4>`
 -  :ref:`Data Sources <topic_300000003_0>`
 -  :ref:`Process Architecture <topic_300000004_0>`
--  :ref:`Data Standard Templates <topic_300000005_0>`
--  :ref:`Approval Management <topic_300000006_0>`
+-  :ref:`Data Standard Templates <topic_300000005_1>`
+-  :ref:`Approval Management <topic_300000006_3>`
 -  :ref:`Subject Management <topic_300000007_0>`
 -  :ref:`Subject Levels <topic_300000008_0>`
--  :ref:`Catalog Management <topic_300000009_0>`
--  :ref:`Atomic Metrics <topic_300000010_0>`
--  :ref:`Derivative Metrics <topic_300000011_0>`
--  :ref:`Compound Metrics <topic_300000012_0>`
--  :ref:`Dimensions <topic_300000013_0>`
--  :ref:`Filters <topic_300000014_0>`
--  :ref:`Dimension Tables <topic_300000015_0>`
--  :ref:`Fact Tables <topic_300000016_0>`
+-  :ref:`Catalog Management <topic_300000009_3>`
+-  :ref:`Atomic Metrics <topic_300000010>`
+-  :ref:`Derivative Metrics <topic_300000011_2>`
+-  :ref:`Compound Metrics <topic_300000012_2>`
+-  :ref:`Dimensions <topic_300000013_2>`
+-  :ref:`Filters <topic_300000014_1>`
+-  :ref:`Dimension Tables <topic_300000015>`
+-  :ref:`Fact Tables <topic_300000016>`
 -  :ref:`Summary Tables <topic_300000017_0>`
 -  :ref:`Business Metrics <topic_300000018>`
 -  :ref:`Version Information <topic_300000019>`

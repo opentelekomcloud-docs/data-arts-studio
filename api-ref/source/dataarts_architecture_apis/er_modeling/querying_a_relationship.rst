@@ -265,8 +265,8 @@ This operation succeeds, and the returned data is a RelationVO array and the tot
            "tenant_id" : "0833a5737480d53b2f25c010dc1a7b88-workspace-eeb055e69c624311b6b9cfee89a4ec70",
            "source_type" : "ONE",
            "target_type" : "ONE",
-           "create_by" : "test_uesr",
-           "update_by" : "test_uesr",
+           "create_by" : "test_user",
+           "update_by" : "test_user",
            "create_time" : "2024-04-03T17:37:12+08:00",
            "update_time" : "2024-04-03T17:37:12+08:00",
            "mappings" : [ {
@@ -276,8 +276,8 @@ This operation succeeds, and the returned data is a RelationVO array and the tot
              "target_field_id" : "1225137037896773633",
              "source_field_name" : "id",
              "target_field_name" : "id",
-             "create_by" : "test_uesr",
-             "update_by" : "test_uesr",
+             "create_by" : "test_user",
+             "update_by" : "test_user",
              "create_time" : "2024-04-03T17:37:12+08:00",
              "update_time" : "2024-04-03T17:37:12+08:00"
            } ]

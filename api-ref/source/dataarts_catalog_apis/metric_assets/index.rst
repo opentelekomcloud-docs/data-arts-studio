@@ -1,6 +1,6 @@
-:original_name: topic_300000001_2.html
+:original_name: topic_300000001.html
 
-.. _topic_300000001_2:
+.. _topic_300000001:
 
 Metric Assets
 =============

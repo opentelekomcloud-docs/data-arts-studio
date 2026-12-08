@@ -6,12 +6,12 @@ Manager API
 ===========
 
 -  :ref:`Data Connection Management <topic_300000000_6>`
--  :ref:`Buying an Instance <topic_300000001_6>`
--  :ref:`Workspace Management <topic_300000002_6>`
--  :ref:`Instance Management <topic_300000003_4>`
+-  :ref:`Buying an Instance <topic_300000001_1>`
+-  :ref:`Workspace Management <topic_300000002_3>`
+-  :ref:`Instance Management <topic_300000003_2>`
 -  :ref:`Workspace User Management <topic_300000004_4>`
--  :ref:`Metadata Acquisition <topic_300000005_4>`
--  :ref:`Instance Specifications Change <topic_300000006_3>`
+-  :ref:`Metadata Acquisition <topic_300000005_2>`
+-  :ref:`Instance Specifications Change <topic_300000006_4>`
 
 .. toctree::
    :maxdepth: 1

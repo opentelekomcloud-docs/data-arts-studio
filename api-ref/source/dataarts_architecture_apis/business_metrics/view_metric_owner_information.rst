@@ -136,7 +136,7 @@ This operation succeeds, and the returned data is an array of metric owner names
 
    {
      "data" : {
-       "value" : [ "test_uesr" ]
+       "value" : [ "test_user" ]
      }
    }
 

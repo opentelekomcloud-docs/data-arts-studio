@@ -2,13 +2,13 @@
 
 .. _ShowDataProfile:
 
-Querying the Asset Summary
-==========================
+This API is used to query a profile.
+====================================
 
 Function
 --------
 
-Query the summary.
+This API is used to query brief information such as data structure distribution in a table. It only supports GaussDB(DWS) and DLI data sources.
 
 Calling Method
 --------------
@@ -110,7 +110,7 @@ Response Parameters
    +-------------------+---------------------------------------------------------------------------+-----------------------------------------+
    | dw_id             | String                                                                    | Connection ID.                          |
    +-------------------+---------------------------------------------------------------------------+-----------------------------------------+
-   | colunms_metric    | Object                                                                    | Column summary information.             |
+   | columns_metric    | Object                                                                    | Column summary information              |
    +-------------------+---------------------------------------------------------------------------+-----------------------------------------+
    | columns_list      | Array of :ref:`columnInfo <showdataprofile__response_columninfo>` objects | Column information.                     |
    +-------------------+---------------------------------------------------------------------------+-----------------------------------------+
@@ -196,7 +196,7 @@ OK.
        "obs_common_config" : null,
        "total_row_count" : 1,
        "fields_name" : [ ],
-       "colunms_metric" : {
+       "columns_metric" : {
          "num" : {
            "min" : null,
            "avg" : null,

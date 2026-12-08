@@ -587,7 +587,7 @@ This operation is successful, and the returned data is AtomicIndexVO details.
          "name_en" : "countMoney",
          "name_ch" : "Calculate the total fare.",
          "description" : null,
-         "create_by" : "test_uesr",
+         "create_by" : "test_user",
          "cal_exp" : "SUM(${1169329693695123463})",
          "cal_fn_ids" : null,
          "l1_id" : "1169309252771299328",
@@ -624,7 +624,7 @@ This operation is successful, and the returned data is AtomicIndexVO details.
            "l2" : null,
            "l3" : null,
            "approval_time" : "2024-01-22T20:30:44+08:00",
-           "approver" : "test_uesr",
+           "approver" : "test_user",
            "email" : null,
            "msg" : "no",
            "directory_path" : null

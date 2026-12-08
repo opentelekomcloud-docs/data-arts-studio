@@ -218,16 +218,16 @@ This operation is successful, and the returned data is the ApproverVO list and n
          "total" : 1,
          "records" : [ {
            "id" : "42821",
-           "approver_name" : "test_uesr",
+           "approver_name" : "test_user",
            "user_id" : "0833a573fe80d5401f6dc010a775569a",
-           "user_name" : "test_uesr",
+           "user_name" : "test_user",
            "email" : "B***********************************************************************************************************************************************************************************************user",
            "user_type" : null,
            "phone_number" : "B**************************************************************************************************************************************************************************************************E",
-           "create_by" : "test_uesr",
+           "create_by" : "test_user",
            "create_time" : "2024-04-19T09:59:58.000Z",
            "app_name" : "dlg_ds",
-           "topic_urn" : "urn:smn:xx-xxxxx-x:0833a5737480d53b2f25c010dc1a7b88:DataArts_Topic_Approver_xx-xxxxx-x_0833a5737480d53b2f25c010dc1a7b88_dlg_ds_d8wwN1SH",
+           "topic_urn" : "urn:smn:xx-xx-xx:0833a5737480d53b2f25c010dc1a7b88:DataArts_Topic_Approver_xx-xx-xx_0833a5737480d53b2f25c010dc1a7b88_dlg_ds_d8wwN1SH",
            "project_id" : "0833a5737480d53b2f25c010dc1a7b88-workspace-9ce2cfd08fda4f3b95faa5ba65fa5ec3"
          } ]
        }

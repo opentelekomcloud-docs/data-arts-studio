@@ -62,7 +62,7 @@ Request Parameters
    +-----------------+-----------------+-----------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | approvers       | No              | List<JobApprover>     | Job approver. This parameter is required if the review function is enabled. For details, see :ref:`Table 4 <dataartsstudio_02_0090__table943565132314>`.                                                                                                              |
    |                 |                 |                       |                                                                                                                                                                                                                                                                       |
-   |                 |                 |                       | For details about how to configure the review function, see "Review Center" in *DataArts Studio User Guide* in *DataArts Studio Usage Guide*.                                                                                                                         |
+   |                 |                 |                       | For details about how to enable and disable the review function, see "Review Center" in *User Guide* in *DataArts Studio Usage Guide*.                                                                                                                                |
    +-----------------+-----------------+-----------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | resources       | No              | List<JobResourceInfo> | This parameter is mandatory for replacing a resource. You must set the name and type of the resource to be replaced, and the name of the resource used to replace the existing resource. For details, see :ref:`Table 5 <dataartsstudio_02_0090__table376461291613>`. |
    +-----------------+-----------------+-----------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -175,6 +175,6 @@ Example Response
    .. code-block::
 
       {
-          "error_code":"DLF.0815",
+          "error_code":"DLF.20815",
           "error_msg":"Fail to read OBS file."
       }

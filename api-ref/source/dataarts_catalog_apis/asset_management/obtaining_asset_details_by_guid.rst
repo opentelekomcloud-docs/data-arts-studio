@@ -112,7 +112,7 @@ Response Parameters
    Parameter     Type   Description
    ============= ====== ===========================================
    name          String Asset name.
-   dexcription   Object Tag description.
+   description   Object Tag description
    display_text  String Tag name.
    relation_guid String Associated GUID.
    tag_guid      String Specifies the GUID associated with the tag.

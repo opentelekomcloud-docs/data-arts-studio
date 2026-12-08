@@ -1,6 +1,6 @@
-:original_name: topic_300000000.html
+:original_name: topic_300000000_4.html
 
-.. _topic_300000000:
+.. _topic_300000000_4:
 
 Permission Management
 =====================
@@ -17,6 +17,8 @@ Permission Management
 -  :ref:`Querying the Permission List of a Permission Set <listsecuritypermissionsetpermissions>`
 -  :ref:`Deleting a Right from a Right Set <batchdeletesecuritypermissionsetpermissions>`
 -  :ref:`Updating the Rights of a Rights Set <updatesecuritypermissionsetpermission>`
+-  :ref:`Querying My Permissions <listsecuritymemberpermissions>`
+-  :ref:`Changing the Validity Periods of Permissions <batchupdatesecuritymemberpermissionexpiretime>`
 
 .. toctree::
    :maxdepth: 1
@@ -34,3 +36,5 @@ Permission Management
    querying_the_permission_list_of_a_permission_set
    deleting_a_right_from_a_right_set
    updating_the_rights_of_a_rights_set
+   querying_my_permissions
+   changing_the_validity_periods_of_permissions

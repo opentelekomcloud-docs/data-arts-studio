@@ -64,13 +64,18 @@ Response Parameters
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------+
    | status          | Yes             | String          | Job instance status.                                                                                                       |
    |                 |                 |                 |                                                                                                                            |
-   |                 |                 |                 | -  waiting                                                                                                                 |
-   |                 |                 |                 | -  running                                                                                                                 |
-   |                 |                 |                 | -  success                                                                                                                 |
-   |                 |                 |                 | -  fail                                                                                                                    |
-   |                 |                 |                 | -  running-exception                                                                                                       |
-   |                 |                 |                 | -  pause                                                                                                                   |
-   |                 |                 |                 | -  manual-stop                                                                                                             |
+   |                 |                 |                 | -  **waiting**                                                                                                             |
+   |                 |                 |                 | -  **running**                                                                                                             |
+   |                 |                 |                 | -  **success**                                                                                                             |
+   |                 |                 |                 | -  **forceSuccess**                                                                                                        |
+   |                 |                 |                 | -  **ignoreSuccess**                                                                                                       |
+   |                 |                 |                 | -  **freeze**                                                                                                              |
+   |                 |                 |                 | -  **skip-by-depend**                                                                                                      |
+   |                 |                 |                 | -  **waiting-confirm**                                                                                                     |
+   |                 |                 |                 | -  **fail**                                                                                                                |
+   |                 |                 |                 | -  **running-exception**                                                                                                   |
+   |                 |                 |                 | -  **pause**                                                                                                               |
+   |                 |                 |                 | -  **manual-stop**                                                                                                         |
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------+
    | planTime        | Yes             | Long            | Planned execution time of the job instance                                                                                 |
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------+
@@ -86,11 +91,11 @@ Response Parameters
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------+
    | instanceType    | Yes             | Integer         | Job scheduling modes.                                                                                                      |
    |                 |                 |                 |                                                                                                                            |
-   |                 |                 |                 | -  0: General scheduling                                                                                                   |
-   |                 |                 |                 | -  2: Manual scheduling                                                                                                    |
-   |                 |                 |                 | -  5: PatchData                                                                                                            |
-   |                 |                 |                 | -  6: Subjob scheduling                                                                                                    |
-   |                 |                 |                 | -  7: Schedule once                                                                                                        |
+   |                 |                 |                 | -  **0**: general scheduling                                                                                               |
+   |                 |                 |                 | -  **2**: manual scheduling                                                                                                |
+   |                 |                 |                 | -  **5**: PatchData                                                                                                        |
+   |                 |                 |                 | -  **6**: subjob scheduling                                                                                                |
+   |                 |                 |                 | -  **7**: one-off scheduling                                                                                               |
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------------------------------------+
    | forceSuccess    | No              | boolean         | Whether the job instance status is forcibly successful                                                                     |
    |                 |                 |                 |                                                                                                                            |
@@ -112,13 +117,13 @@ Response Parameters
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------+
    | status          | Yes             | String          | Node status.                                                                                 |
    |                 |                 |                 |                                                                                              |
-   |                 |                 |                 | -  waiting                                                                                   |
-   |                 |                 |                 | -  running                                                                                   |
-   |                 |                 |                 | -  success                                                                                   |
-   |                 |                 |                 | -  fail                                                                                      |
-   |                 |                 |                 | -  skip                                                                                      |
-   |                 |                 |                 | -  pause                                                                                     |
-   |                 |                 |                 | -  manual-stop                                                                               |
+   |                 |                 |                 | -  **waiting**                                                                               |
+   |                 |                 |                 | -  **running**                                                                               |
+   |                 |                 |                 | -  **success**                                                                               |
+   |                 |                 |                 | -  **fail**                                                                                  |
+   |                 |                 |                 | -  **skip**                                                                                  |
+   |                 |                 |                 | -  **pause**                                                                                 |
+   |                 |                 |                 | -  **manual-stop**                                                                           |
    +-----------------+-----------------+-----------------+----------------------------------------------------------------------------------------------+
    | queue           | Yes             | String          | DLI resource queue name                                                                      |
    |                 |                 |                 |                                                                                              |
@@ -226,6 +231,6 @@ Example Response
    .. code-block::
 
       {
-          "error_code":"DLF.0137",
+          "error_code":"DLF.30137",
           "error_msg":"Job instance does not exist."
       }

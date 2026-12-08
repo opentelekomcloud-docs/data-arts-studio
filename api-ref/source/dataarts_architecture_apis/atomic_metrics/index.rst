@@ -1,6 +1,6 @@
-:original_name: topic_300000010_0.html
+:original_name: topic_300000010.html
 
-.. _topic_300000010_0:
+.. _topic_300000010:
 
 Atomic Metrics
 ==============

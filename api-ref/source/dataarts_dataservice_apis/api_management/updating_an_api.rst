@@ -222,13 +222,13 @@ Request Parameters
    |                 |                 |                                                                                      |                                                               |
    |                 |                 |                                                                                      | -  **PREFIX_FILTER**: PREFIX_FILTER, available only for HBase |
    +-----------------+-----------------+--------------------------------------------------------------------------------------+---------------------------------------------------------------+
-   | access_type     | No              | String                                                                               | Mode for obtaining data (obsolete)                            |
+   | access_type     | No              | String                                                                               | Data acquisition method (deprecated)                          |
    |                 |                 |                                                                                      |                                                               |
    |                 |                 |                                                                                      | Enumerated values:                                            |
    |                 |                 |                                                                                      |                                                               |
    |                 |                 |                                                                                      | -  **SCRIPT**: script                                         |
    |                 |                 |                                                                                      |                                                               |
-   |                 |                 |                                                                                      | -  **CONFIGURAITON**: configuration                           |
+   |                 |                 |                                                                                      | -  **CONFIGURATION**: configuration                           |
    +-----------------+-----------------+--------------------------------------------------------------------------------------+---------------------------------------------------------------+
    | pagination      | No              | String                                                                               | Pagination mode                                               |
    |                 |                 |                                                                                      |                                                               |
@@ -253,39 +253,53 @@ Request Parameters
 
 .. table:: **Table 6** RequestPara
 
-   +-----------------+-----------------+-----------------+----------------------------------------------------------+
-   | Parameter       | Mandatory       | Type            | Description                                              |
-   +=================+=================+=================+==========================================================+
-   | name            | No              | String          | Parameter name                                           |
-   +-----------------+-----------------+-----------------+----------------------------------------------------------+
-   | position        | No              | String          | Parameter position                                       |
-   |                 |                 |                 |                                                          |
-   |                 |                 |                 | Enumerated values:                                       |
-   |                 |                 |                 |                                                          |
-   |                 |                 |                 | -  **REQUEST_PARAMETER_POSITION_PATH**: request path     |
-   |                 |                 |                 |                                                          |
-   |                 |                 |                 | -  **REQUEST_PARAMETER_POSITION_HEADER**: request header |
-   |                 |                 |                 |                                                          |
-   |                 |                 |                 | -  **REQUEST_PARAMETER_POSITION_QUERY**: request query   |
-   +-----------------+-----------------+-----------------+----------------------------------------------------------+
-   | type            | No              | String          | Constant parameter type                                  |
-   |                 |                 |                 |                                                          |
-   |                 |                 |                 | Enumerated values:                                       |
-   |                 |                 |                 |                                                          |
-   |                 |                 |                 | -  **REQUEST_PARAMETER_TYPE_NUMBER**: number             |
-   |                 |                 |                 |                                                          |
-   |                 |                 |                 | -  **REQUEST_PARAMETER_TYPE_STRING**: string             |
-   +-----------------+-----------------+-----------------+----------------------------------------------------------+
-   | description     | No              | String          | Parameter description.                                   |
-   +-----------------+-----------------+-----------------+----------------------------------------------------------+
-   | necessary       | No              | Boolean         | Indicates whether a parameter is mandatory.              |
-   +-----------------+-----------------+-----------------+----------------------------------------------------------+
-   | example_value   | No              | String          | Example value                                            |
-   +-----------------+-----------------+-----------------+----------------------------------------------------------+
-   | default_value   | No              | String          | Default value.                                           |
-   +-----------------+-----------------+-----------------+----------------------------------------------------------+
-   | support_null    | No              | Boolean         | Null supported                                           |
-   +-----------------+-----------------+-----------------+----------------------------------------------------------+
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | Parameter               | Mandatory       | Type            | Description                                                                  |
+   +=========================+=================+=================+==============================================================================+
+   | name                    | No              | String          | Parameter name                                                               |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | position                | No              | String          | Parameter position                                                           |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | Enumerated values:                                                           |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | -  **REQUEST_PARAMETER_POSITION_PATH**: request path                         |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | -  **REQUEST_PARAMETER_POSITION_HEADER**: request header                     |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | -  **REQUEST_PARAMETER_POSITION_QUERY**: request query                       |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | type                    | No              | String          | Constant parameter type                                                      |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | Enumerated values:                                                           |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | -  **REQUEST_PARAMETER_TYPE_NUMBER**: number                                 |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | -  **REQUEST_PARAMETER_TYPE_STRING**: string                                 |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | description             | No              | String          | Parameter description.                                                       |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | necessary               | No              | Boolean         | Indicates whether a parameter is mandatory.                                  |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | example_value           | No              | String          | Example value                                                                |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | default_value           | No              | String          | Default value.                                                               |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | support_null            | No              | Boolean         | Null supported                                                               |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | verification_type       | No              | String          | Verification type.                                                           |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | Enumerated values:                                                           |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | -  **REQUEST_PARAMETER_VERIFICATION_NUMERIC_RANGE**: value range             |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | -  **REQUEST_PARAMETER_VERIFICATION_LENGTH_RANGE**: length range             |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | -  **REQUEST_PARAMETER_VERIFICATION_ENUM**: enumeration                      |
+   |                         |                 |                 |                                                                              |
+   |                         |                 |                 | -  **REQUEST_PARAMETER_VERIFICATION_REGULAR_EXPRESSION**: regular expression |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
+   | verification_expression | No              | String          | Validation rule.                                                             |
+   +-------------------------+-----------------+-----------------+------------------------------------------------------------------------------+
 
 .. _updateapi__request_apirequestpara:
 
@@ -460,6 +474,10 @@ Request Parameters
 Response Parameters
 -------------------
 
+**Status code: 204**
+
+Success
+
 **Status code: 400**
 
 .. table:: **Table 13** Response body parameters
@@ -482,7 +500,7 @@ Update the API whose ID is 10e3a4b67f59a9efe64e6bb31859221f.
 
    {
      "catalog_id" : "0",
-     "name" : "creat_test0010001",
+     "name" : "create_test0010001",
      "description" : "dws",
      "log_flag" : false,
      "auth_type" : "APP",
@@ -508,7 +526,7 @@ Update the API whose ID is 10e3a4b67f59a9efe64e6bb31859221f.
        "connection_name" : "clickhouse_ywx1119238_safe",
        "connection_id" : "3d0d5941f2cb4ef08abecc01e33eabec",
        "database" : "system",
-       "queue" : "test",
+       "queue" : "dayu",
        "access_type" : "CONNECTION_TYPE_SCRIPT",
        "access_mode" : "SQL",
        "sql" : "c2VsZWN0IDEgYXMgbnVtOw==",

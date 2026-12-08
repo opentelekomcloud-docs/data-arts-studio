@@ -115,7 +115,7 @@ Response Parameters
    +-----------------------+-----------------------+-----------------------------------------------------------------------------------------------+
    | last-update-date      | Long                  | Time when the job was last updated                                                            |
    +-----------------------+-----------------------+-----------------------------------------------------------------------------------------------+
-   | last-update-user      | String                | User who last updated the job status                                                          |
+   | last-update-user      | String                | Last user who updated the job status                                                          |
    +-----------------------+-----------------------+-----------------------------------------------------------------------------------------------+
    | isDeleteJob           | Boolean               | Whether to delete the job after it is executed                                                |
    +-----------------------+-----------------------+-----------------------------------------------------------------------------------------------+
@@ -146,7 +146,7 @@ Request succeeded.
      "submissions" : [ {
        "job-name" : "jdbc2hive",
        "creation-user" : "cdm",
-       "creation-date" : "1536905778725",
+       "creation-date" : 1536905778725,
        "progress" : 1,
        "status" : "BOOTING"
      } ]

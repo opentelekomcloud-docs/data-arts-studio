@@ -9,6 +9,7 @@ Subject Management
 -  :ref:`Deleting a Topic <deletesubject>`
 -  :ref:`Creating a topic <createsubject>`
 -  :ref:`Changing a topic <updatesubject>`
+-  :ref:`Querying Details of a Topic <showdesignsubject>`
 -  :ref:`Obtaining Topic Tree Information <listbusiness>`
 -  :ref:`Find Topic List (New) <searchsubjectnew>`
 -  :ref:`Deleting a Theme (New) <deletesubjectnew>`
@@ -23,6 +24,7 @@ Subject Management
    deleting_a_topic
    creating_a_topic
    changing_a_topic
+   querying_details_of_a_topic
    obtaining_topic_tree_information
    find_topic_list_new
    deleting_a_theme_new

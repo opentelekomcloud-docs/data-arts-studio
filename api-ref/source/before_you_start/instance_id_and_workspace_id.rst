@@ -18,7 +18,7 @@ To obtain a DataArts Studio instance ID and workspace ID, perform the following 
 
    .. _dataartsstudio_02_0350__en-us_topic_0000001150701582_fig394214118237:
 
-   .. figure:: /_static/images/en-us_image_0000002525675142.png
+   .. figure:: /_static/images/en-us_image_0000002586393779.png
       :alt: **Figure 1** Obtaining the instance ID and workspace ID
 
       **Figure 1** Obtaining the instance ID and workspace ID

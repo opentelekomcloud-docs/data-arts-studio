@@ -1,6 +1,6 @@
-:original_name: topic_300000002_0.html
+:original_name: topic_300000002.html
 
-.. _topic_300000002_0:
+.. _topic_300000002:
 
 Link Management
 ===============

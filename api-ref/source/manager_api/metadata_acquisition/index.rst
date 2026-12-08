@@ -1,14 +1,14 @@
-:original_name: topic_300000005_4.html
+:original_name: topic_300000005_2.html
 
-.. _topic_300000005_4:
+.. _topic_300000005_2:
 
 Metadata Acquisition
 ====================
 
--  :ref:`Obtaining the Database List <listdatabases>`
--  :ref:`Obtaining Schemas <listschemas>`
--  :ref:`Obtaining Tables in the Data Source <listdatatables>`
--  :ref:`Obtaining Table Fields in the Data Source <listcolumns>`
+-  :ref:`Obtaining the Database List <listdatabases_offline>`
+-  :ref:`Obtaining Schemas <listschemas_offline>`
+-  :ref:`Obtaining Tables in the Data Source <listdatatables_offline>`
+-  :ref:`Obtaining Table Fields in the Data Source <listcolumns_offline>`
 
 .. toctree::
    :maxdepth: 1
